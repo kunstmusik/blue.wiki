@@ -14,3 +14,47 @@ Before, when I was working with for example AthenaCL, I had this program running
 Not a very intuitive way. 
 Today I evoke AthenaCL from within Blue (External Object). If I am not happy with its sounding sequence, I modify a bit of the AthenaCL code and try again – and again if necessary – until I am staisfied with the result.
 At a later stage in the composition work I can easily adjust this code again to match the rest of the composition.
+
+There are several CAAC's and they all seem to have their own strenght. AthenaCL, for example, can produce weird and interesting structures, while Cmask – even more as Jmask – is pretty transparent and can easily produce material for granulation and let it move in time. Ngen is yet another CAAC that I do not have a lot of experience with yet, but it seems to me to be able to produce great rythmic patterns. Surely a program to study in more detail.
+Common Music was on my list too, but I could not get it to work on my 64bitLinux machine, even after several discussions with some people behind CM. So I let it go.
+
+Then there are some Note Processors in Blue. Some of them are Python or Clojure based, so, for me as a non-programmer, not accessible. 
+But there are other Note Processors in Blue; there are Post Processors that can manipulate the generated score even more, so that makes it easy to adapt the final result at a later stage in the composition work. Or to make several instances of the same basic material (Object) and produce small variations on them. And then rescale it etc etc.
+
+Cons and Pros of the different CAAC's i use:
+1. AthenaCL
+	Pro:	the unexpected factor; you never what kind of structure will be produced
+		can be used in Blue (with some effort)
+	Con: 	there is no seed, so on every run you get different results. The composition 	
+		will be different every time and the piece is never finished?
+		Python-based, so slow in producing the results
+
+AthenaCL is master in generating crazy structures. Impossible to make otherwise (if your name is not Zappa) and can be a good partner for inspiration.
+
+The only way to keep the score result is to Freeze the SoundObject and to do so several times. Then choose the one you like.
+
+AthenaCL has other options, like analyzing musical structures. These are options that can not be used inside Blue.
+
+2. CMask
+	Pro:	easy to generate clouds
+		having it as a GUI in Blue (Jmask)
+		is pretty fast
+	Con:	no seed available, so no exact repetitions possible
+		perhaps too simplistic / limited
+
+The only way to keep the score result is to Freeze the SoundObject and to do so several times. Then choose the one you like.
+
+3. nGen
+	Pro:	produces clear rhythmic patterns
+		is pretty fast
+		has a seed, so controllable in produced values
+	Con:	lot of options, so steep learning curve
+		easy to make a typo / strict code
+		code is not open source (yet)
+
+nGen is a program that i have to discover more.  For sure, i like its speed, and speed is an important thing if you are working intuitive when composing.
+Because nGen is not open source, it is not possible to create a nGenObject and have it integrate into Blue as Jmask is.
+
+Regarding this text, it is my intention to produce some sounding examples and show some code examples of these different programs.
+
+work in progress....
