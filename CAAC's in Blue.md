@@ -36,6 +36,8 @@ Con:
 * will be different every time and the piece is never finished?
 * Python-based, so slow in producing the results
 
+_examples here_
+
 AthenaCL is master in generating crazy structures. Impossible to make otherwise (if your name is not Frank Zappa) and can be a good partner for inspiration.
 
 The only way to keep the score result is to Freeze the SoundObject and to do so several times. Then choose the one you like.
@@ -53,6 +55,8 @@ Con:
   * no seed available, so no exact repetitions possible
   * perhaps too simplistic / limited
 
+_examples here_
+
 The only way to keep the score result is to Freeze the SoundObject and to do so several times. Then choose the one you like.
 
 **nGen**
@@ -66,6 +70,8 @@ Con:
 * lot of options, so steep learning curve
 * easy to make a typo / strict code
 * code is not open source (yet)
+
+_examples here_
 
 nGen is a program that i have to discover more.  For sure, i like its speed, and speed is an important thing if you are working intuitive when composing.
 Because nGen is not open source, it is not possible to create a nGenObject and have it integrate into Blue as Jmask is.
