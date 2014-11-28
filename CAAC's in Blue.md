@@ -73,7 +73,7 @@ Con:
 _examples here_
 
 nGen is a program that i have to discover more.  For sure, i like its speed, and speed is an important thing if you are working intuitive when composing.
-Because nGen is not open source, it is not possible to create a nGenObject and have it integrate into Blue as Jmask is.
+Because nGen is _not_ open source, it is not possible to create a nGenObject and have it integrate into Blue as Jmask is.
 
 Regarding this text, it is my intention to produce some sounding examples and show some code examples of these different programs.
 
