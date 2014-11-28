@@ -23,12 +23,15 @@ But there are other Note Processors in Blue; there are Post Processors that can 
 
 Cons and Pros of the different CAAC's i use:
 
-1. **AthenaCL**
-	Pro:	the unexpected factor; you never what kind of structure will be produced
-		can be used in Blue (with some effort)
-	Con: 	there is no seed, so on every run you get different results. The composition 	
-		will be different every time and the piece is never finished?
-		Python-based, so slow in producing the results
+**AthenaCL**
+Pro:	
+* the unexpected factor; you never what kind of structure will be produced
+* can be used in Blue (with some effort)
+
+Con: 	
+* there is no seed, so on every run you get different results. The composition 	
+* will be different every time and the piece is never finished?
+* Python-based, so slow in producing the results
 
 AthenaCL is master in generating crazy structures. Impossible to make otherwise (if your name is not Zappa) and can be a good partner for inspiration.
 
@@ -36,25 +39,30 @@ The only way to keep the score result is to Freeze the SoundObject and to do so 
 
 AthenaCL has other options, like analyzing musical structures. These are options that can not be used inside Blue.
 
-2. **CMask**
-	Pro:	easy to generate clouds
+**CMask**
 
-		having it as a GUI in Blue (Jmask)
+Pro:
+  * easy to generate clouds
+  * having it as a GUI in Blue (Jmask)
+  * is pretty fast
 
-		is pretty fast
-
-	Con:	no seed available, so no exact repetitions possible
-		perhaps too simplistic / limited
+Con:	
+  * no seed available, so no exact repetitions possible
+  * perhaps too simplistic / limited
 
 The only way to keep the score result is to Freeze the SoundObject and to do so several times. Then choose the one you like.
 
-3. **nGen**
-	Pro:	produces clear rhythmic patterns
-		is pretty fast
-		has a seed, so controllable in produced values
-	Con:	lot of options, so steep learning curve
-		easy to make a typo / strict code
-		code is not open source (yet)
+**nGen**
+
+Pro:	
+* produces clear rhythmic patterns
+* is pretty fast
+* has a seed, so controllable in produced values
+
+Con:	
+* lot of options, so steep learning curve
+* easy to make a typo / strict code
+* code is not open source (yet)
 
 nGen is a program that i have to discover more.  For sure, i like its speed, and speed is an important thing if you are working intuitive when composing.
 Because nGen is not open source, it is not possible to create a nGenObject and have it integrate into Blue as Jmask is.
