@@ -22,6 +22,7 @@ Then there are some Note Processors in Blue. Some of them are Python or Clojure 
 But there are other Note Processors in Blue; there are Post Processors that can manipulate the generated score even more, so that makes it easy to adapt the final result at a later stage in the composition work. Or to make several instances of the same basic material (Object) and produce small variations on them. And then rescale it etc etc.
 
 Cons and Pros of the different CAAC's i use:
+
 1. **AthenaCL**
 	Pro:	the unexpected factor; you never what kind of structure will be produced
 		can be used in Blue (with some effort)
