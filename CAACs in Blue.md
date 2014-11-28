@@ -82,9 +82,9 @@ work in progress....
 
 Downloads:
 
-CMask - http://www.bartetzki.de/en/software.html (Linux, Windows and old Mac) Author: André Bartetzki
+CMask (Linux, Windows and old Mac) - http://www.bartetzki.de/en/software.html Author: André Bartetzki
 
-http://www.anthonykozar.net/ports/cmask/  (OSX) Author: Andre Bartetzki
+Cmask (OSX) - http://www.anthonykozar.net/ports/cmask/ ported to OSX by: Anthony Kozar
 
 nGen - http://mikelkuehn.com/index.php/ng Author: Mikel Kuehn
 
