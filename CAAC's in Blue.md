@@ -37,11 +37,11 @@ The only way to keep the score result is to Freeze the SoundObject and to do so 
 AthenaCL has other options, like analyzing musical structures. These are options that can not be used inside Blue.
 
 2. **CMask**
-	Pro:	* easy to generate clouds
+	Pro:	easy to generate clouds
 
-		* having it as a GUI in Blue (Jmask)
+		having it as a GUI in Blue (Jmask)
 
-		* is pretty fast
+		is pretty fast
 
 	Con:	no seed available, so no exact repetitions possible
 		perhaps too simplistic / limited
