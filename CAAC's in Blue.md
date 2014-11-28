@@ -34,7 +34,7 @@ Con:
 * will be different every time and the piece is never finished?
 * Python-based, so slow in producing the results
 
-AthenaCL is master in generating crazy structures. Impossible to make otherwise (if your name is not Zappa) and can be a good partner for inspiration.
+AthenaCL is master in generating crazy structures. Impossible to make otherwise (if your name is not Frank Zappa) and can be a good partner for inspiration.
 
 The only way to keep the score result is to Freeze the SoundObject and to do so several times. Then choose the one you like.
 
