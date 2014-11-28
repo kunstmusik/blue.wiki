@@ -34,6 +34,7 @@ Pro:
 Con: 	
 * there is no seed, so on every run you get different results. The composition will be different every time and the piece is never finished?!
 * Python-based, so takes some time in producing results
+* lot of options, so steep learning curve
 
 _examples here_
 
