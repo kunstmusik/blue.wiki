@@ -84,7 +84,8 @@ From the manual:
 
 **CMask**
 
-    Homepage: http://www.bartetzki.de/en/software.html for the Linux, Windows and old Mac builds, http://www.anthonykozar.net/ports/cmask/ for OSX Author: Andre Bartetzki
+    Homepage: [here](http://www.bartetzki.de/en/software.html) for the Linux, Windows and old Mac builds
+ [here](http://www.anthonykozar.net/ports/cmask/) for OSX Author: Andre Bartetzki
 
     Comandline to use:
 
