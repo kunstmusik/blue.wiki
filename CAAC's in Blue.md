@@ -38,8 +38,11 @@ AthenaCL has other options, like analyzing musical structures. These are options
 
 2. **CMask**
 	Pro:	* easy to generate clouds
+
 		* having it as a GUI in Blue (Jmask)
+
 		* is pretty fast
+
 	Con:	no seed available, so no exact repetitions possible
 		perhaps too simplistic / limited
 
