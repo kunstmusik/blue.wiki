@@ -1,3 +1,5 @@
+Author: Menno Knevel
+
 First some background:
 I do my composition work alone. Blue is my main composition program.
 At the moment, this is my work flow: there is this poet that gives me a finished poem as a starting point for a sound composition. Next step is that i am looking for sound material that fits this text. Or, i have found an interesting sound and wonder if there's a poem that fits it. I like (and sometimes need!) the feedback i get from Computer-Aided Algorithmic Composition (CAAC). It triggers ideas like a sparring partner does.
