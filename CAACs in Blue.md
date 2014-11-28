@@ -9,7 +9,7 @@ Not very scientific, but intuitive and clearly driven by my passion for Sound.
 I have made a serious attempt to master a programming language like Python, but somehow I lost the connection with Sound and became unhappy and obstinate. It was too big a detour from my goal: score production.
 Conclusion: i'd better stick to some CAAC programs that already existed  and invest my time mastering these. These programs were developed with Csound and /or Midi data generation in mind, so the musical structuring is already there. 
 
-One of the biggest advantages of Blue is the possibiliyy to integrate text-based CAACs.
+One of the biggest advantages of Blue is the possibiliyy to integrate the use of text-based CAACs.
 Before, when I was working with for example AthenaCL, I had this program running in a Python interpreter console, i had to copy the data it produced, and paste the data back in the SoundObject of Blue.
 Not a very intuitive way. 
 Today I evoke AthenaCL from within Blue (External Object). If I am not entirely happy with its sounding result, I change a bit of the AthenaCL code and try again – and again if necessary – until I am staisfied with the result.
