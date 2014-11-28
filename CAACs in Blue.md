@@ -81,6 +81,7 @@ _Regarding this text, it is my intention to produce some sounding examples and s
 work in progress....
 
 Downloads:
+
 CMask - http://www.bartetzki.de/en/software.html (Linux, Windows and old Mac) Author: André Bartetzki
 
 http://www.anthonykozar.net/ports/cmask/  (OSX) Author: Andre Bartetzki
