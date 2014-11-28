@@ -6,7 +6,7 @@ I am not a programmer but would like to make use of the broad possibilities of C
 This is the way i learn and choose the right generated score as basis material. 
 Not very scientific, but intuitive and clearly driven by my passion for Sound.
 
-I have made a serious attempt to master a programming language like Python, but somehow I lost the connection with Sound and became unhappy and obstinate. 
+I have made a serious attempt to master a programming language like Python, but somehow I lost the connection with Sound and became unhappy and obstinate. It was too big a detour from my goal: score production.
 The conclusion of this voyage was that i'd better stick to some CAAC programs that already existed  and invest my time there. These programs were developed with Csound and /or Midi data generation in mind, so the musical structuring is already there. 
 
 One of the biggest advantages of Blue is its integration of text-based CAACs.
