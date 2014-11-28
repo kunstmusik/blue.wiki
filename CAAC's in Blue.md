@@ -16,7 +16,7 @@ Today I evoke AthenaCL from within Blue (External Object). If I am not entirely 
 At a later stage in the composition work I can easily adjust this code again to match the rest of the composition.
 
 There are several CAAC's and they all seem to have their own strenght. AthenaCL, for example, can produce weird and interesting structures, while Cmask – even more in the form of Jmask in Blue – is pretty transparent and can easily produce material for granulation and get movements of events in time. nGen is yet another CAAC that I do not have a lot of experience with yet, but it seems to me to be able to produce great rythmic patterns. Surely a program to study in more detail.
-Common Music was on my list too, but I could not get it to work on my 64bitLinux machine. So I let it go.
+Common Music was on my list too, but I could not get it to work on my 64bitLinux machine. So I had to let go.
 
 Then there are some Note Processors in Blue. Some of them are Python or Clojure based, so, for me as a non-programmer, not accessible. 
 But there are other Note Processors in Blue; there are Post Processors that can manipulate the generated score even more, so that makes it easy to adapt the final result at a later stage in the composition work. Or to make several instances of the same basic material (Object) and produce small variations on them. And then rescale it etc etc.
