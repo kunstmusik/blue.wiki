@@ -23,7 +23,7 @@ Maybe sometime in the future i will investigate CM2 - which is text-based.
 Then there are some Note Processors already available in Blue. Some of them are Python or Clojure based, so, for me as a non-programmer, not accessible. 
 But there are other Note Processors in Blue; they are Post Processors that can manipulate the generated score even more, so that makes it easy to adapt the final result at a later stage in the composition work. Or to make several instances of the same basic material (Object) and produce small variations on them. And then rescale it etc etc.
 
-Advantages and disadvantages i experienced with these different text-based CAAC's are:
+Advantages and disadvantages i experienced with these different text-based CAAC's in Blue are:
 
 **AthenaCL**
 
