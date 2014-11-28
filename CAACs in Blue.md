@@ -80,30 +80,11 @@ _Regarding this text, it is my intention to produce some sounding examples and s
 
 work in progress....
 
-From the manual:
+Downloads:
+CMask - http://www.bartetzki.de/en/software.html for the Linux, Windows and old Mac builds
+http://www.anthonykozar.net/ports/cmask/) for OSX. Author: Andre Bartetzki
 
-**CMask**
+nGen - http://mikelkuehn.com/index.php/ng. Author: Mikel Kuehn
 
-    Homepage: [[here](http://www.bartetzki.de/en/software.html)] for the Linux, Windows and old Mac builds
- [here](http://www.anthonykozar.net/ports/cmask/) for OSX Author: Andre Bartetzki
-
-    Comandline to use:
-
-    cmask $infile $outfile
-
-**nGen**
-
-    Homepage: http://mikelkuehn.com/index.php/ng Author: Mikel Kuehn
-
-    Comandline to use:
-
-    ngen $infile $outfile
-
-**AthenaCL**
-
-    Homepage: http://www.flexatone.org/athena.html Author: Christopher Ariza
-
-    Comandline to use:
-
-    python athenaPipe.py $infile
+AthenaCL - http://www.flexatone.org/athena.html Author: Christopher Ariza
 
