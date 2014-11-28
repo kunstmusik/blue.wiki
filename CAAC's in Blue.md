@@ -32,8 +32,8 @@ Pro:
 * can be used in Blue (with some effort)
 
 Con: 	
-* there is no seed, so on every run you get different results. The composition will be different every time and the piece is never finished?
-* Python-based, so slow in producing the results
+* there is no seed, so on every run you get different results. The composition will be different every time and the piece is never finished?!
+* Python-based, so takes some time in producing results
 
 _examples here_
 
