@@ -12,7 +12,7 @@ The conclusion of this voyage was that i'd better stick to some CAAC programs th
 One of the biggest advantages of Blue is its integration of text-based CAAC's.
 Before, when I was working with for example AthenaCL, I had this program running in a Python interpreter console, copy the data it produced, and paste it back in the SoundObject of Blue.
 Not a very intuitive way. 
-Today I evoke AthenaCL from within Blue (External Object). If I am not happy with its sounding sequence, I modify a bit of the AthenaCL code and try again – and again if necessary – until I am staisfied with the result.
+Today I evoke AthenaCL from within Blue (External Object). If I am not entirely happy with its sounding sequence, I modify a bit of the AthenaCL code and try again – and again if necessary – until I am staisfied with the result.
 At a later stage in the composition work I can easily adjust this code again to match the rest of the composition.
 
 There are several CAAC's and they all seem to have their own strenght. AthenaCL, for example, can produce weird and interesting structures, while Cmask – even more as Jmask – is pretty transparent and can easily produce material for granulation and let it move in time. Ngen is yet another CAAC that I do not have a lot of experience with yet, but it seems to me to be able to produce great rythmic patterns. Surely a program to study in more detail.
