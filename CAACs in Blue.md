@@ -57,7 +57,7 @@ Con:
 
 _examples here_
 
-The only way to keep the score result is to Freeze the SoundObject and to do so several times. Then choose the one you like.
+The only way to keep the score result is to Freeze the Jmask Object and to do so several times. Then choose the one you like.
 
 **nGen**
 
