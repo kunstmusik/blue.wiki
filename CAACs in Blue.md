@@ -81,10 +81,11 @@ _Regarding this text, it is my intention to produce some sounding examples and s
 work in progress....
 
 Downloads:
-CMask - http://www.bartetzki.de/en/software.html for the Linux, Windows and old Mac builds
-http://www.anthonykozar.net/ports/cmask/) for OSX. Author: Andre Bartetzki
+CMask - http://www.bartetzki.de/en/software.html (Linux, Windows and old Mac) Author: André Bartetzki
 
-nGen - http://mikelkuehn.com/index.php/ng. Author: Mikel Kuehn
+http://www.anthonykozar.net/ports/cmask/  (OSX) Author: Andre Bartetzki
+
+nGen - http://mikelkuehn.com/index.php/ng Author: Mikel Kuehn
 
 AthenaCL - http://www.flexatone.org/athena.html Author: Christopher Ariza
 
