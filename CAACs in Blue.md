@@ -61,7 +61,7 @@ _examples here_
 
 The only way to keep the score result is to Freeze the Jmask Object and to do so several times. Then choose the one you like.
 
-**_n_Gen**
+**nGen**
 
 Pro:	
 * produces clear rhythmic patterns
@@ -75,8 +75,8 @@ Con:
 
 _examples here_
 
-_n_Gen is a program that i have to discover more.  For sure, i like its speed, and speed is an important thing if you are working intuitive when composing.
-Because _n_Gen is _not_ open source, it is not possible to create a nGenObject and have it integrate into Blue as Jmask is.
+nGen is a program that i have to discover more.  For sure, i like its speed, and speed is an important thing if you are working intuitive when composing.
+Because nGen is _not_ open source, it is not possible to create a nGenObject and have it integrate into Blue as Jmask is.
 
 _It is my intention to, in the near future, produce some sounding examples and show some code examples of these programs._
 
@@ -88,7 +88,7 @@ CMask (Linux, Windows and old Mac) - http://www.bartetzki.de/en/software.html Au
 
 Cmask (OSX) - http://www.anthonykozar.net/ports/cmask/ ported to OSX by: Anthony Kozar
 
-_n_Gen - http://mikelkuehn.com/index.php/ng Author: Mikel Kuehn
+nGen - http://mikelkuehn.com/index.php/ng Author: Mikel Kuehn
 
 AthenaCL - http://www.flexatone.org/athena.html Author: Christopher Ariza
 
