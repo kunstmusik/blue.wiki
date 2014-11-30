@@ -1,4 +1,4 @@
-``Author: Menno Knevel
+Author: Menno Knevel
 
 First some background:
 I do my composition work alone. Blue is my main composition program.
@@ -46,6 +46,7 @@ The species of a fish, “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dut
 The way to implement this in Blue:
 ![InterpolationFill](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_if2.jpg)
 
+The result can be [AthenaCL_IF01](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF01.ogg).
 
 _examples here_
 
