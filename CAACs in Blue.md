@@ -41,7 +41,10 @@ Con:
 In a recent piece of mine I was using AthenaCL in an ExternalObject. The command line is:
 python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
 
-The species of a fish, “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated.
+The species of a fish, “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. It is a small fish, and i liked the "attaquiness" of the word so i used it several times in this composition.
+
+The way to implement this in Blue:
+![InterpolationFill](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_if2.jpg)
 
 
 _examples here_
