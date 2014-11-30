@@ -32,24 +32,24 @@ Advantages and disadvantages i experienced with these different text-based CAACs
 In a recent piece of mine I was using AthenaCL in an External SoundObject. The command line is:
 python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
 
-The species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. It is a small fish, and i liked the "attaquiness" of the word so i used it several times in this composition.
+A species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. I liked the "attaquiness" of the word so i used it several times in this composition.
 
-The way to implement this in Blue:
+The way to implement AthenaCL in Blue:
 ![InterpolationFill](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_if2.jpg)
 
-The sounding result of this ExternalObject can be [AthenaCL_IF01.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF01.ogg).
+One possible sounding result of this ExternalObject can be [AthenaCL_IF01.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF01.ogg).
 
 and on a second run: [AthenaCL_IF02.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF02.ogg)
 
-You clearly hear that the results differ but have the same musical mood. Thing is with AthenaCL, it is not possible to set a global seed, so every time you run it, the result will be a bit different. The Texture (as it is called in AthenaCL) is the same.
+You clearly hear that the results differ but have the same musical mood. Thing is with AthenaCL, it is not possible to set a global seed, so every time you run it, the result will be a bit different. The Texture (as it is called in AthenaCL) however is the same.
 The only way to keep a sequence is to Freeze the External SoundObject – and hope that is to your liking when auditioning. If not, Unfreeze and try again - until you are satisfied and just keep that one.
 
-Quite different the musical mood will be when you change the second line: “tmo if” to "tmo lg”:
+A quite different musical Texture/mood will be when you change the second line: “tmo if” to "tmo lg”:
 ![LineGroove](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_lg.jpg)
 
 and the result:[AthenaCL_LG.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_LG.ogg)
 
-In AthenaCL there are a dozen other [TextureModules](http://www.flexatone.org/static/docs/athenacl/www/tmref.htm) (like InterpolationFill and LineGroove) that all have a big impact on the result.
+In AthenaCL there are a dozen [TextureModules](http://www.flexatone.org/static/docs/athenacl/www/tmref.htm) (like InterpolationFill and LineGroove) and they all have a big impact on the result.
 
 AthenaCL is master in generating crazy and unexpected structures. Impossible to make otherwise (if your name is not Frank Zappa) and can be a good partner for inspiration.
 
