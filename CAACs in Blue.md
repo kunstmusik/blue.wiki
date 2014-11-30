@@ -12,9 +12,9 @@ I have made a serious attempt to master a programming language like Python, but 
 Conclusion: i'd better stick to some CAAC programs that already existed  and invest my time mastering these. These programs were developed with Csound and /or Midi data generation in mind, so the musical structuring is already there. 
 
 **One of the biggest advantages of Blue is the possibility to integrate the use of text-based CAACs.**
-Before, when I was working with for example AthenaCL, I had this program running in a Python interpreter console, i had to copy the data it produced, and paste the data back in the SoundObject of Blue.
+Before, when I was working with for example AthenaCL, I had this program running in a Python interpreter console, i had to copy the data it produced, and paste the data back in the Generic Score Object of Blue.
 Not a very intuitive way. 
-Today I evoke AthenaCL from within Blue (External Object). If I am not entirely happy with its sounding result, I change a bit of the AthenaCL code and try again – and again if necessary – until I am staisfied with the result.
+Today I evoke AthenaCL from within Blue (in a External SoundObject). If I am not entirely happy with its sounding result, I change a bit of the AthenaCL code and try again – and again if necessary – until I am staisfied with the result.
 At a later stage in the composition work I can easily adjust this code again to match the rest of the composition.
 
 There are several CAACs and they all seem to have their own strenght. AthenaCL, for example, can produce weird and interesting structures, while Cmask – even more in the form of Jmask in Blue – is pretty transparent and can easily produce material for granulation and get movements of events in time. nGen is yet another CAAC that I do not have a lot of experience with yet, but it seems to me to be able to produce great rythmic patterns. Surely a program to study in more detail.
@@ -35,13 +35,13 @@ Pro:
 
 Con: 	
 * there is no seed, so on every run you get different results. The composition will be different every time and the piece is never finished?!
-* Python-based, so takes some time in producing results
-* lot of options, so it's not a program that I could master in a day. It took me a week.
+* Python-based, so takes some seconds to get backs the results
+* lot of options, so it's not a program that I could master in a day. Took me a week.
 
-In a recent piece of mine I was using AthenaCL in an ExternalObject. The command line is:
+In a recent piece of mine I was using AthenaCL in an External SoundObject. The command line is:
 python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
 
-The species of a fish, “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. It is a small fish, and i liked the "attaquiness" of the word so i used it several times in this composition.
+The species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. It is a small fish, and i liked the "attaquiness" of the word so i used it several times in this composition.
 
 The way to implement this in Blue:
 ![InterpolationFill](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_if2.jpg)
@@ -50,21 +50,19 @@ The sounding result of this ExternalObject can be [AthenaCL_IF01](http://members
 
 and on a second run: [AthenaCL_IF02](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF02.ogg)
 
-You clearly hear that the results are different but are having the same musical mood. Thing is, with AthenaCL it is not possible to set a global seed, so every time you run it, the result will be a bit different.
-The only way to keep a sequence is to Freeze the Object – and hope that is to your liking when auditioning. If not, Unfreeze and try again - until you are satisfied.
+You clearly hear that the results are different but have the same musical mood. Thing is with AthenaCL, it is not possible to set a global seed, so every time you run it, the result will be a bit different. The Texture (as it is called in AthenaCL) is the same.
+The only way to keep a sequence is to Freeze the External SoundObject – and hope that is to your liking when auditioning. If not, Unfreeze and try again - until you are satisfied and just keep that one.
 
-Quite different it will be when you change the second line: “tmo if” to tmo lg”:
+Quite different the musical mood will be when you change the second line: “tmo if” to tmo lg”:
 ![LineGroove](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_lg.jpg)
 
 and the [result](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_LG.ogg)
 
 In AthenaCL there are a dozen other [TextureModules](http://www.flexatone.org/static/docs/athenacl/www/tmref.htm) (like InterpolationFill and LineGroove) that all have a big impact on the result.
 
-AthenaCL is master in generating crazy structures. Impossible to make otherwise (if your name is not Frank Zappa) and can be a good partner for inspiration.
+AthenaCL is master in generating crazy and unexpected structures. Impossible to make otherwise (if your name is not Frank Zappa) and can be a good partner for inspiration.
 
-The only way to keep the score result is to Freeze the SoundObject and to do so several times. Then choose the one you like.
-
-AthenaCL has other options, like analyzing musical structures. These are options that can not be used inside Blue.
+AthenaCL has other options, like manipulating pitch structures. These are options that can not be used inside Blue.
 
 **CMask**
 
