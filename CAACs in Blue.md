@@ -41,6 +41,7 @@ Con:
 In a recent piece of mine I was using AthenaCL in an ExternalObject. The command line is:
 python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
 
+The species of a fish, “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated.
 
 
 _examples here_
