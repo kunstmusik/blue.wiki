@@ -91,6 +91,7 @@ Pro:
 Con:	
 * easy to make a typo / strict code
 * code is not open source (yet)
+* available for OSX intel, Linux32bit intel and Linux64bit intel only
 
 _examples here_
 
