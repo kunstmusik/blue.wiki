@@ -46,9 +46,19 @@ The species of a fish, “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dut
 The way to implement this in Blue:
 ![InterpolationFill](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_if2.jpg)
 
-The result can be [AthenaCL_IF01](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF01.ogg).
+The sounding result of this ExternalObject can be [AthenaCL_IF01](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF01.ogg).
 
-_examples here_
+and on a second run: [AthenaCL_IF02](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF02.ogg)
+
+You clearly hear that the results are different but are having the same musical mood. Thing is, with AthenaCL it is not possible to set a global seed, so every time you run it, the result will be a bit different.
+The only way to keep a sequence is to Freeze the Object – and hope that is to your liking when auditioning. If not, Unfreeze and try again - until you are satisfied.
+
+Quite different it will be when you change the second line: “tmo if” to tmo lg”:
+![LineGroove](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_lg.jpg)
+
+and the [result](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_LG.ogg)
+
+In AthenaCL there are a dozen other [TextureModules](http://www.flexatone.org/static/docs/athenacl/www/tmref.htm) (like InterpolationFill and LineGroove) that all have a big impact on the result.
 
 AthenaCL is master in generating crazy structures. Impossible to make otherwise (if your name is not Frank Zappa) and can be a good partner for inspiration.
 
