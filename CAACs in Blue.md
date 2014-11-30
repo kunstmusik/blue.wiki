@@ -53,7 +53,7 @@ and on a second run: [AthenaCL_IF02](http://members.home.nl/mag.knevel/CAACs%20i
 You clearly hear that the results differ but have the same musical mood. Thing is with AthenaCL, it is not possible to set a global seed, so every time you run it, the result will be a bit different. The Texture (as it is called in AthenaCL) is the same.
 The only way to keep a sequence is to Freeze the External SoundObject – and hope that is to your liking when auditioning. If not, Unfreeze and try again - until you are satisfied and just keep that one.
 
-Quite different the musical mood will be when you change the second line: “tmo if” to tmo lg”:
+Quite different the musical mood will be when you change the second line: “tmo if” to "tmo lg”:
 ![LineGroove](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_lg.jpg)
 
 and the [result](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_LG.ogg)
