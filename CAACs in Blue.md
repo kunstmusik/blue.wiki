@@ -85,7 +85,7 @@ The only way to keep the score result is to Freeze the Jmask Object and to do so
 Pro:	
 * produces clear rhythmic patterns
 * is pretty fast
-* lot of options, so  learning it can be done in a day
+* learning it can be done in a day
 * has a seed, so controllable in produced values
 
 Con:	
