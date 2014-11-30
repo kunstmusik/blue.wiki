@@ -29,15 +29,6 @@ Advantages and disadvantages i experienced with these different text-based CAACs
 
 **AthenaCL**
 
-Pro:	
-* the unexpected factor; you never what kind of structure will be produced
-* can be used in Blue (with some effort)
-
-Con: 	
-* there is no seed, so on every run you get different results. The composition will be different every time and the piece is never finished?!
-* Python-based, so takes some seconds to get backs the results
-* lot of options, so it's not a program that I could master in a day. Took me a week.
-
 In a recent piece of mine I was using AthenaCL in an External SoundObject. The command line is:
 python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
 
@@ -63,6 +54,15 @@ In AthenaCL there are a dozen other [TextureModules](http://www.flexatone.org/st
 AthenaCL is master in generating crazy and unexpected structures. Impossible to make otherwise (if your name is not Frank Zappa) and can be a good partner for inspiration.
 
 AthenaCL has other options, like manipulating pitch structures. These are options that can not be used inside Blue.
+
+Pro:	
+* the unexpected factor; you never what kind of structure will be produced
+* can be used in Blue (with some effort)
+
+Con: 	
+* there is no seed, so on every run you get different results. The composition will be different every time and the piece is never finished?!
+* Python-based, so takes some seconds to get backs the results
+* lot of options, so it's not a program that I could master in a day. Took me a week.
 
 **CMask**
 
