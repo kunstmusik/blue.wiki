@@ -39,7 +39,7 @@ The way to implement this in Blue:
 
 The sounding result of this ExternalObject can be [AthenaCL_IF01](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF01.ogg).
 
-and on a second run: [AthenaCL_IF02](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF02.ogg)
+and on a second run: [AthenaCL_IF02.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF02.ogg)
 
 You clearly hear that the results differ but have the same musical mood. Thing is with AthenaCL, it is not possible to set a global seed, so every time you run it, the result will be a bit different. The Texture (as it is called in AthenaCL) is the same.
 The only way to keep a sequence is to Freeze the External SoundObject – and hope that is to your liking when auditioning. If not, Unfreeze and try again - until you are satisfied and just keep that one.
@@ -47,7 +47,7 @@ The only way to keep a sequence is to Freeze the External SoundObject – and ho
 Quite different the musical mood will be when you change the second line: “tmo if” to "tmo lg”:
 ![LineGroove](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_lg.jpg)
 
-and the result:[AthenaCL_LG](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_LG.ogg)
+and the result:[AthenaCL_LG.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_LG.ogg)
 
 In AthenaCL there are a dozen other [TextureModules](http://www.flexatone.org/static/docs/athenacl/www/tmref.htm) (like InterpolationFill and LineGroove) that all have a big impact on the result.
 
