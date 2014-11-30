@@ -1,4 +1,4 @@
-Author: Menno Knevel
+``Author: Menno Knevel
 
 First some background:
 I do my composition work alone. Blue is my main composition program.
@@ -36,7 +36,12 @@ Pro:
 Con: 	
 * there is no seed, so on every run you get different results. The composition will be different every time and the piece is never finished?!
 * Python-based, so takes some time in producing results
-* lot of options, so steep learning curve
+* lot of options, so it's not a program that I could master in a day. It took me a week.
+
+In a recent piece of mine I was using AthenaCL in an ExternalObject. The command line is:
+python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
+
+
 
 _examples here_
 
