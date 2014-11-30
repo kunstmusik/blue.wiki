@@ -47,7 +47,7 @@ The only way to keep a sequence is to Freeze the External SoundObject – and ho
 Quite different the musical mood will be when you change the second line: “tmo if” to "tmo lg”:
 ![LineGroove](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_lg.jpg)
 
-and the [result](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_LG.ogg)
+and the result:[AthenaCL_LG](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_LG.ogg)
 
 In AthenaCL there are a dozen other [TextureModules](http://www.flexatone.org/static/docs/athenacl/www/tmref.htm) (like InterpolationFill and LineGroove) that all have a big impact on the result.
 
