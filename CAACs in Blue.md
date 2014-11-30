@@ -57,6 +57,7 @@ Pro:
   * easy to generate clouds
   * having it as a GUI in Blue (Jmask)
   * is pretty fast
+  * took me a rainy afternoon to understand the program
 
 Con:	
   * no seed available, so no exact repetitions possible
@@ -71,10 +72,10 @@ The only way to keep the score result is to Freeze the Jmask Object and to do so
 Pro:	
 * produces clear rhythmic patterns
 * is pretty fast
+* lot of options, so  learning it can be done in a day
 * has a seed, so controllable in produced values
 
 Con:	
-* lot of options, so steep learning curve
 * easy to make a typo / strict code
 * code is not open source (yet)
 
