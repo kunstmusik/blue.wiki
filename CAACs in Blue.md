@@ -37,7 +37,7 @@ The species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in D
 The way to implement this in Blue:
 ![InterpolationFill](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_if2.jpg)
 
-The sounding result of this ExternalObject can be [AthenaCL_IF01](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF01.ogg).
+The sounding result of this ExternalObject can be [AthenaCL_IF01.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF01.ogg).
 
 and on a second run: [AthenaCL_IF02.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF02.ogg)
 
