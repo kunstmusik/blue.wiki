@@ -97,9 +97,9 @@ Here is the example using seed 113: [nGen_seed113.ogg](http://members.home.nl/ma
 and here is another example using the same material but with seed 10: [nGen_seed10.ogg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen_seed10.ogg)
 
 It is easy to specify moves in time: P2 in the example shows a pattern that goes from a whole beat to later a random choice between 8th and 16th.
-The possibility to use a note notation in P5 lets you create chords. It creates values with the same start and end times when you use ":".
+The possibility to use a note notation in P5 lets you create chords. It creates values with the same start and end times when you use ":" between the notes.
 
-Also, as seen in this example, P5 is evaluated before P3 with good reason.
+Also, as you can read in this example, Mikel explains why P5 is evaluated first before P3.
 
 Pro:	
 * can produce clear rhythmic patterns
