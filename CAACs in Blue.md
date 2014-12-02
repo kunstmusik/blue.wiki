@@ -90,7 +90,7 @@ nGen is _not_ open source, so it is not possible to createa nGenObject in Blue, 
 ![nGen](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen.jpg)
 
 The $outfile will be the name of a temporay file that nGen will write score data into. After the program is finished, Blue will open up that temp file, read in the score data, and then remove the temp file.
-In the standalone nGen program, ftables are read back in, but in Blue it does not work like that. You have to manually replace the ftables in the Tables section, and remove the '>'.
+In the standalone nGen program, ftables are read back in, but in Blue it does not work like that. You have to manually copy the ftables to the Tables section, and remove the '>'.
 
 A big advantage of nGen is the seed - in the example rs(113). You can give a seed between 0 and 65536 and on every run you get the same random value sequence. This gives you full control over your sequences.
 Here is the example using seed 113: [nGen_seed113.ogg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen_seed113.ogg)
