@@ -85,19 +85,19 @@ The only way to keep the score result is to Freeze the Jmask Object and to do so
 According to the creator of the program, Mikel Kuehn: "nGen is similar to Aleck Brinkman's Score11 (available from the Eastman Computer Music Center) and Andre Bartetzki's CMASK." Score11 is not freely available and will not be discussed here (i just don't have it).
 
 Ngen is copywrited by Mikel Kuehn, and is available for Intel machines running Linux 32bit, Linux 64bit and OSX. But it can be used for free.
-Since nGen is _not_ open source, it is not possible to create a nGenObject in Blue like the JMask Object, and have it ditributed with Blue.
+Since nGen is _not_ open source, it is not possible to create a nGenObject in Blue like the JMask Object, and have it distributed with Blue.
 
 ![nGen](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen.jpg)
 
 The $outfile will be the name of a temporay file that nGen will write score data into. After the program is finished, Blue will open up that temp file, read in the score data, and then remove the temp file.
-In the standalone nGen program, ftables are read back in, but in Blue it does not work like that. You have to manually copy the ftables to the Tables section, and remove the '>'.
+In nGen, as a standalone program, ftables are read back in, but in Blue it does not work that way. You have to manually copy the ftables to the Tables section, and there remove the '>'.
 
-A big advantage of nGen is the seed - in the example rs(113). You can give a seed between 0 and 65536 and on every run you get the same random value sequence. This gives you full control over your sequences.
-Here is the example using seed 113: [nGen_seed113.ogg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen_seed113.ogg)
-and here is another example using the same material but with seed 10: [nGen_seed10.ogg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen_seed10.ogg)
+A big advantage of nGen is the seed - in the example rs(113). You can give a seed between 0 and 65536 and on every run you get the same random value sequence. This gives you full control over your sequences. It is even possible to reseed for every P-field.
+Here is the result of the example that uses seed 113: [nGen_seed113.ogg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen_seed113.ogg)
+and here is another example using the same material but now with seed 10: [nGen_seed10.ogg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen_seed10.ogg)
 
-It is easy to specify moves in time: P2 in the example shows a pattern that goes from a whole beat to later a random choice between 8th and 16th.
-The possibility to use a note notation in P5 lets you create chords. It creates values with the same start and end times when you use ":" between the notes.
+It is easy to specify moves in time: P2 in the example shows a rhythmic pattern that goes from a whole beat to later a random choice between 8th and 16th.
+The possibility to use note notation in P5 lets you create chords. It creates values with the same start and end times when you write ":" between the notes.
 
 Also, as you can read in this example, Mikel explains why P5 is evaluated first before P3.
 
