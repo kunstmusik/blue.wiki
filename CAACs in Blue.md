@@ -96,7 +96,7 @@ According to the creator of the program, Mikel Kuehn: "nGen is similar to Aleck 
 Ngen is copywrited by Mikel Kuehn, and is available for Intel machines running Linux 32bit, Linux 64bit and OSX. But it can be used for free.
 Since nGen is _not_ open source, it is not possible to create a nGenObject in Blue like the JMask Object, and have it distributed with Blue.
 
-![http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen.jpg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen2.jpg)
+![http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen2.jpg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen2.jpg)
 
 The $outfile will be the name of a temporay file that nGen will write score data into. After the program is finished, Blue will open up that temp file, read in the score data, and then remove the temp file.
 In nGen, as a standalone program, ftables are read back in, but in Blue it does not work that way. You have to manually copy the ftables to the Tables section, and there remove the '>'.
