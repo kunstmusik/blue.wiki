@@ -84,8 +84,8 @@ The only way to keep the score result is to Freeze the Jmask Object and to do so
 
 According to the creator of the program, Mikel Kuehn: "nGen is similar to Aleck Brinkman's Score11 (available from the Eastman Computer Music Center) and Andre Bartetzki's CMASK." Score11 is not freely available and will not be discussed here (i just don't have it).
 
-Ngen is copywrited by Mikel Kuehn, and is only available for Intel machines and Linux 32bit, Linux 64bit and OSX. But it can be used for free.
-nGen is _not_ open source, so it is not possible to create in Blue a nGenObject, like the JMask Object, and to have it ditributed with Blue.
+Ngen is copywrited by Mikel Kuehn, and is only available for Intel machines running Linux 32bit, Linux 64bit and OSX. But it can be used for free.
+nGen is _not_ open source, so it is not possible to createa nGenObject in Blue, like the JMask Object, and to have it ditributed with Blue.
 
 ![nGen](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen.jpg)
 
