@@ -29,8 +29,7 @@ Advantages and disadvantages i experienced with these different text-based CAACs
 
 **AthenaCL**
 
-In a recent piece of mine I was using AthenaCL in an External SoundObject. The command line is:
-python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
+In a recent piece of mine I was using AthenaCL in an External SoundObject. AthenaCl is a program that prints out to screen (sdtout), so the command to get the score back in Blue is: python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
 
 A species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. I liked the "attaquiness" of the word so i used it several times in this composition.
 
@@ -65,6 +64,18 @@ Con:
 * lot of options, so it's not a program that I could master in a day. Took me a week.
 
 **JMask/CMask**
+
+From the Blue manual: “JMask is GUI score generating soundObject based on Andre Bartetzki's CMask . JMask currently supports all features of CMask except field precision.”
+
+The Jmask Object is pretty straigthforward, mostly because Cmask itself is pretty basic. It is logical to have it as a GUI, whereas perhaps nGen but certainly AthenaCL would loose its transparacy as a GUI. Choosing from a lot of options in a GUI, and after having chosen an option new options for that option appear...such a program would have a much better readabilty as text to my opinion. But for Jmask – the GUI works.
+
+After a P-field you can double click and enter a description.
+
+There is no seed, so every run the produced values will depend on your systems clock.
+
+Something to keep in mind, when working with Tendency Masks in Jmask, is that the upper and lower limits are represented into 2 different Table GUIs: one for High Value, the other for Low Value. It does not matter if your High Mask was lower than you Lower Mask, it will still produce correct values?!
+
+By pushing a P-field up or down, you change the P-field without loosing the information.
 
 Pro:
   * easy to generate clouds
