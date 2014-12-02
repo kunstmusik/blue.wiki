@@ -99,7 +99,7 @@ and here is another example using the same material but now with seed 10: [nGen_
 It is easy to specify moves in time: P2 in the example shows a rhythmic pattern that goes from a whole beat to later a random choice between 8th and 16th.
 The possibility to use note notation in P5 lets you create chords. It creates values with the same start and end times when you write ":" between the notes.
 
-Also, as you can read in this example, Mikel explains why P5 is evaluated first before P3.
+In nGen, P-fields are calculated one at the time, in the order it is read from top to bottom. This makes it possible to extract information from one P-filed to another and put that to use. As you can read in this example above, Mikel explains why P5 is evaluated first before P3.
 
 Pro:	
 * can produce clear rhythmic patterns
