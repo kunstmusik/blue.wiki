@@ -65,15 +65,14 @@ Con:
 
 **JMask/CMask**
 
-From the Blue manual: “JMask is GUI score generating soundObject based on Andre Bartetzki's CMask . JMask currently supports all features of CMask except field precision.”
+From the Blue manual: “JMask is GUI score generating soundObject based on André Bartetzki's CMask . JMask currently supports all features of CMask except field precision.”
 
-The Jmask Object is pretty straigthforward, mostly because Cmask itself is pretty basic. It is logical to have it as a GUI, whereas perhaps nGen but certainly AthenaCL would loose its transparacy as a GUI. Choosing from a lot of options in a GUI, and after having chosen an option new options for that option appear...such a program would have a much better readabilty as text to my opinion. But for Jmask – the GUI works.
+The Jmask Object is pretty straigthforward, mostly because Cmask itself is pretty basic. It is logical to have it as a GUI, whereas perhaps nGen but certainly AthenaCL would loose its transparacy in the form of a GUI. Choosing from a lot of options in a GUI, and after having chosen an option new options for that option appear...such a program would have a much better readabilty as text to my opinion. For Jmask – the GUI works.
 
 After a P-field you can double click and enter a description.
 
-There is no seed, so every run the produced values will depend on your systems clock.
-
-Something to keep in mind, when working with Tendency Masks in Jmask, is that the upper and lower limits are represented into 2 different Table GUIs: one for High Value, the other for Low Value. It does not matter if your High Mask was lower than you Lower Mask, it will still produce correct values?!
+There is no seed, so every run the produced values will depend on your systems clock. You'll have to Freeze the JMask Object to keep the events.
+Something else to keep in mind when working with the Tendency Masks in Jmask: the upper and lower limits of the Mask are represented with 2 different Table GUIs: one for High Value, the other for Low Value. In Blue it does not matter if your High Mask was (accidentally) lower than you Lower Mask, it will still produce correct values.
 
 By pushing a P-field up or down, you change the P-field without loosing the information.
 
