@@ -89,6 +89,7 @@ rnd uni
 mask [.2 5] [.4 5.5] prec 1
 
 produces these values:
+
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D.jpg)
 
 while: 
@@ -101,6 +102,7 @@ rnd uni
 mask (.2 5) (.4 5.5) prec 1
 
 produces this:
+
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%29.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%29.jpg)
 ***
 
