@@ -79,7 +79,7 @@ By pushing a P-field up or down, you change the P-field without loosing the info
 ***
 
 I do not use CMask very day and there is something regarding the mask grammar i tend to forget:
-the difference in result between xxx mask [.2 5] [.4 5.5] prec 1 and xxx mask (.2 5) (.4 5.5) prec 1
+the difference in result between **xxx mask [.2 5] [.4 5.5] prec 1** and **xxx mask (.2 5) (.4 5.5) prec 1**
 
 f 0 20  
 p1 const 1
@@ -92,7 +92,7 @@ produces these values:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D.jpg)
 
-while: 
+while the next CMask file produces: 
 
 f 0 20  
 p1 const 1
