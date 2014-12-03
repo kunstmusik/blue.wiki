@@ -76,6 +76,86 @@ Something else to keep in mind when working with the Tendency Masks in Jmask: th
 
 By pushing a P-field up or down, you change the P-field without loosing the information.
 
+I do not use CMask very day and there is something regarding the mask grammar i tend to forget:
+the difference in result between xxx mask [.2 5] [.4 5.5] prec 1 and xxx mask (.2 5) (.4 5.5) prec 1
+
+***
+f 0 20  
+p1 const 1
+p2 const 1
+p3 				
+rnd uni
+mask [.2 5] [.4 5.5] prec 1
+
+produces:
+
+; ------- begin of field 1 --- seconds: 0.00 - 20.00 --------
+;ins	time	dur
+
+i1	0	0.3	
+i1	1	0.6	
+i1	2	0.7	
+i1	3	1	
+i1	4	1.2	
+i1	5	1.6	
+i1	6	1.8	
+i1	7	2.2	
+i1	8	2.3	
+i1	9	2.5	
+i1	10	2.7	
+i1	11	3	
+i1	12	3.2	
+i1	13	3.5	
+i1	14	3.6	
+i1	15	4.1	
+i1	16	4.1	
+i1	17	4.6	
+i1	18	4.9	
+i1	19	5	
+
+; ------- end of field 1 --- number of events: 20 -------
+
+and 
+
+f 0 20  
+p1 const 1
+p2 const 1
+p3 				
+rnd uni
+mask (.2 5) (.4 5.5) prec 1
+
+produces:
+
+; ------- begin of field 1 --- seconds: 0.00 - 20.00 --------
+;ins	time	dur
+
+i1	0	5.3	
+i1	1	5.1	
+i1	2	5.3	
+i1	3	5.5	
+i1	4	5.3	
+i1	5	5.3	
+i1	6	5.3	
+i1	7	5.3	
+i1	8	5.2	
+i1	9	5.4	
+i1	10	5.4	
+i1	11	5.5	
+i1	12	5.4	
+i1	13	5.1	
+i1	14	5.5	
+i1	15	5.1	
+i1	16	5.4	
+i1	17	5.5	
+i1	18	5.5	
+i1	19	5.2	
+
+; ------- end of field 1 --- number of events: 20 -------
+
+
+***
+
+
 Pro:
   * easy to generate clouds
   * having it as a GUI in Blue (Jmask)
