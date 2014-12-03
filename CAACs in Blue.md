@@ -102,6 +102,7 @@ rnd uni
 mask (.2 5) (.4 5.5) prec 1
 
 produces this:
+
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%292.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%292.jpg)
 ***
 
