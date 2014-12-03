@@ -87,7 +87,7 @@ produces these values:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D.jpg)
 
-while the next CMask file produces: 
+and the other CMask file: 
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%29file.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%29file.jpg)
 
