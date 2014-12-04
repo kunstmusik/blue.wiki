@@ -27,7 +27,7 @@ But there are other Note Processors in Blue; they are Post Processors that can m
 
 Advantages and disadvantages i experienced with these different text-based CAACs in Blue are:
 
-**AthenaCL**
+# **AthenaCL**
 
 In a recent piece of mine I was using AthenaCL in an External SoundObject. AthenaCl is a program that prints out to screen (sdtout), so the command to get the score back in Blue is: python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
 
@@ -91,7 +91,7 @@ produces this:
 
 Some remarks on JMask:
 * after a P-field you can double click and enter a description.
-* there is no seed, so every run the produced values will depend on your systems clock. You'll have to Freeze the JMask Object to keep the events.
+* there is no seed, so every run the produced values will depend on your systems clock. You'll have to Freeze the JMask Object to keep the events. The only way to keep the score result is to Freeze the Jmask Object and to do so several times. Then choose the one you like.
 * something else to keep in mind when working with the Tendency Masks in Jmask: the upper and lower limits of the Mask are represented with 2 different Table GUIs: one for High Value, the other for Low Value. In Blue it does not matter if your High Mask was (accidentally) lower than you Lower Mask, it will still produce correct values.
 * by pushing a P-field up or down, you change the P-field without loosing the information.
 * there is no precision factor in JMask (in CMask there is)
@@ -105,8 +105,6 @@ Pro:
 Con:	
   * no seed available, so no exact repetitions possible
   * perhaps too simplistic / limited
-
-The only way to keep the score result is to Freeze the Jmask Object and to do so several times. Then choose the one you like.
 
 **nGen**
 
