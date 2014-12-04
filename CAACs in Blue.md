@@ -55,13 +55,13 @@ AthenaCL is master in generating crazy and unexpected structures. Impossible to 
 AthenaCL has other options, like manipulating pitch structures. These are options that can not be used inside Blue.
 
 Pro:	
-1. the unexpected factor; you never what kind of structure will be produced
-2. can be used in Blue (with some effort)
+* the unexpected factor; you never what kind of structure will be produced
+* can be used in Blue (with some effort)
 
 Con: 	
-1. there is no seed, so on every run you get different results. The composition will be different every time and the piece is never finished?!
-2. Python-based, so takes some seconds to get backs the results
-3. lot of options, so it's not a program that I could master in a day. Took me a week.
+* there is no seed, so on every run you get different results. The composition will be different every time and the piece is never finished?!
+* Python-based, so takes some seconds to get backs the results
+* lot of options, so it's not a program that I could master in a day. Took me a week.
 
 **JMask/CMask**
 
