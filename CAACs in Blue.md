@@ -69,7 +69,7 @@ Con:
 
 From the Blue manual: “JMask is GUI score generating soundObject based on André Bartetzki's CMask . JMask currently supports all features of CMask except field precision.”
 
-The Jmask Object is pretty straigthforward, mostly because Cmask itself is pretty basic. It is logical to have it as a GUI, whereas perhaps nGen but certainly AthenaCL would loose its transparency in the form of a GUI. Choosing from a lot of options in a GUI, and after having chosen an option new options for that option appear...such a program would have a much better readability as text to my opinion. For Jmask – the GUI works very intuitive for quick modelling of data, but i find that the text-based CMask forces you to think better on how you want to coordinate your event streams.
+The Jmask Object is pretty straigthforward, mostly because Cmask itself is pretty basic. It is logical to have it as a GUI, whereas perhaps nGen but certainly AthenaCL would loose its transparency in the form of a GUI. Choosing from a lot of options in a GUI, and after having chosen an option new options for that option appear...in my opinion such a program would have a much better readability as text. For Jmask – the GUI works very intuitive for quickly modelling events, but i find that the text-based CMask forces you to think better on how you want to coordinate your event streams. It's great to have both JMask and CMask available inside Blue.
 
 ***
 
