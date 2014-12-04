@@ -76,7 +76,7 @@ The Jmask Object is pretty straigthforward, mostly because Cmask itself is prett
 I do not use CMask very day and there is something regarding the mask grammar i tend to forget:
 the difference in result between **xxx mask [.2 5] [.4 5.5] prec 1** and **xxx mask (.2 5) (.4 5.5) prec 1**
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5Dfile2.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5Dfile2.jpg)
+![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D3.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D3.jpg)
 
 produces these values:
 
@@ -84,11 +84,12 @@ produces these values:
 
 and the other CMask file: 
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%29file.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%29file.jpg)
+![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%293.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%293.jpg)
 
 produces this:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%292.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%292.jpg)
+
 ***
 
 Some remarks on JMask:
