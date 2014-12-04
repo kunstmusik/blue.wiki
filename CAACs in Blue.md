@@ -27,6 +27,7 @@ But there are other Note Processors in Blue; they are Post Processors that can m
 
 I like to share my thoughts on the different text-based CAACs in Blue.
 
+
 **AthenaCL**
 
 In a recent piece of mine I was using AthenaCL in an External SoundObject. AthenaCl is a program that prints out to screen (sdtout), so the command to get the score back in Blue is: python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
@@ -62,6 +63,7 @@ Con:
 * there is no seed, so on every run you get different results. The composition will be different every time and the piece is never finished?!
 * Python-based, so takes some seconds to get backs the results
 * lot of options, so it's not a program that I could master in a day. Took me a week.
+
 
 **JMask/CMask**
 
@@ -105,6 +107,7 @@ Pro:
 Con:	
   * no seed available, so no exact repetitions possible
   * perhaps too simplistic / limited
+
 
 **nGen**
 
