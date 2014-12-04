@@ -95,7 +95,7 @@ The last example seems a bit silly in a way: internally, CMask starts time befor
 
 Some remarks on JMask:
 * after a P-field you can double click and enter a description.
-* there is no seed, so every run the produced values will depend on your systems clock. You'll have to Freeze the JMask Object to keep the events. The only way to keep the score result is to Freeze the Jmask Object and to do so several times. Then choose the one you like.
+* there is no seed, so every run the produced values will depend on your systems clock. The only way to keep the score result is to Freeze the Jmask Object and to do so several times. Then choose the one you like.
 * something else to keep in mind when working with the Tendency Masks in Jmask: the upper and lower limits of the Mask are represented with 2 different Table GUIs: one for High Value, the other for Low Value. In Blue it does not matter if your High Mask was (accidentally) lower than you Lower Mask, it will still produce correct values.
 * by pushing a P-field up or down, you change the P-field without loosing the information.
 * there is no precision factor in JMask (in CMask there is)
