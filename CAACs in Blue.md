@@ -73,10 +73,10 @@ The Jmask Object is pretty straigthforward, mostly because Cmask itself is prett
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.jpg)
 
-and the result on a sample that contsists of several beeps: [http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg)
+and the result on a sample that contsists of several beeps: [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg)
 
 It is easy and fun tweaking the lines and trying out the different parameters in CMask in the JMask GUI!
-What You See Is What You Get. 
+What You See Is What You Get. When you need real precision in timing or turning points, you'd better use the textual environment of CMask and call it as an External SoundObject, as it is not possible to give exact values in JMask.
 
 ***
 
