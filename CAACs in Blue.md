@@ -153,7 +153,13 @@ For sure, i like its speed, and speed is an important thing if you are working i
 
 **Note Processors in Blue**
 
-It is a great way to be able to make variations on an Object using these Note Processors.
+It is a great way to be able to make variations on an Object using these Note Processors. Again, from the Blue Manual: "NoteProcessors are applied after the notes of a SoundObject, Layer, LayerGroup, or Score are generated and before time behavior is applied. Processing starts with the first NoteProcessor in the chain and the results of that are passed down the chain."
+
+So here is an example as a variation on the JMask example (see JMask/CMask section). 
+
+![JMask_Note_Processor.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor.jpg)
+
+P4 is multiplied by 0.2 - P4 stands for the grain pointer in the Instrument. It is a nice variation on the [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg) from the example above, that is now seen as basic material: [JMask_Note_Processor.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor.ogg)
 
 Pro:
 * they are a fundamental part of Blue. They are well documented.
