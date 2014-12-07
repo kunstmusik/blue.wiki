@@ -153,13 +153,13 @@ For sure, i like its speed, and speed is an important thing if you are working i
 
 **Note Processors in Blue**
 
-It is great to be able to make variations on an Object using the Note Processors. Again, a quote from the Blue Manual: "NoteProcessors are applied after the notes of a SoundObject, Layer, LayerGroup, or Score are generated and before time behavior is applied. Processing starts with the first NoteProcessor in the chain and the results of that are passed down the chain."
+Objects in Blue can been seen as basic material. It is great to be able to make variations on an Object using the Note Processors. Again, a quote from the Blue Manual: "NoteProcessors are applied after the notes of a SoundObject, Layer, LayerGroup, or Score are generated and before time behavior is applied. Processing starts with the first NoteProcessor in the chain and the results of that are passed down the chain."
 
-So here is an example as a variation on the JMask example above (see JMask/CMask section). 
+So here is an example of the Note Processor, applied to the JMask example above (see JMask/CMask section). 
 
 ![JMask_Note_Processor.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor.jpg)
 
-P4 is multiplied by 0.2 - P4 stands for the grain pointer in the Instrument. It produces a nice variation on the [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg) .Objects in Blue can been seen as basic material. Here is the result: [JMask_Note_Processor.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor.ogg)
+P4 is multiplied by 0.2 - P4 stands for the grain pointer in the Instrument. It produces a nice variation on the [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg) from above. It follows the movements of all the P-fileds, but the grain pointer time is 10 x shorter: [JMask_Note_Processor.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor.ogg)
 
 Pro:
 * they are a fundamental part of Blue, so easy to apply 
