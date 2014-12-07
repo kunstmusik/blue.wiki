@@ -73,8 +73,7 @@ The Jmask Object is pretty straigthforward, mostly because Cmask itself is prett
 
 ***
 
-I do not use CMask very day and there is something regarding the mask grammar i tend to forget:
-the difference in result between **xxx mask [.2 5] [.4 5.5] prec 1** and **xxx mask (.2 5) (.4 5.5) prec 1**
+Regarding the CMask grammar i tend to forget the difference in result between **xxx mask [.2 5] [.4 5.5] prec 1** and **xxx mask (.2 5) (.4 5.5) prec 1**
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D3.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D3.jpg)
 
