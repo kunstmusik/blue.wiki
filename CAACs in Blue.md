@@ -17,7 +17,7 @@ Not a very intuitive way.
 Today I evoke AthenaCL from within Blue (in a External SoundObject). If I am not entirely happy with its sounding result, I change a bit of the AthenaCL code and try again – and again if necessary – until I am staisfied with the result.
 At a later stage in the composition work I can easily adjust this code again to match the rest of the composition.
 
-There are several CAACs and they all seem to have their own strenght. AthenaCL, for example, can produce weird and interesting structures, while Cmask – even more in the form of Jmask in Blue – is pretty transparent and can easily produce material for granulation and get movements of events in time. nGen is yet another CAAC that I wanted to explore for the sake of this article. It seems to me to be able to produce great rythmic patterns in a musically sensible way.
+There are several CAACs and they all seem to have their own strenght. AthenaCL, for example, can produce weird and interesting structures, while Cmask – even more in the form of Jmask in Blue – is pretty transparent and can easily produce material for granulation and get movements of events in time. nGen is yet another CAAC that I always wanted to explore. For the sake of this article i have done so. It seems to me to be able to produce great rythmic patterns in a musically sensible way.
 
 Common Music3 was on my list too, but I could not get it to work on a 64bit Linux machine. So I had to let go.
 Maybe sometime in the future i will investigate CM2 - which is text-based. Perhaps the problem for me will be that CM, like Python, is in fact Lisp - yet another language to learn is not very appealing to me...
