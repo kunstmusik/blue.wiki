@@ -25,9 +25,6 @@ Maybe sometime in the future i will investigate CM2 - which is text-based. Perha
 Last but not least, there are some Note Processors already available in Blue. Some of them are Python or Clojure based, so, for me as a non-programmer, not accessible. 
 But there are other Note Processors in Blue; they are Post Processors that can manipulate the generated score even more, so that makes it easy to adapt the final result at a later stage in the composition work. Or to make several instances of the same basic material (Object) and produce small variations on them. And then rescale it etc etc.
 
-I like to share my thoughts on the different text-based CAACs in Blue.
-
-
 **AthenaCL**
 
 In a recent piece of mine I was using AthenaCL in an External SoundObject. AthenaCl is a program that prints out to screen (sdtout), so the command to get the score back in Blue is: python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
