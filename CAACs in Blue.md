@@ -79,15 +79,20 @@ What You See Is What You Get, but you have to understand that the window present
 
 ***
 
-Regarding the CMask grammar i do sometimes tend to forget the difference in result between **xxx mask [.2 5] [.4 5.5] prec 1** and **xxx mask (.2 5) (.4 5.5) prec 1**
+Regarding the CMask grammar i do sometimes tend to forget the difference in result between **xxx mask [.2 5] [.4 5.5] prec 1** and **xxx mask (.2 5) (.4 5.5) prec 1** - where the Mask function has (lower boundary)(higher boundary) pairs.
 
+1st example with, using "xxx mask [.2 5] [.4 5.5] xxx" in p3
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D3.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D3.jpg)
 
 produces these values:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D.jpg)
 
-and the other CMask file: 
+Translation to JMask for this first example is:
+
+![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex1.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex1.jpg)
+
+and the second CMask file, using "xxx mask (.2 5) (.4 5.5) xxx" in p3: 
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%293.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%293.jpg)
 
@@ -95,7 +100,11 @@ produces this:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%292.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%292.jpg)
 
-The last example seems a bit silly in a way: internally, CMask starts time before .2 seconds and continues until the 20 seconds is reached (f 0 20). Here, there is no other time value given than .2 - i could have given it 5 or 12 seconds with the same end result. But it shows the effect of the difference between [] and (). 
+Translation to JMask for the second example would be:
+
+![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2.jpg)
+
+The last example seems a bit silly in a way: internally, CMask starts time before .2 seconds and continues until the 20 seconds is reached (because f 0 20). Here, there is no other time value given than .2 - i could have given it 5 or 12 seconds with the same end result. But it shows the effect of the difference between [] and (). 
 ***
 
 Some remarks on JMask:
