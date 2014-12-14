@@ -75,7 +75,7 @@ Choosing from a lot of options in a GUI like the one of JMask, but after having 
 and the result on a sample that consists of several beeps: [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg)
 
 It is easy and fun tweaking the lines and trying out the different parameters in CMask in the JMask GUI!
-What You See Is What You Get. When you need real precision in timing or turning points, you'd better use the text-based environment of CMask and address it as an External SoundObject, as it is not possible to give exact values in JMask.
+What You See Is What You Get, but you have to understand that the window presentation of JMask covers the whole length of the JMask Object, whether you have rescaled it or not. Breaking Points you enter are relative in timing to that fact. In the occasion you need real precision in timing or turning points, you'd better use the text-based environment of CMask and address it as an External SoundObject, as it is not possible to give exact values in JMask.
 
 ***
 
