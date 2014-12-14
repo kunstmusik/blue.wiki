@@ -104,7 +104,12 @@ Translation to JMask for the second example would be:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2.jpg)
 
-The last example seems a bit silly in a way: internally, CMask starts time before .2 seconds and continues until the 20 seconds is reached (because f 0 20). Here, there is no other time value given than .2 - i could have given it 5 or 12 seconds with the same end result. But it shows the effect of the difference between [] and (). 
+The last example seems a bit silly in a way: internally, CMask starts time before .2 seconds and continues until the 20 seconds is reached (because f 0 20). Here, there is no other time value given than .2 - i could have given it 5 or 12 seconds with the same end result. So I'd get the same results for the second example in JMask this way:
+
+![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2b.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2b.jpg)
+
+with no time settings at all!
+
 ***
 
 Some remarks on JMask:
