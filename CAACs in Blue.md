@@ -1,4 +1,6 @@
-Author: Menno Knevel
+_Author: Menno Knevel_
+_Date: december 2014_
+_Blue version: 2.5.14_
 
 First some background:
 I do my composition work alone. Blue is my main composition program.
@@ -29,7 +31,7 @@ But there are other Note Processors in blue; they are Post Processors that can m
 
 In a recent piece of mine I was using AthenaCL in an External SoundObject. AthenaCl is a program that prints out to screen (sdtout), so the command to get the score back in Blue is: python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
 
-In the piece I transformed and manipulated the name of a species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. I liked the "attaquiness" of the word so i used it several times in this composition.
+In the piece I transformed and manipulated the name of a species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. I liked that word being very "stacatto" - so i used it several times in this composition.
 
 The way to implement AthenaCL in blue:
 ![InterpolationFill](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_if2.jpg)
@@ -48,9 +50,9 @@ and the result:[AthenaCL_LG.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20
 
 In AthenaCL there are a dozen [TextureModules](http://www.flexatone.org/static/docs/athenacl/www/tmref.htm) (like InterpolationFill and LineGroove) and they all have a big impact on the result.
 
-AthenaCL is master in generating crazy and unexpected structures. It is impossible to generate them otherwise (unless your name is Frank Zappa) and can be a good partner for inspiration.
+AthenaCL is master in generating crazy and unexpected structures. It is nearly impossible to generate them otherwise (unless your name is Frank Zappa) and can be a good partner for inspiration.
 
-AthenaCL has other options, like manipulating pitch structures. These are options that can not be used inside blue.
+AthenaCL has other options, like making clones or viewing the result in an image. These are options that can not be used inside blue.
 
 Pro:	
 * the unexpected factor; you never can predict exactly what kind of structure will be produced
@@ -64,18 +66,18 @@ Con:
 
 **JMask/CMask**
 
-From the Blue manual: “JMask is GUI score generating soundObject based on André Bartetzki's CMask . JMask currently supports all features of CMask except field precision.”
+From the blue manual: “JMask is GUI score generating soundObject based on André Bartetzki's CMask . JMask currently supports all features of CMask except field precision.”
 
 The Jmask Object is pretty straigthforward, mostly because Cmask itself is pretty basic. It is logical to have it as a GUI, whereas certainly AthenaCL would loose its transparency in the form of a GUI. This might also be the case for nGen, the CAAC i will discuss later.
 
-Choosing from a lot of options in a GUI like the one of JMask, but after having chosen an option new options for that option appear...in my opinion such a CAAC program would have a much better readability as text. In Jmask, the GUI works very intuitive for quickly modeling events, but I find that the text-based CMask forces you to think more clear on how you want to coordinate your event streams **exactly**. Of course, this would mean that you have to install CMask on your machine as well. Once you have, it's great to have both JMask and CMask available inside blue.
+Choosing from a lot of options in a GUI like the one of JMask, but after having chosen an option new options for that option appear...in my opinion such a CAAC program would have a much better readability as text. In Jmask, the GUI works very intuitive for quickly modeling events, but I find that the text-based CMask forces you to think more clear on how you want to coordinate your event streams **exactly**. Of course, this would mean that you have to install CMask on your machine as well. It's great to have both JMask and CMask available inside blue.
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask2.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor2.jpg)
 
 and the result on a sample that consists of several beeps: [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg)
 
-It is easy and fun tweaking the lines and trying out the different parameters in CMask in the JMask GUI!
-What You See Is What You Get, but you have to understand that the window presentation of JMask covers the whole length of the JMask Object, whether you have rescaled it or not. Breaking Points you enter are relative in timing to that fact. In the occasion you need real precision in timing or turning points, you'd better use the text-based environment of CMask and address it as an External SoundObject, as it is not possible to give exact values in JMask.
+It is easy and fun tweaking the lines and trying out the different parameters in CMask in the JMask GUI.
+What You See Is What You Get, but you have to understand that the window presentation of JMask covers the whole length of the JMask Object, whether you have rescaled it or not. Breaking Points you enter are relative in timing to that rescaled Object. In the occasion you need real precision in timing for your turning points, you'd better use the text-based environment of CMask and address it as an External SoundObject, as it is not possible to give exact values in JMask.
 
 ***
 
@@ -104,7 +106,7 @@ Translation to JMask for the second example would be:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2.jpg)
 
-The last example seems a bit silly in a way: internally, CMask starts time before .2 seconds and continues until the 20 seconds is reached (because f 0 20). Here, there is no other time value given than .2 - i could have given it 5 or 12 seconds with the same end result. So I'd get the same results for the second example in JMask this way:
+The last example seems a bit silly in a way: internally, CMask starts time before .2 seconds and continues until the 20 seconds is reached (because f 0 20). Here, there is no other time value given than .2 - i could have given it 5 or 12 seconds with the same end result. So this would give me the same results for the second example in JMask:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2b.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2b.jpg)
 
@@ -149,7 +151,7 @@ and here is another example using the same material but now with seed 10: [nGen_
 It is easy to specify progression in time: p2 in the example shows a rhythmic pattern that goes from a whole beat to a random choice between the 8th and 16th beat.
 The possibility to use note notation in p5 allows you to create chords. It creates values with the same start and end time when you write ":" between the notes.
 
-In nGen, p-fields are calculated one at the time, in the order it is read from top to bottom. This makes it possible to extract information from one p-field to another. As you can read in this example above, Mikel explains why p5 is evaluated first before p3.
+In nGen, p-fields are calculated one at the time, in the order it is read from top to bottom. This makes it possible to extract information from one p-field to another, as you can read in this example above regarding p5 and p3. The text from Mikel Kuehn explains why p5 is evaluated first.
 
 Pro:	
 * can produce clear rhythmic patterns
