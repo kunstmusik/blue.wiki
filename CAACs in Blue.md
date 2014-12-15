@@ -1,6 +1,4 @@
 _Author: Menno Knevel_
-_Date: december 2014_
-_Blue version: 2.5.14_
 
 First some background:
 I do my composition work alone. Blue is my main composition program.
@@ -183,8 +181,10 @@ Pro:
 Con:
 * none that i can think of, so this is in fact a pro and not a con...
 
+***
 
-.....nearly ready....
+_date: december 2014_, 
+_blue version: 2.5.14_
 
 Downloads:
 
