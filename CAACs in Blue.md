@@ -25,6 +25,8 @@ Maybe sometime in the future i will investigate CM2 - which is text-based. Perha
 Last but not least, there are some Note Processors already available in Blue. Some of them are Python or Clojure based, which means that they are not accessible for me as a non-programmer.
 But there are other Note Processors in blue; they are Post Processors that can manipulate the generated score even more, so it is easy to adapt the final result at a later stage in the composition work. It is also possible to generate several instances of the same basic material (Object) and create small variations on them. And then rescale it etc etc.
 
+_In order to get an accurate translation from the events generated from AthenaCL, CMask or nGen as standalone programs to those programs used inside blue as External SoundObjects/JMask, you should set "scaling" in the SoundObject Properties to "None". This should provide a 1:1 copy._
+
 **AthenaCL**
 
 In a recent piece of mine I was using AthenaCL in an External SoundObject. AthenaCl is a program that prints out to screen (sdtout), so the command to get the score back in Blue is: python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
@@ -68,14 +70,14 @@ From the blue manual: “JMask is GUI score generating soundObject based on Andr
 
 The Jmask Object is pretty straigthforward, mostly because Cmask itself is pretty basic. It is logical to have it as a GUI, whereas certainly AthenaCL would loose its transparency in the form of a GUI. This might also be the case for nGen, the CAAC i will discuss later.
 
-Choosing from a lot of options in a GUI like the one of JMask, but after having chosen an option new options for that option appear...in my opinion such a CAAC program would have a much better readability as text. In Jmask, the GUI works very intuitive for quickly modeling events, but I find that the text-based CMask forces you to think more clear on how you want to coordinate your event streams **exactly**. Of course, this would mean that you have to install CMask on your machine as well. It's great to have both JMask and CMask available inside blue.
+Choosing from a lot of options in a GUI like the one of JMask, but after having chosen an option new options for that option appear...in my opinion such a CAAC program would have a much better readability as text and _not_ as a GUI. In Jmask, the GUI works very intuitive for quickly modeling events, but I find that the text-based CMask forces you to think more clear on how you want to coordinate your event streams **exactly**. Of course, this would mean that you have to install CMask on your machine as well. It's great to have both JMask and CMask available inside blue.
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask2.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor2.jpg)
 
 and the result on a sample that consists of several beeps: [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg)
 
 It is easy and fun tweaking the lines and trying out the different parameters in CMask in the JMask GUI.
-What You See Is What You Get, but you have to understand that the window presentation of JMask covers the whole length of the JMask Object, whether you have rescaled it or not. Breaking Points you enter are relative in timing to that rescaled Object. In the occasion you need real precision in timing for your turning points, you'd better use the text-based environment of CMask and address it as an External SoundObject, as it is not possible to give exact values in JMask.
+What You See Is What You Get, but you have to understand that the window presentation of JMask covers the whole length of the JMask Object, whether you have rescaled it or not. Breaking Points you enter are relative in timing to that rescaled Object. In the occasion you need real precision in timing for your break points, you'd better use the text-based environment of CMask and address it as an External SoundObject, as it is not possible to give exact values in JMask.
 
 ***
 
@@ -104,7 +106,7 @@ Translation to JMask for the second example would be:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2.jpg)
 
-The last example seems a bit silly in a way: internally, CMask starts time before .2 seconds and continues until the 20 seconds is reached (because f 0 20). Here, there is no other time value given than .2 - i could have given it 5 or 12 seconds with the same end result. So this would give me the same results for the second example in JMask:
+The last example seems a bit silly in a way: it is only to show the difference in use of [] and (). Internally, CMask starts time before .2 seconds and continues until the 20 seconds is reached (because f 0 20). Here, there is no other time value given than .2 - i could have given it 5 or 12 seconds with the same end result. So this would give me the same results for the second example in JMask:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2b.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex2b.jpg)
 
@@ -116,7 +118,7 @@ Some remarks on JMask:
 * after a p-field you can double click and enter a description.
 * there is no seed, so every run the produced values will depend on your systems clock. The only way to keep the score result is to Freeze the Jmask Object and to do so several times. Then choose the one you like.
 * something else to keep in mind when working with the Tendency Masks in Jmask: the upper and lower limits of the Mask are represented with 2 different Table GUIs: one is High Value, the other is Low Value. In blue it does not matter if your upper limit was (accidentally) lower than your lower limit, it will still produce correct values.
-* by pushing a p-field up or down, you change the p-field without loosing the information.
+* by pushing a p-field up or down, you change the p-field number without loosing the information.
 * there is no precision factor in JMask (in CMask there is)
 
 Pro:
