@@ -106,7 +106,7 @@ Translation to JMask for the second example would be:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294_JMask.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294_JMask.jpg)
 
-This shows the difference in use of [] and () and their translation to JMask. The second example allows break points to be set in seconds, while [] just sets the lower and higher boundaries.
+This shows the difference in use of [ ] and ( ) and their translation to JMask. The second example allows break points to be set in seconds, while [ ] just sets the lower and higher boundaries.
 
 ***
 
