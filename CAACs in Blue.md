@@ -96,11 +96,11 @@ Translation to JMask for this first example is:
 
 and the second CMask file, using "xxx mask (.2 5) (.2 5.5) xxx" in p3: 
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%293.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%293.jpg)
+![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294.jpg)
 
 produces this:
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%292.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%292.jpg)
+![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294_data.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294_data.jpg)
 
 Translation to JMask for the second example would be:
 
