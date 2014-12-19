@@ -4,34 +4,35 @@ First some background:
 I do my composition work alone. Blue is my main composition program.
 At the moment, this is my work flow: there is this poet that gives me a finished poem as a starting point for a sound composition. Next step is that I am looking for sound material that fits this text. Or, I have found an interesting sound and wonder if there's a poem that fits it. I like (and sometimes need!) the feedback I get from Computer-Aided Algorithmic Composition (CAAC). It triggers ideas like a sparring partner does.
 
-I am not a programmer but do like to make use of the broad possibilities of Csound together with blue. So, when using a CAAC, I have to trust my ears and taste to evaluate the auditive feedback of the generated score list. Empirically, I gently manipulate the code of the CAAC in order to understand its effects on the score list.
-This is the way i learn and choose the right generated score as basis material. 
-Not very scientific, but intuitive and clearly driven by my passion for Sound.
+I am not a programmer but do like to make use of the broad possibilities of Csound together with Blue. So, when using a CAAC, I have to trust my ears and taste to evaluate the auditive feedback of the generated score list. Empirically, I gently manipulate the code of the CAAC in order to understand its effects on the score list.
+This is the way i learn and choose the right generated score as basis material. Not very scientific, but intuitive and clearly driven by my passion for sound.
 
 I have made a serious attempt to master a programming language like Python, but somehow I lost the connection with sound and became unhappy and obstinate. It was too big a detour from my goal: score production.
-Conclusion: i'd better stick to some CAAC programs that already existed  and invest my time mastering these. These programs were developed with Csound and /or Midi data generation in mind, so the musical structuring is already there. 
+Conclusion: I'd better stick to some CAAC programs that already exist and invest my time mastering these. These programs were developed with Csound and/or MIDI data generation in mind, so the musical structuring is already there. 
 
 **One of the biggest advantages of blue is the possibility to integrate the use of text-based CAACs.**
-Before, when I was working with for example AthenaCL, I had this program running in a Python interpreter console, i had to copy the data it produced, and paste the data back in the Generic Score Object of Blue.
-Not a very intuitive way. 
-Today I evoke AthenaCL from within Blue (in a External SoundObject). If I am not entirely happy with its sounding result, I change a bit of the AthenaCL code and try again – and again if necessary – until I am statisfied with the result.
+Before, when I was working with programs like AthenaCL, I had the program running in a Python interpreter console, I had to copy the data it produced, and paste the data back in the Generic Score Object of Blue.
+This was not a very intuitive way of working. 
+Today I evoke AthenaCL from within Blue (in an External SoundObject). If I am not entirely happy with its sounding result, I change a bit of the AthenaCL code and try again – and again if necessary – until I am satisfied with the result.
 At a later stage in the composition work I can easily adjust this code again to match the rest of the composition.
 
-There are several CAACs and they all seem to have their own strength. AthenaCL, for example, can produce weird and interesting structures, while Cmask – even more in the form of Jmask in blue – is pretty transparent and can easily produce material for granulation and get movements of events in time. nGen is yet another CAAC that I always wanted to explore. For the sake of this article I have done so. It seems to me to be able to produce great rhythmic patterns in a musically sensible way.
+There are several CAACs and they all seem to have their own strengths. AthenaCL, for example, can produce weird and interesting structures, while CMask – even more in the form of JMask in blue – is pretty transparent and can easily produce material for granulation and get movements of events in time. nGen is yet another CAAC that I have always wanted to explore. For the sake of this article I have done so. It seems to me to be able to produce great rhythmic patterns in a musically sensible way.
 
 Common Music3 was on my list too, but I could not get it to work on a 64bit Linux machine. So I had to let go.
-Maybe sometime in the future i will investigate CM2 - which is text-based. Perhaps the problem for me will be that CM, like Python, is in fact Lisp - yet another language to learn is not very appealing to me...
+Maybe sometime in the future I will investigate CM2 - which is text-based. Perhaps the problem for me will be that CM is in fact Lisp - and like Python, yet another language to learn which is not very appealing to me...
 
 Last but not least, there are some Note Processors already available in Blue. Some of them are Python or Clojure based, which means that they are not accessible for me as a non-programmer.
-But there are other Note Processors in blue; they are Post Processors that can manipulate the generated score even more, so it is easy to adapt the final result at a later stage in the composition work. It is also possible to generate several instances of the same basic material (Object) and create small variations on them. And then rescale it etc etc.
+But there are other Note Processors in Blue; they are post-processors that can manipulate the generated score even more, so it is easy to adapt the final result at a later stage in the composition work. It is also possible to generate several instances of the same basic material (Object) and create small variations on them, then rescale it etc etc.
 
-_In order to get an accurate translation from the events generated from AthenaCL, CMask or nGen as standalone programs to those programs used inside blue as External SoundObjects/JMask, you should set "scaling" in the SoundObject Properties to "None". This should provide a 1:1 copy in events._
+_In order to get an accurate translation from the events generated from AthenaCL, CMask or nGen as standalone programs to those programs used inside Blue as External SoundObjects/JMask, you should set "scaling" in the SoundObject Properties to "None". This should provide a 1:1 copy in events._
 
 **AthenaCL**
 
-In a recent piece of mine I was using AthenaCL in an External SoundObject. AthenaCl is a program that prints out to screen (stdout), so the command to get the score back in Blue is: python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
+In a recent piece of mine I was using AthenaCL in an External SoundObject. AthenaCl is a program that prints out to screen (stdout), so the command to get the score back in Blue is: 
 
-In the piece I transformed and manipulated the name of a species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. I liked that word being very "stacatto" - so i used it several times in this composition.
+```python /to/path/blue/examples/soundObjects/athenaPipe.py $infile```
+
+In the piece I transformed and manipulated the name of a species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. I liked that word being very "stacatto" - so I used it several times in this composition.
 
 The way to implement AthenaCL in blue:
 ![InterpolationFill](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_if2.jpg)
@@ -41,7 +42,7 @@ One possible sounding result of this ExternalObject can be [AthenaCL_IF01.ogg](h
 and on a second run: [AthenaCL_IF02.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF02.ogg)
 
 You clearly hear that the results differ but have the same musical mood. One characteristic of AthenaCL is that it is not possible to set a global seed, so every time you run it, the result will be slightly different. The Texture (as it is called in AthenaCL) however is the same.
-The only way to keep a sequence is to freeze the External SoundObject (rightclick the SoundObject, choose the Freeze/UnFreeze SoundObject option) – and hope you like it when auditioning. If not, unfreeze and try again - until you are satisfied and just keep that one.
+The only way to keep a sequence is to freeze the External SoundObject (right-click the SoundObject, choose the Freeze/UnFreeze SoundObject option) – and hope you like it when auditioning. If not, unfreeze and try again - until you are satisfied and just keep that one.
 
 A quite different musical Texture, or mood, will emerge when you change the second line: “tmo if” to "tmo lg”:
 ![LineGroove](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_lg.jpg)
@@ -52,11 +53,11 @@ In AthenaCL there are a dozen [TextureModules](http://www.flexatone.org/static/d
 
 AthenaCL is master in generating crazy and unexpected structures. It is nearly impossible to generate them otherwise (unless your name is Frank Zappa) and can be a good partner for inspiration.
 
-AthenaCL has other options, like making clones or viewing the result in an image. These are options that can not be used inside blue.
+AthenaCL has other options, like making clones or viewing the result in an image. These are options that can not be used inside Blue.
 
 Pro:	
 * the unexpected factor; you never can predict exactly what kind of structure will be produced
-* can be used in blue (with some effort)
+* can be used in Blue (with some effort)
 * using athenaPipe.py in Blue allows you to set comments (after # is ignored)
 
 Con: 	
@@ -67,22 +68,22 @@ Con:
 
 **JMask/CMask**
 
-From the blue manual: “JMask is GUI score generating soundObject based on André Bartetzki's CMask. JMask currently supports all features of CMask except field precision.”
+From the Blue manual: “JMask is GUI score generating soundObject based on André Bartetzki's CMask. JMask currently supports all features of CMask except field precision.”
 
-The Jmask Object is pretty straigthforward, mostly because Cmask itself is pretty basic. It is logical to have it as a GUI, whereas certainly AthenaCL would loose its transparency in the form of a GUI. This might also be the case for nGen, the CAAC i will discuss later.
+The JMask Object is pretty straightforward, mostly because CMask itself is pretty basic. It is logical to have it as a GUI, whereas certainly AthenaCL would lose its transparency in the form of a GUI. This might also be the case for nGen, the CAAC I will discuss later.
 
-Choosing from a lot of options in a GUI like the one of JMask, but after having chosen an option new options for that option appear...in my opinion such a CAAC program would have a much better readability as text and _not_ as a GUI. In Jmask, the GUI works very intuitive for quickly modeling events, but I find that the text-based CMask forces you to think more clear on how you want to coordinate your event streams **exactly**. Of course, this would mean that you have to install CMask on your machine as well. It's great to have both JMask and CMask available inside blue.
+Choosing from a lot of options in a GUI like the one of JMask, but after having chosen an option new options for that option appear...in my opinion such a CAAC program would have a much better readability as text and _not_ as a GUI. In JMask, the GUI works very intuitive for quickly modeling events, but I find that the text-based CMask forces you to think more clearly on how you want to coordinate your event streams **exactly**. Of course, this would mean that you have to install CMask on your machine as well. It's great to have both JMask and CMask available inside Blue.
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask2.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor2.jpg)
 
 and the result on a sample that consists of several beeps: [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg)
 
 It is easy and fun tweaking the lines and trying out the different parameters in CMask in the JMask GUI.
-What You See Is What You Get, but you have to understand that the window presentation of JMask covers the whole length of the JMask Object, whether you have rescaled it or not. Breaking Points you enter are relative in timing to that rescaled Object. In the occasion you need real precision in timing for your break points, you'd better use the text-based environment of CMask and address it as an External SoundObject, as it is not possible to give exact values in JMask.
+What You See Is What You Get, but you have to understand that the window presentation of JMask covers the whole length of the JMask Object, whether you have rescaled it or not. Break-points you enter are relative in timing to that rescaled Object. In the occasion you need real precision in timing for your break points, you'd better use the text-based environment of CMask and address it as an External SoundObject, as it is not possible to give exact values in JMask.
 
 ***
 
-Regarding the CMask grammar i do sometimes tend to forget the difference in result between **xxx mask [.2 5] [.4 5.5] prec 1** and **xxx mask (.2 5) (.2 5.5) prec 1** - where the Mask function has (lower boundary)(higher boundary) pairs.
+Regarding the CMask grammar I do sometimes tend to forget the difference in result between **xxx mask [.2 5] [.4 5.5] prec 1** and **xxx mask (.2 5) (.2 5.5) prec 1** - where the Mask function has (lower boundary)(higher boundary) pairs.
 
 1st example with, using "xxx mask [.2 5] [.4 5.5] xxx" in p3
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D3.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D3.jpg)
@@ -113,8 +114,8 @@ This shows the difference in use of [ ] and ( ) and their translation to JMask. 
 
 Some remarks on JMask:
 * after a p-field you can double click and enter a description.
-* there is no seed, so every run the produced values will depend on your systems clock. The only way to keep the score result is to Freeze the Jmask Object and to do so several times. Then choose the one you like.
-* something else to keep in mind when working with the Tendency Masks in Jmask: the upper and lower limits of the Mask are represented with 2 different Table GUIs: one is High Value, the other is Low Value. In blue it does not matter if your upper limit was (accidentally) lower than your lower limit, it will still produce correct values.
+* there is no seed, so every run the produced values will depend on your systems clock. The only way to keep the score result is to Freeze the JMask Object and to do so several times. Then choose the one you like.
+* something else to keep in mind when working with the Tendency Masks in JMask: the upper and lower limits of the Mask are represented with 2 different Table GUIs: one is High Value, the other is Low Value. In Blue it does not matter if your upper limit was (accidentally) lower than your lower limit, it will still produce correct values.
 * by pushing a p-field up or down, you change the p-field number without loosing the information.
 * there is no precision factor in JMask (in CMask there is), but we get a precision factor using the "round" opcode in the instrument itself. Imagine, a frequency (440.6396386) was produced by JMask. Now in the instrument:
 
@@ -133,17 +134,17 @@ Con:
 
 **nGen**
 
-According to the creator of the program, Mikel Kuehn: "nGen is similar to Aleck Brinkman's Score11 (available from the Eastman Computer Music Center) and Andre Bartetzki's CMASK." Score11 is not freely available and will not be discussed here (i just don't have it).
+According to the creator of the program, Mikel Kuehn: "nGen is similar to Alexander Brinkman's Score11 (available from the Eastman Computer Music Center) and Andre Bartetzki's CMask." Score11 is not freely available and will not be discussed here (I just don't have it).
 
-Ngen is copyrighted by Mikel Kuehn, and is available for Intel machines running Linux 32bit, Linux 64bit and OSX. But it can be used for free.
-Since nGen is _not_ open source, it is not possible to create a nGenObject in blue like the JMask Object, and have it distributed with blue.
+nGen is copyrighted by Mikel Kuehn, and is available for Intel machines running Linux 32bit, Linux 64bit and OSX. But it can be used for free.
+Since nGen is _not_ open source, it is not possible to create a nGenObject in Blue like the JMask Object, and have it distributed with blue.
 
 ![http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen2.jpg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen2.jpg)
 
-The $outfile will be the name of a temporary file that nGen will write score data into. After the program is finished, blue will open up that temp file, read in the score data, and then remove the temp file.
-In nGen, as a standalone program, ftables are read back in, but in blue it does not work that way. You have to manually copy the ftables to the Tables section, and there remove the '>'. In blue, the design for the External SoundObject is that it expects to parse only i-statements and ignores other statements.
+The $outfile will be the name of a temporary file that nGen will write score data into. After the program is finished, Blue will open up that temp file, read in the score data, and then remove the temp file.
+In nGen, as a standalone program, ftables are read back in, but in Blue it does not work that way. You have to manually copy the ftables to the Tables section, and there remove the '>'. In Blue, the design for the External SoundObject is that it expects to parse only i-statements and ignores other statements.
 
-A big advantage of nGen is the seed - in the example rs(113). You can give a seed between 0 and 65536 and on every run you get the same random value sequence. This gives you full control over your sequences. It is even possible to reseed for every p-field.
+A big advantage of nGen is the seed - in the example rs(113). You can give a seed between 0 and 65536 and on every run you get the same random value sequence. This gives you full control over your sequences. It is even possible to re-seed for every p-field.
 Here is the result of the example that uses seed 113: [nGen_seed113.ogg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen_seed113.ogg)
 and here is another example using the same material but now with seed 10: [nGen_seed10.ogg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen_seed10.ogg)
 
@@ -161,26 +162,26 @@ Pro:
 Con:	
 * typos happen easy / strict code
 * code is not open source (yet)
-* available for OSX intel, Linux32bit intel and Linux64bit intel only
+* available for OSX Intel, Linux32bit Intel and Linux64bit Intel only
 
-For sure, i do like its speed, and speed is an important thing if you are working intuitive when composing.
+For sure, I do like its speed, and speed is an important thing if you are working intuitively when composing.
 
-**Note Processors in blue**
+**Note Processors in Blue**
 
-Objects in Blue can been seen as basic material. It is great to be able to make variations on an Object using the Note Processors. Again, a quote from the blue manual: "NoteProcessors are applied after the notes of a SoundObject, Layer, LayerGroup, or Score are generated and before time behavior is applied. Processing starts with the first NoteProcessor in the chain and the results of that are passed down the chain." The TEST button in the SoundObject Editor will reveal its result _after_ it has been modified by a Note Processor.
+Objects in Blue can been seen as basic material. It is great to be able to make variations on an Object using the Note Processors. Again, a quote from the Blue manual: "NoteProcessors are applied after the notes of a SoundObject, Layer, LayerGroup, or Score are generated and before time behavior is applied. Processing starts with the first NoteProcessor in the chain and the results of that are passed down the chain." The TEST button in the SoundObject Editor will reveal its result _after_ it has been modified by a Note Processor.
 
 Here is an example of the Note Processor, applied to the JMask example above (see JMask/CMask section). 
 
 ![JMask_Note_Processor.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor.jpg)
 
-p4 is multiplied by 0.2 - P4 stands for the grain pointer in the Instrument. It produces a nice variation on the [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg) from above. It follows the movements of all the P-fileds, but the grain pointer time is 5 x shorter: [JMask_Note_Processor.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor.ogg)
+p4 is multiplied by 0.2 - p4 stands for the grain pointer in the Instrument. It produces a nice variation on the [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg) from above. It follows the movements of all the p-fields, but the grain pointer time is 5 x shorter: [JMask_Note_Processor.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor.ogg)
 
 Pro:
-* they are a fundamental part of blue, so easy to apply 
+* they are a fundamental part of Blue, so easy to apply 
 * well documented.
 
 Con:
-* none that i can think of, so this is in fact a pro and not a con...
+* none that I can think of, so this is in fact a pro and not a con...
 
 ***
 
@@ -196,4 +197,3 @@ Cmask (OSX) - http://www.anthonykozar.net/ports/cmask/ ported to OSX by: Anthony
 nGen - http://mikelkuehn.com/index.php/ng Author: Mikel Kuehn
 
 AthenaCL - http://www.flexatone.org/athena.html Author: Christopher Ariza
-
