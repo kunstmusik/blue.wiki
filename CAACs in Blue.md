@@ -25,11 +25,11 @@ Maybe sometime in the future i will investigate CM2 - which is text-based. Perha
 Last but not least, there are some Note Processors already available in Blue. Some of them are Python or Clojure based, which means that they are not accessible for me as a non-programmer.
 But there are other Note Processors in blue; they are Post Processors that can manipulate the generated score even more, so it is easy to adapt the final result at a later stage in the composition work. It is also possible to generate several instances of the same basic material (Object) and create small variations on them. And then rescale it etc etc.
 
-_In order to get an accurate translation from the events generated from AthenaCL, CMask or nGen as standalone programs to those programs used inside blue as External SoundObjects/JMask, you should set "scaling" in the SoundObject Properties to "None". This should provide a 1:1 copy._
+_In order to get an accurate translation from the events generated from AthenaCL, CMask or nGen as standalone programs to those programs used inside blue as External SoundObjects/JMask, you should set "scaling" in the SoundObject Properties to "None". This should provide a 1:1 copy in events._
 
 **AthenaCL**
 
-In a recent piece of mine I was using AthenaCL in an External SoundObject. AthenaCl is a program that prints out to screen (sdtout), so the command to get the score back in Blue is: python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
+In a recent piece of mine I was using AthenaCL in an External SoundObject. AthenaCl is a program that prints out to screen (stdout), so the command to get the score back in Blue is: python /to/path/blue/examples/soundObjects/athenaPipe.py $infile
 
 In the piece I transformed and manipulated the name of a species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. I liked that word being very "stacatto" - so i used it several times in this composition.
 
@@ -40,7 +40,7 @@ One possible sounding result of this ExternalObject can be [AthenaCL_IF01.ogg](h
 
 and on a second run: [AthenaCL_IF02.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF02.ogg)
 
-You clearly hear that the results differ but have the same musical mood. One characteristics of AthenaCL is that it is not possible to set a global seed, so every time you run it, the result will be slightly different. The Texture (as it is called in AthenaCL) however is the same.
+You clearly hear that the results differ but have the same musical mood. One characteristic of AthenaCL is that it is not possible to set a global seed, so every time you run it, the result will be slightly different. The Texture (as it is called in AthenaCL) however is the same.
 The only way to keep a sequence is to freeze the External SoundObject (rightclick the SoundObject, choose the Freeze/UnFreeze SoundObject option) – and hope you like it when auditioning. If not, unfreeze and try again - until you are satisfied and just keep that one.
 
 A quite different musical Texture, or mood, will emerge when you change the second line: “tmo if” to "tmo lg”:
@@ -57,6 +57,7 @@ AthenaCL has other options, like making clones or viewing the result in an image
 Pro:	
 * the unexpected factor; you never can predict exactly what kind of structure will be produced
 * can be used in blue (with some effort)
+* using athenaPipe.py in Blue allows you to set comments (after # is ignored)
 
 Con: 	
 * there is no seed, so on every run you get different results. The composition will be different every time and the piece is never finished?!
@@ -66,7 +67,7 @@ Con:
 
 **JMask/CMask**
 
-From the blue manual: “JMask is GUI score generating soundObject based on André Bartetzki's CMask . JMask currently supports all features of CMask except field precision.”
+From the blue manual: “JMask is GUI score generating soundObject based on André Bartetzki's CMask. JMask currently supports all features of CMask except field precision.”
 
 The Jmask Object is pretty straigthforward, mostly because Cmask itself is pretty basic. It is logical to have it as a GUI, whereas certainly AthenaCL would loose its transparency in the form of a GUI. This might also be the case for nGen, the CAAC i will discuss later.
 
