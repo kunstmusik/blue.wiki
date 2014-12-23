@@ -136,7 +136,7 @@ Con:
 
 According to the creator of the program, Mikel Kuehn: "nGen is similar to Alexander Brinkman's Score11 (available from the Eastman Computer Music Center) and Andre Bartetzki's CMask." Score11 is not freely available and will not be discussed here (I just don't have it).
 
-nGen is copyrighted by Mikel Kuehn, and is available for Intel machines running Linux 32bit, Linux 64bit and OSX. But it can be used for free.
+nGen is copyrighted by Mikel Kuehn, and is available for Intel machines running Linux 32bit, Linux 64bit and OSX and Windows7+ - untested on XP. But it can be used for free.
 Since nGen is _not_ open source, it is not possible to create a nGenObject in Blue like the JMask Object, and have it distributed with blue.
 
 ![http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen2.jpg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen2.jpg)
@@ -162,7 +162,6 @@ Pro:
 Con:	
 * typos happen easy / strict code
 * code is not open source (yet)
-* available for OSX Intel, Linux32bit Intel and Linux64bit Intel only
 
 For sure, I do like its speed, and speed is an important thing if you are working intuitively when composing.
 
