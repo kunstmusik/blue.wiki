@@ -83,7 +83,7 @@ What You See Is What You Get, but you have to understand that the window present
 
 ***
 
-Regarding the CMask grammar I do sometimes tend to forget the difference in the results of the [] and (). Here are examples explaining this difference: **xxx mask [.2 5] [.4 5.5] prec 1** and **xxx mask (0 10 10 0 15 8) 10 xxx** - where the Mask function has (lower boundary)(higher boundary) pairs.
+Regarding the CMask grammar I do sometimes tend to forget the difference in the results of the [ ] and ( ). Here are examples explaining this difference: **xxx mask [.2 5] [.4 5.5] prec 1** and **xxx mask (0 10 10 0 15 8) 10 xxx** - where the Mask function has (lower boundary)(higher boundary) pairs.
 
 1st example with, using "xxx mask [.2 5] [.4 5.5] xxx" in p3
 
@@ -125,6 +125,8 @@ Some remarks on JMask:
 OR you could use the "quant" option and force a precision factor like so:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/quant.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/quant.jpg)
+
+On the left you see the settings of "quant", on the right the result.
 
 Pro:
   * it is easy to generate clouds
