@@ -122,7 +122,7 @@ Some remarks on JMask:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/round.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/round.jpg)
 
-OR you could use the quantization option and force a precision factor like so:
+OR you could use the quantization option and force a precision factor, for example as shown here for p2:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/quant.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/quant.jpg)
 
