@@ -122,6 +122,10 @@ Some remarks on JMask:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/round.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/round.jpg)
 
+OR you could use the "quant" option and force a precision factor like so:
+
+![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/quant.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/quant.jpg)
+
 Pro:
   * it is easy to generate clouds
   * available as a GUI in Blue (Jmask)
