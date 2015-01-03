@@ -87,7 +87,7 @@ Regarding the CMask grammar I do sometimes tend to forget the difference in the 
 
 1st example with, using "xxx mask [.2 5] [.4 5.5] xxx" in p3
 
-.
+![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5b%5d33.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5b%5d33.jpg)
 
 produces these values:
 
