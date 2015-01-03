@@ -83,10 +83,11 @@ What You See Is What You Get, but you have to understand that the window present
 
 ***
 
-Regarding the CMask grammar I do sometimes tend to forget the difference in result between **xxx mask [.2 5] [.4 5.5] prec 1** and **xxx mask (.2 5) (.2 5.5) prec 1** - where the Mask function has (lower boundary)(higher boundary) pairs.
+Regarding the CMask grammar I do sometimes tend to forget the difference in the results of the [] and (). Here are examples explaining this difference: **xxx mask [.2 5] [.4 5.5] prec 1** and **xxx mask (0 10 10 0 15 8) 10 xxx** - where the Mask function has (lower boundary)(higher boundary) pairs.
 
 1st example with, using "xxx mask [.2 5] [.4 5.5] xxx" in p3
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D3.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D3.jpg)
+
+.
 
 produces these values:
 
@@ -96,7 +97,7 @@ Translation to JMask for this first example is:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex1.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex1.jpg)
 
-and the second CMask file, using "xxx mask (.2 5) (.2 5.5) xxx" in p3: 
+and the second CMask file, using "xxx mask (0 10 10 0 15 8) 10 xxx" in p3: 
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294.jpg)
 
