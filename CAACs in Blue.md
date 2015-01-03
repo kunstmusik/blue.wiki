@@ -122,11 +122,11 @@ Some remarks on JMask:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/round.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/round.jpg)
 
-OR you could use the "quant" option and force a precision factor like so:
+OR you could use the quantization option and force a precision factor like so:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/quant.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/quant.jpg)
 
-On the left you see the settings of "quant", on the right the result.
+On the left you see the settings of the quantization, on the right the result.
 
 Pro:
   * it is easy to generate clouds
