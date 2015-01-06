@@ -191,7 +191,7 @@ Con:
 
 ***
 
-_date: december 2014_, 
+_date: december 2014_, updated january 2015
 _blue version: 2.5.14_
 
 Downloads:
