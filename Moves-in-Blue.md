@@ -1,10 +1,10 @@
 _Author: Menno Knevel_
 
-When using blue i have come across some peculiar ways, in my opinion, on how to navigate in the program, like how to drag and copy Objects, with or without Automation Lines. Of course, it comes down to being used to certain programs (as a DAW i have used Cubase a lot). In blue it is just a bit different, so i thought i might as well write it down and get a transparent and complete overview of the manipulation of the Objects in blue, to see how the handlings of Objects and Automation Lines work exactly.
+When using blue i have come across some peculiar ways, in my opinion, on how to navigate in the program, like how to drag and copy Objects, with or without Automation Lines. Of course, it comes down to being used to certain programs (as a DAW i have used Cubase a lot). In blue it is just a bit different, so i thought i might as well write it down and get a transparent and complete overview of the manipulation of the Objects in blue, to see how the handling of Objects and Automation Lines work exactly.
 
 **How to zoom**
 
-With the DAWs i am used to, this zooming work relative to a Time Pointer. That makes sense, because that is the place you are working on. Not so in blue; there is a Time Pointer, but it exists only when blue is rendering. So, in blue, zooming starts more or less relative to the time you see at the left side of the Score window.
+With the DAWs i am used to, zooming in and out works relative to a Time Pointer. That makes sense, because that is the region you are working in. Not so in blue; there is a Time Pointer in blue, but it exists only when blue is rendering. So here, the zooming starts more or less relative to the time you see at the left side of the Score window.
  
 There are 2 ways to zoom:
 
@@ -12,7 +12,7 @@ There are 2 ways to zoom:
  
 2. faster method: together with the mouse, do ALT+scroll
 
-Combined with the Navigation Window, that you'll get when pushing the magnifying glass next to + and - ( below and right in the window) you'll scroll fast and efficiently through your composition. 
+Combined with the Navigation Window that you get when pushing the magnifying glass next to + and - ( below + right in the Score window), you'll scroll fast and efficiently through your composition. 
 
 ![http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg](http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg)
 
