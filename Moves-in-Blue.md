@@ -1,6 +1,6 @@
 _Author: Menno Knevel_
 
-When using blue i have come across some peculiar ways, in my opinion, on how to navigate in the program, like how to drag and copy Objects, with or without Automation Lines. Of course, it comes down to being used to certain programs (as a DAW,i have used Cubase a lot). In blue it is just a bit different, so i thought i might as well write it down and get a transparent and complete overview of the manipulation of the Objects in blue, to see how the handlings of Objects and Automation Lines work exactly.
+When using blue i have come across some peculiar ways, in my opinion, on how to navigate in the program, like how to drag and copy Objects, with or without Automation Lines. Of course, it comes down to being used to certain programs (as a DAW i have used Cubase a lot). In blue it is just a bit different, so i thought i might as well write it down and get a transparent and complete overview of the manipulation of the Objects in blue, to see how the handlings of Objects and Automation Lines work exactly.
 
 **How to zoom**
 
@@ -22,11 +22,11 @@ Copying SoundObjects goes with the usually Copy and Paste, but the Automation Li
 
 **How to move**
 
-When in Score mode drag the SoundObject to where you want it. If you have some Automation Lines that you want to follow the SoundObject, be sure to give them beginning points at the very beginning of the SoundObject. They are embedded now and will follow the dragging of the Object. Also, stretching the Object the Automation Points will stretch with it. 
+When in Score mode, drag the SoundObject to where you want it. If you have some Automation Lines that you want to follow the SoundObject, be sure to give them beginning points at the very beginning of the SoundObject. They are embedded now and will follow the dragging of the Object. Also, stretching the Object the Automation Points will stretch with it. 
 
 ![http://members.home.nl/mag.knevel/Moves%20in%20Blue/AP%20embedded.jpg](http://members.home.nl/mag.knevel/Moves%20in%20Blue/AP%20embedded.jpg)
 
 I used to put the Automation Lines on a different Layer, in order to get a better overview of the composition. The Automation Lines and the Object together on one Layer can become quite messy, specially when the Layer Height is 4 or less. However it is the best way to be able to move some Objects in a later stage of your project if you need to, because of the fact that now the Automation Lines are embedded.
 On the other hand, when you want to move an Object but want a Automation Line to stay in place, create another Layer in that SoundObject layer Group and activate that Automation Line there. This will prohibit that it will move along with the SoundObject.
 
-date: January 2015, blue version: 2.5.14
+_date: January 2015, blue version: 2.5.14_
