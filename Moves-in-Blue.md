@@ -22,13 +22,12 @@ Copying SoundObjects goes with the usually Copy and Paste, but the Automation Li
 
 **How to move**
 
-When in Score mode, drag the SoundObject to where you want it. If you have some Automation Lines that you want to follow the SoundObject, be sure to give them beginning points at the very beginning of the SoundObject. They are embedded now and will follow the dragging of the Object. Also, stretching the Object the Automation Points will stretch with it. 
+When in "Score" mode, drag the SoundObject to where you want it. If you have some Automation Lines that you want to follow the SoundObject, be sure to give them beginning points at the very beginning of the SoundObject. They are embedded now and will follow the dragging of the Object. I prefer to move Objects with the Automation Lines inside them, because of the fact that now the Automation Lines are embedded so stretching an Object, the Automation Points will stretch with it.
 
 ![http://members.home.nl/mag.knevel/Moves%20in%20Blue/AP%20embedded.jpg](http://members.home.nl/mag.knevel/Moves%20in%20Blue/AP%20embedded.jpg)
 
 Another option is to put the Automation Lines on a different Layer, in order to get a better overview of the composition. The visibility of Automation Lines and the Object together on one Layer can become quite messy, specially when the Layer Height is 4 or less. If you want to move an Object and its Automation Lines, choose "Multi Line" mode and drag while holding the mouse. When you did not have entered the beginning and ending points at the very start and end of the Object, you may loose the values you wanted at particular place.
 
-I prefer to move Objects with the Automation Lines inside them, because of the fact that now the Automation Lines are embedded.
 On the other hand, when you want to move an Object but want a Automation Line to stay in place, create another Layer in that SoundObject Layer Group and activate that Automation Line there. In "Score" mode, this will prohibit that it will move along with the SoundObject.
 
 _date: January 2015, blue version: 2.5.14_
