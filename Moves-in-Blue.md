@@ -26,5 +26,7 @@ When in Score mode drag the SoundObject to where you want it. If you have some A
 
 ![http://members.home.nl/mag.knevel/Moves%20in%20Blue/AP%20embedded.jpg](http://members.home.nl/mag.knevel/Moves%20in%20Blue/AP%20embedded.jpg)
 
-I used to put the Automation Lines on a different Layer, in order to get a better overview of the composition. The automation Lines and the Object together on one Layer can become quite messy, however it is the best way to be able to move some Objects in a later stage of your project because of the fact that they are embedded.
-When you want to move an Object but want the Automation Line to stay in place, create another Layer in that SoundObject layer Group and choose that particular Automation Line there. 
+I used to put the Automation Lines on a different Layer, in order to get a better overview of the composition. The Automation Lines and the Object together on one Layer can become quite messy, specially when the Layer Height is 4 or less. However it is the best way to be able to move some Objects in a later stage of your project if you need to, because of the fact that now the Automation Lines are embedded.
+On the other hand, when you want to move an Object but want a Automation Line to stay in place, create another Layer in that SoundObject layer Group and activate that Automation Line there. This will prohibit that it will move along with the SoundObject.
+
+date: January 2015, blue version: 2.5.14
