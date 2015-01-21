@@ -1,6 +1,6 @@
 _Author: Menno Knevel_
 
-When using blue i have come across some peculiar ways, to my opinion, on how to navigate in the program, like how to drag and copy Objects, with or without Automation Lines. Of course, it comes down to being used to certain programs (i have used,as a DAW, Cubase a lot in the past). In blue it is just a bit different, so i thought i might as well write it down and get a transparent and complete overview of the manipulation of the Objects in blue, to see how the handlings of Objects and Automation Lines work exactly.
+When using blue i have come across some peculiar ways, in my opinion, on how to navigate in the program, like how to drag and copy Objects, with or without Automation Lines. Of course, it comes down to being used to certain programs (i have used,as a DAW, Cubase a lot in the past). In blue it is just a bit different, so i thought i might as well write it down and get a transparent and complete overview of the manipulation of the Objects in blue, to see how the handlings of Objects and Automation Lines work exactly.
 
 **How to zoom**
 
