@@ -7,7 +7,9 @@ When using blue i have come across some peculiar ways, to my opinion, on how to 
 In DAWs i am used to, this zooming works relative to a Time Pointer. That makes sense, because that is the place you are working on. Not so in blue; there is a Time Pointer, but only when blue is rendering. So, in blue, zooming starts more or less relative to the time you see at the left side of the Score window.
  
 There are 2 ways to zoom:
-1. in the Score window below, on the right, you find + and - for zooming in and out 
+
+1. in the Score window below, on the right, you find + and - for zooming in and out
+ 
 2. faster method: together with the mouse, do ALT+scroll
 
 Combined with the Navigation Window, that you'll get when pushing the magnifying glass next to + and - ( below and right in the window) you'll scroll fast and efficiently through your composition. 
