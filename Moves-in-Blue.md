@@ -1,34 +1,36 @@
 _Author: Menno Knevel_
 
-When using blue i have come across some peculiar ways, in my opinion, on how to navigate in the program, like how to drag and copy Objects, with or without Automation Lines. Of course, it comes down to being used to certain programs (as a DAW i have used Cubase a lot). In blue it is just a bit different, so i thought i might as well write it down and get a transparent and complete overview of the manipulation of the Objects in blue, to see how the handling of Objects and Automation Lines work exactly.
+When using Blue I have come across some peculiar ways, in my opinion, on how to navigate the program, like how to drag and copy Objects, with or without Automation Lines. Of course, it comes down to being used to certain programs (as a DAW I have used Cubase a lot). In Blue it is just a bit different, so I thought I might as well write it down and get a transparent and complete overview of the manipulation of the Objects in Blue, to see how the handling of Objects and Automation Lines work exactly.
 
-**How to zoom**
+**How to Zoom**
 
-With the DAWs i am used to, zooming in and out works relative to a Time Pointer. That makes sense, because that is the region you are working in. Not so in blue; there is a Time Pointer in blue, but it exists only when blue is rendering. So here, the zooming starts more or less relative to the time you see at the left side of the Score window.
+With the DAWs I am used to, zooming in and out works relative to a Time Pointer. That makes sense, because that is the region you are working in. Not so in Blue; there is a Time Pointer in Blue, but it exists only when blue is rendering. So here, the zooming starts more or less relative to the time you see at the left side of the Score window.
  
-There are 2 ways to zoom:
+There are 3 ways to zoom:
 
-1. in the Score window below, on the right, you find + and - for zooming in and out
+1. In the Score window below, on the right, you find + and - for zooming in and out
  
-2. faster method: together with the mouse, do ALT+scroll
+2. Faster method: together with the mouse, do ALT+scroll
 
-Combined with the Navigation Window that you get when pushing the magnifying glass next to + and - ( below + right in the Score window), you'll scroll fast and efficiently through your composition. 
+3. Press ctrl-left/ctrl-minus or ctrl-right/ctrl-equals (or use cmd- when on OSX)
+
+Combined with the Navigation Window that you get when pushing the magnifying glass next to + and - ( below + right in the Score window), you'll scroll quickly and efficiently through your composition. 
 
 ![http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg](http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg)
 
-**How to copy**
+**How to Copy**
 
-Copying SoundObjects goes with the usually Copy and Paste, but the Automation Lines on that Layer are _not_ copied. This feature is not implemented yet. You can also select an Object and Ctrl+mouseclick to paste that Object elsewhere.
+Copying SoundObjects goes with the usually Copy and Paste, but the Automation Lines on that Layer are _not_ copied. This feature is not implemented yet. You can also select an Object, press ctrl-c, and then Ctrl+mouseclick to paste that Object elsewhere.
 
-**How to move**
+**How to Move**
 
-When in "Score" mode, drag the SoundObject to where you want it. If you have some Automation Lines that you want to follow the SoundObject, be sure to give them beginning points at the very beginning and end of the SoundObject. They are - as one could say - "captured, embedded" now and will follow the dragging of the Object. Personally i prefer to move Objects with these Automation Lines inside, because of the fact that now Automation Lines and Object have become as one. For example, an advantage is when stretching an Object, the Automation Lines and Points will stretch with it, keeping their relative position.
+When in "Score" mode, drag the SoundObject to where you want it. If you have some Automation Lines that you want to follow the SoundObject, be sure to give them beginning points at the very beginning and end of the SoundObject. They are - as one could say - "captured, embedded" now and will follow the dragging of the Object. Personally I prefer to move Objects with these Automation Lines inside, because of the fact that now Automation Lines and Object have become as one. For example, an advantage is when stretching an Object, the Automation Lines and Points will stretch with it, keeping their relative position.
 
 ![http://members.home.nl/mag.knevel/Moves%20in%20Blue/AP%20embedded.jpg](http://members.home.nl/mag.knevel/Moves%20in%20Blue/AP%20embedded.jpg)
 
-Another option is to put the Automation Lines on a different Layer. Advantage here is a better overview of the composition, to see more transparent what is happening in one blink of the eye. The visibility of Automation Lines and the Object together on one Layer can become quite messy, specially when the Layer Height is 4 or less. If you use more Automation Lines it becomes more difficult to see what Automation Line does what and when. If you want to move an Object and its Automation Lines, choose "Multi Line" mode and a rectangular shape will show what Objects and Automation Lines and Points are captured. To move the selection, drag while holding the mouse. 
+Another option is to put the Automation Lines on a different Layer. Advantage here is a better overview of the composition, to see more transparently what is happening in one blink of the eye. The visibility of Automation Lines and the Object together on one Layer can become quite messy, especially when the Layer Height is 4 or less. If you use more Automation Lines it becomes more difficult to see what an Automation Line does and when. If you want to move an Object and its Automation Lines, choose "Multi Line" mode and a rectangular shape will show what Objects and Automation Lines and Points are captured. To move the selection, drag while holding the mouse. 
 
-When you did not have entered the beginning and ending points at the very start and end of the Object,  values around these places can vary. A disadvantage of working in "Multi Line" mode: you cannot stretch the Object and its Automation Lines, only move.
+When you have not entered the beginning and ending points at the very start and end of the Object,  values around these places can vary. A disadvantage of working in "Multi Line" mode: you cannot stretch the Object and its Automation Lines, only move.
 This disadvantage becomes an advantage if you want to move an Object but want a Automation Line to stay in place. Just create another Layer in that SoundObject Layer Group and activate that Automation Line there. Choose "Score" mode, this will prohibit that it will move along with the SoundObject.
 
-_date: January 2015, blue version: 2.5.14_
+_date: January 2015, Blue version: 2.5.14_
