@@ -20,7 +20,7 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
 
 **How to Copy**
 
-Copying SoundObjects goes with the usually Copy and Paste, but the Automation Lines on that Layer are _not_ copied. This feature is not implemented yet. You can also select an Object, press ctrl-c, and then Ctrl+mouseclick to paste that Object elsewhere.
+Copying SoundObjects goes with the usual Copy and Paste, but the Automation Lines on that Layer are _not_ copied. This feature is not implemented yet. You can also select an Object, press ctrl-c, and then Ctrl+mouseclick to paste that Object elsewhere.
 
 **How to Move**
 
@@ -33,4 +33,4 @@ Another option is to put the Automation Lines on a different Layer. Advantage he
 When you have not entered the beginning and ending points at the very start and end of the Object,  values around these places can vary. A disadvantage of working in "Multi Line" mode: you cannot stretch the Object and its Automation Lines, only move.
 This disadvantage becomes an advantage if you want to move an Object but want a Automation Line to stay in place. Just create another Layer in that SoundObject Layer Group and activate that Automation Line there. Choose "Score" mode, this will prohibit that it will move along with the SoundObject.
 
-_date: January 2015, Blue version: 2.5.14_
+_date: February 2015, Blue version: 2.5.14_
