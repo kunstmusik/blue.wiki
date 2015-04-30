@@ -115,7 +115,7 @@ This shows the difference in use of [ ] and ( ) and their translation to JMask. 
 
 Some remarks on JMask:
 * after a p-field you can double click and enter a description.
-* there is no seed, so every run the produced values will depend on your systems clock. The only way to keep the score result is to Freeze the JMask Object and to do so several times. Then choose the one you like.
+* from version 2.6.0 on, there is an option to give the "random" produced values a seed - CMask does not provide this fantastic feature.
 * something else to keep in mind when working with the Tendency Masks in JMask: the upper and lower limits of the Mask are represented with 2 different Table GUIs: one is High Value, the other is Low Value. In Blue it does not matter if your upper limit was (accidentally) lower than your lower limit, it will still produce correct values.
 * by pushing a p-field up or down, you change the p-field number without loosing the information.
 * there is no precision factor in JMask (in CMask there is), but we get a precision factor using the "round" opcode in the instrument itself. Imagine, a frequency (440.6396386) was produced by JMask. Now in the instrument:
@@ -132,6 +132,7 @@ Pro:
   * it is easy to generate clouds
   * available as a GUI in Blue (Jmask)
   * is pretty fast
+  * you can give a seed value, so you can keep the values you like
   * took me a rainy afternoon to understand the program
 
 Con:	
@@ -185,14 +186,15 @@ p4 is multiplied by 0.2 - p4 stands for the grain pointer in the Instrument. It 
 Pro:
 * they are a fundamental part of Blue, so easy to apply 
 * well documented.
+* the random sections of the Note Processors have a seed option
 
 Con:
 * none that I can think of, so this is in fact a pro and not a con...
 
 ***
 
-_date: december 2014_, _updated january 2015_
-_blue version: 2.5.14_
+_date: december 2014_, _updated may 2015_
+_blue version: 2.6.0 test2_
 
 Downloads:
 
