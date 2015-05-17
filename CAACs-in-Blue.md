@@ -188,6 +188,7 @@ Pro:
 * they are a fundamental part of Blue, so easy to apply 
 * well documented.
 * the random sections of the Note Processors have a seed option
+![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/note_seed.png](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/note_seed.png)
 
 Con:
 * none that I can think of, so this is in fact a pro and not a con...
@@ -195,7 +196,7 @@ Con:
 ***
 
 _date: december 2014_, _updated may 2015_
-_blue version: 2.6.0 test2_
+_blue version: 2.6.0 test3_
 
 Downloads:
 
