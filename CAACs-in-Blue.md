@@ -133,6 +133,7 @@ Pro:
   * available as a GUI in Blue (Jmask)
   * is pretty fast
   * you can give a seed value, so you can keep the values you like
+![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/seed.png](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/seed.png)
   * took me a rainy afternoon to understand the program
 
 Con:	
