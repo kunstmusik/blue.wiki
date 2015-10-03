@@ -48,13 +48,13 @@ In the terminal you should start the Jack daemon together with Netone:
 
 There are several option for Netone and it is easy to expand the number of audioout channels to for example 4 for quadrophonic playback over the network. Please look at: man jackd under the section NETONE BACKEND PARAMETERS
 
-The output on the terminal of the slave should read something like:
+The output of the terminal of the slave should read something like:
 
 ![netone](http://members.home.nl/mag.knevel/The%20Blue%20Connection/netone.png)
 
 You can see some initial Xruns hiccups but that is nothing to worry about. Also you see in the slave's terminal some settings of the soundcard of the master: Master JACK period size is 64
 
-The Wine program is installed on the slave, so we can make use of some of the VST plugins. Not all of them work under Wine, you just have to try them out which do and which don't. Our favourite sequencer –  Muse in this case – shows and plays a LV2 instrument while it is synchronized by the Master computer.
+The Wine program is installed on the slave, so we can make use of some of the VST plugins. Not all of them work under Wine, you just have to try them out which do and which don't. The image below shows our favourite sequencer –  Muse in this case – shows and plays a LV2 instrument while it is synchronized by the Master computer.
 
 ![Muse_slave](http://members.home.nl/mag.knevel/The%20Blue%20Connection/Muse.png)
 
