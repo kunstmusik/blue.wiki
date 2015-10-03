@@ -6,7 +6,9 @@ I'm working in Linux (Linux Mint + KXStudio), but nowadays Jack is available for
 
 **WHY?**
 
-My personal motivation to find out how this works is because of a new musical collaboration, where the friend is used to working with sequencer programs, such as Muse, together with VST instruments. The idea is to control Jacktransport from the main machine, with blue running. CSound has an opcode for this purpose:
+My personal motivation to find out how this works is because of a new musical collaboration, where the musical partner is used to working with sequencer programs, such as Muse, together with VST instruments. These programs and the midi protocol as such have their limitations, such as having to abide by the rules of the Twelve-Notes-in-an-Octave music notation and a resolution of only 128 steps (7 bits) for the controllers. Also, blue/Csound paves the way for algorithmic score generation and out-of-the-box thinking. Synchronization provides the bridge between these 2 worlds. 
+
+The idea is to control Jacktransport from the main machine, with blue running. CSound has an opcode for this purpose:
 
 ```jacktransport icommand [, ilocation]```
 
@@ -24,7 +26,7 @@ Unfortunately, although the readme text of JackNet2 says that JackTransport is p
 
 So i turned to the "older" Jack NetOne - with success!
 
-**ON THE MASTER….**
+**THE MASTER….**
 
 Start Jack normally - perhaps from within Cadence (as i do) or via the terminal.
 Then, from the terminal, enter this command:
@@ -34,7 +36,7 @@ Then, from the terminal, enter this command:
 This command tells everyone that he is the boss and others should listen.
 Of course, you should change the number to your IP address.
 
-**AND ON THE SLAVE.**
+**AND THE SLAVE.**
 
 In the terminal you should start the Jack daemon together with Netone:
 
