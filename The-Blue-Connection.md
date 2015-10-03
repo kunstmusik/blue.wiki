@@ -8,7 +8,7 @@ I'm working in Linux (Linux Mint + KXStudio), but nowadays Jack is available for
 
 My personal motivation to find out how this works is because of a new musical collaboration, where the musical partner is used to working with sequencer programs, such as Muse, together with VST instruments. These programs and the midi protocol as such have their limitations, such as having to abide by the rules of the Twelve-Notes-in-an-Octave music notation and a resolution of only 128 steps (7 bits) for the controllers. Also, blue/Csound paves the way for algorithmic score generation and out-of-the-box thinking. Synchronization provides the bridge between these 2 worlds. 
 
-The idea is to control Jacktransport from the main machine, with blue running. CSound has an opcode for this purpose:
+The idea is to control Jacktransport from the main machine, where blue is guiding Jacktransport. CSound has an opcode for this purpose:
 
 ```jacktransport icommand [, ilocation]```
 
@@ -40,7 +40,7 @@ Then, from the terminal, enter this command:
 This command tells everyone that he is the boss and others should listen.
 Of course, you should change the number to your IP address.
 
-**AND THE SLAVE.**
+**AND THE SLAVE**
 
 In the terminal you should start the Jack daemon together with Netone:
 
@@ -58,11 +58,13 @@ The Wine program is installed on the slave, so we can make use of some of the VS
 
 ![Muse_slave](http://members.home.nl/mag.knevel/The%20Blue%20Connection/Muse.png)
 
-Big advantage of the sequencer and midi is that it is quite easy to draw Controller settings or use a physical Midi Controller and get visual feedback.
+Big advantage of the sequencer and midi is that it is quite easy to draw Controller settings or use a physical Midi Controller and get visual feedback of the data.
 
 On the master, I use Claudia (another package from KXStudio) to make the necessary connections from there. Once you made some connections from the small window in Claudia, called “netjack”, the terminal reacts with: Connected :-)
 
 ![claudia_master](http://members.home.nl/mag.knevel/The%20Blue%20Connection/claudia_master.png)
+
+_date: october 3d, 2015_
 
 
 
