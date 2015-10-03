@@ -18,7 +18,7 @@ So i turned to the "older" Jack NetOne.
 tells everyone that he is the boss and others should listen.
 Of course, you should change the number to your IP address.
 
-![InterpolationFill](http://http://members.home.nl/mag.knevel/The%20Blue%20Connection/claudia_master.png)
+![claudia_master](http://members.home.nl/mag.knevel/The%20Blue%20Connection/claudia_master.png)
 
 * on the slave you should start Jack together with Netone:
 
