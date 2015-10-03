@@ -43,25 +43,8 @@ In the terminal you should start the Jack damon together with Netone:
 There are several option for Netone and it is easy to expand the number of audioout channels to for example 4 for quadrophonic playback over the network. Please look at: man jackd under the section NETONE BACKEND PARAMETERS
 
 The output on the terminal of the slave should read something like:
-menno@huiskamer:~$ jackd -R -S -d netone
-jackdmp 1.9.11
-Copyright 2001-2005 Paul Davis and others.
-Copyright 2004-2014 Grame.
-jackdmp comes with ABSOLUTELY NO WARRANTY
-This is free software, and you are welcome to redistribute it
-under certain conditions; see the file COPYING for details
-JACK server starting in realtime mode with priority 10
-self-connect-mode is "Don't restrict self connect requests"
-NetOne driver started
-AutoConfig Override !!!
-AutoConfig Override: Master JACK period size is 64
-AutoConfig Override: capture_channels_audio = 2
-AutoConfig Override: capture_channels_midi = 1
-AutoConfig Override: playback_channels_audio = 2
-AutoConfig Override: playback_channels_midi = 1
-MTU is set to 1400 bytes
-netxruns... duration: 1ms
-netxruns... duration: 42ms
+
+![netone](http://members.home.nl/mag.knevel/The%20Blue%20Connection/netone.png)
 
 You can see some initial Xruns hiccups but that is nothing to worry about. Also you see in the slave's terminal some settings of the soundcard of the master: Master JACK period size is 64
 
@@ -71,7 +54,7 @@ The Wine program is installed on the slave, so we can make use of some of the VS
 
 Big advantage of the sequencer and midi is that is quite easy to draw Controller settings or use a physical Midi Controller and get visual feedback.
 
-On the master, I use Claudia (another package from KXStudio) to see and make the necessary connections from there. Once you made some connections from the window in Claudia called “netjack”, the terminal reacts with: Connected :-)
+On the master, I use Claudia (another package from KXStudio) to see and make the necessary connections from there. Once you made some connections from the small window in Claudia, called “netjack”. The terminal reacts with: Connected :-)
 
 ![claudia_master](http://members.home.nl/mag.knevel/The%20Blue%20Connection/claudia_master.png)
 
