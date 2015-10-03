@@ -1,0 +1,3 @@
+This article describes how to connect 2 (or more) computers with blue?csound as a master controller.
+
+under construction....
