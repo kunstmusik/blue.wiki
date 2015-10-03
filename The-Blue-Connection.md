@@ -11,16 +11,25 @@ NetJack2 is the newer network utility, designed to make better use of packaging 
 Unfortunately, although the readme text of JackNet2 says that JackTransport is part of this utility, i do not see a way to get this working.
 So i turned to the "older" Jack NetOne.
 
-* on the master, start Jack normally, perhaps from within Cadence or otherwise.
-The command: 
+* on the master, start Jack normally, perhaps from within Cadence or via the Terminal.
 
-jack_netsource -H 192.168.1.blah
+```jack_netsource -H 192.168.1.129```
 
-tells evryone that he is the boss and others should listen
+tells everyone that he is the boss and others should listen.
+Of course, you should change the number to your IP address.
+
+![InterpolationFill](http://http://members.home.nl/mag.knevel/The%20Blue%20Connection/claudia_master.png)
+
 * on the slave you should start Jack together with Netone:
 
 jackd -R -S -d netone
 
 
+```python /to/path/blue/examples/soundObjects/athenaPipe.py $infile```
+
+In the piece I transformed and manipulated the name of a species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. I liked that word being very "stacatto" - so I used it several times in this composition.
+
+The way to implement AthenaCL in blue:
+![InterpolationFill](http://members.home.nl/mag.knevel/claudia_master.png)
 
 under construction....
