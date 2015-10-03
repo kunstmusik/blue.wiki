@@ -65,11 +65,11 @@ netxruns... duration: 42ms
 
 You can see some initial Xruns hiccups but that is nothing to worry about. Also you see in the slave's terminal some settings of the soundcard of the master: Master JACK period size is 64
 
-The Wine program is installed on the slave, so we can make use of some of the VST plugins. Not all of them work under Wine, you just have to try them out which do and which don't. Our favorite sequencer – here Muse – shows and plays the VST instrument while it is synchronized by the Master
+The Wine program is installed on the slave, so we can make use of some of the VST plugins. Not all of them work under Wine, you just have to try them out which do and which don't. Our favorite sequencer – here Muse – shows and plays a LV2 instrument while it is synchronized by the Master computer.
 
 ![Muse_slave](http://members.home.nl/mag.knevel/The%20Blue%20Connection/Muse.png)
 
-Big advantage of the sequencer and midi is that is quite easy to draw Controller settings or use a physical Midi Controller.
+Big advantage of the sequencer and midi is that is quite easy to draw Controller settings or use a physical Midi Controller and get visual feedback.
 
 On the master, I use Claudia (another package from KXStudio) to see and make the necessary connections from there. Once you made some connections from the window in Claudia called “netjack”, the terminal reacts with: Connected :-)
 
