@@ -54,15 +54,17 @@ The output of the terminal of the slave should read something like:
 
 You can see some initial Xruns hiccups but that is nothing to worry about. Also you see in the slave's terminal some settings of the soundcard of the master: Master JACK period size is 64
 
-The Wine program is installed on the slave, so we can make use of some of the VST plugins. Not all of them work under Wine, you just have to try them out which do and which don't. The image below shows our favourite sequencer –  Muse in this case – playing a LV2 instrument while it is synchronized by the Master computer.
+The Wine program is installed on the slave, so we can make use of some of the VST plugins. Not all of them work under Wine, you just have to try them out which do and which don't. LV2, DDSI and LADSPA are available as well.The image below shows our favourite sequencer –  Muse in this case – playing a LV2 instrument while it is synchronized by the Master computer.
 
 ![Muse_slave](http://members.home.nl/mag.knevel/The%20Blue%20Connection/Muse.png)
 
 Big advantage of the sequencer and midi is that it is quite easy to draw Controller settings or use a physical Midi Controller and get visual feedback of the data.
 
-On the master, I use Claudia (another package from KXStudio) to make the necessary connections from there. Once you made some connections from the small window in Claudia, called “netjack”, the terminal reacts with: Connected :-)
+On the master, I use Claudia (another package from the KXStudio repo) to make the necessary connections. Once you made some connections from the small window in Claudia, called “netjack”, the terminal reacts with: Connected :-)
 
-![claudia_master](http://members.home.nl/mag.knevel/The%20Blue%20Connection/claudia_master.png)
+![claudia_master2](http://members.home.nl/mag.knevel/The%20Blue%20Connection/claudia_master2.png)
+
+
 
 _date: october 3d, 2015_
 
