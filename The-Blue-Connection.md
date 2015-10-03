@@ -14,6 +14,10 @@ The idea is to control Jacktransport from the main machine, with blue running. C
 
 where "icommand" starts and stops the playback head and the optional "ilocation" puts the playback head (in seconds) where you want it to be. The latter can prove to be interesting, as you can easily move the playback head to the same position in your sequencer and repeat some sections over and over again - independent of the timeline. It allows you to "hop" to where you want to go.
 
+![startstop](http://members.home.nl/mag.knevel/The%20Blue%20Connection/startstop.png)
+
+_The green Object starts the jacktransport, the red Object stops it and moves the playback head to 50 seconds._
+
 Another way to synchronize 2 machines over the network could be done using OSC. But i think in this case it would be more transparent to make some Generic Objects in blue containing the Jacktransport commands, but i have to admit i did not investigate the OSC option. If you have positive experience with this method, please keep me posted. 
 
 So, back to Jack! The advantage of using the Jack system is obvious; it lets you connect whatever program with, well, whatever program. And with the lowest latency possible. Watching a youtube instruction film about certain functions in Audacity while Audactiy and blue are open is no problem. There is no fighting over the same audiodriver. The JackMixer can adjust the volume control of the different programs.
