@@ -2,6 +2,8 @@ This article describes how to connect 2 (or more) computers with blue/csound as 
 This can be done if you use blue/csound together with Jack. Control over the time transport mechanism is done by JackTransport and some Jack utilities. All of the Jack utilities are part of the greater Jack package.
 I'm working in Linux (Linux Mint + KXStudio), but Jack is available for the Mac and Windows as well.
 
+My personal motivation to find out how this works is because of a new musical collaboration, where the friend is used to working with sequencer programs, such as Muse, and VST instruments.
+
 The advantage of using Jack is obvious; it lets you connect whatever program with, well, whatever program. Watching a youtube instruction film about certain functions in Audacity while Audactiy and blue are open is no problem. The JackMixer can adjust the volume control of the different programs.
 
 I run Jack2, but it should make no difference whether you run Jack1 or Jack2.
@@ -12,6 +14,7 @@ Unfortunately, although the readme text of JackNet2 says that JackTransport is p
 So i turned to the "older" Jack NetOne.
 
 * on the master, start Jack normally, perhaps from within Cadence or via the Terminal.
+Then, from the terminal, enter this command:
 
 ```jack_netsource -H 192.168.1.129```
 
@@ -24,12 +27,5 @@ Of course, you should change the number to your IP address.
 
 jackd -R -S -d netone
 
-
-```python /to/path/blue/examples/soundObjects/athenaPipe.py $infile```
-
-In the piece I transformed and manipulated the name of a species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. I liked that word being very "stacatto" - so I used it several times in this composition.
-
-The way to implement AthenaCL in blue:
-![InterpolationFill](http://members.home.nl/mag.knevel/claudia_master.png)
 
 under construction....
