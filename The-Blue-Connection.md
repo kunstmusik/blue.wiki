@@ -72,22 +72,20 @@ The output of the terminal of the slave should read something like:
 
 You can see some initial Xruns hiccups but that is nothing to worry about. Also you see in the slave's terminal some settings of the soundcard of the master: Master JACK period size is 64. Also all the ins and outs are overridden by the Power Of The Master.
 
-Because the Jack daemon is started by the command line on the slave, we cannot use Claudia to make the connections. But we have Catia:
+Because the Jack daemon is started by the command line on the Slave, we cannot use Claudia to make the connections. But we have another program called Catia:
 
 ![slave_catia](http://members.home.nl/mag.knevel/The%20Blue%20Connection/slave_catia.png)
 
-* capture 5 of the System is connected to the capture port of Muse, but also to GMIDImonitor. As you see, the midi keyboard messages are transferred over the network to the slave
+* capture 5 of the System is connected to the capture port of Muse, but also to GMIDImonitor. As you see, the midi keyboard messages that is connected to the Master are perfectly transferred over the network to the Slave
 * the 2 outs of use is connected to the playback of the system and audio is transferred back to the Master
 
 ….and we have sound….
 
-The Wine program is installed on the slave, so we can make use of some of the VST plugins. Not all of them work under Wine, you just have to try them out which do and which don't. LV2, DDSI and LADSPA are available as well.The image below shows our sequencer –  Muse in this case – playing a VST instrument while it is synchronized by the Master computer. 
+The Wine program is installed on the slave, so we can make use of some of the VST plugins. Not all of them work under Wine, you just have to try them out which do and which don't. LV2, DDSI and LADSPA are available as well.The image below shows our sequencer –  Muse in this case – playing a VST instrument while it is synchronized by the Master computer. A must for the sequencer is that it shows a midi in port. This port is used to be able to record the midi messages in the sequencer.
 
 ![Muse_slave2](http://members.home.nl/mag.knevel/The%20Blue%20Connection/Muse_etc.png)
 
-Big advantage of the sequencer and midi is that it is quite easy to draw Controller settings or use a physical Midi Controller and get visual feedback of the data.
-
-
+Big advantage of the sequencer and midi is that it is quite easy to draw Controller settings or use a physical Midi Controller and get visual feedback of the data. On the transport controller of Muse, on the right you can see a button called "Jack". It is this button that lets you connect or disconnect to the Master, so you can do your edits and -when done - tune back in to synchronization of the Master.
 
 
 _date: version 2, october 8d, 2015, blue 2.5.14_
