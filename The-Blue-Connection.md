@@ -14,7 +14,7 @@ What we want:
 - on the Slave, find a way to cut the sync when needed, run on his own in order to get some independent work done
 - on the Slave, click on a button to get synced again with the Master
 
-The idea is to control the timeline withJacktransport from the main machine, notorious for his great syncing resolution and timing.  blue is guiding the Jacktransport system. CSound has an opcode for this purpose:
+The idea is to control the timeline withJacktransport from the main machine, notorious for its great syncing resolution and timing. CSound has an opcode for this purpose:
 
 ```jacktransport icommand [, ilocation]```
 
@@ -26,7 +26,7 @@ _in this example of blue, the green Object starts the jacktransport, the red Obj
 
 Another way to synchronize 2 machines over the network could be done using OSC or Midiclock. But i think in this case it would be more transparent to make some Generic Objects in blue containing the Jacktransport commands, but i have to admit i did not investigate the OSC option nor Midiclock yet. If you have positive experience with this method, please keep me posted. 
 
-So, back to Jack! The advantage of using the Jack system is obvious; it lets you connect whatever program with, well, whatever program. And with the lowest latency possible. Watching a youtube instruction film about certain functions in Audacity while Audactiy and blue are open is no problem. There is no fighting over the same audiodriver. If you want, the JackMixer can adjust the volume control of the different programs.
+So, back to Jack! The advantage of using the Jack system is obvious; it lets you connect whatever program with, well, whatever program. And with the lowest latency possible. Watching a youtube instruction film about certain functions in Audacity while Audactiy and blue are open is no problem;there is no fighting over the same audiodriver. If you want, the JackMixer can adjust the volume control of the different programs.
 
 I run Jack2, but it should make no difference whether you run Jack1 or Jack2.
 To complicate matters, there are 2 utilities that are designed to make a connection between a master computer and a slave (or slaves) via Jack utilities: NetOne and NetJack2.
@@ -43,8 +43,8 @@ Then, from the terminal, enter this command:
 
 ```jack_netsource -H 192.168.1.129```
 
-This command tells everyone that he is the boss and others should listen.
-Of course, you should change the number to your IP address.
+This command says he is the Boss and the Slave (192.168.1.129) should listen.
+Of course, you should change this number to your Slave's IP address.
 
 Some options are used to meet my needs:
 
@@ -56,9 +56,10 @@ The netjack module creates 4 playback and capture audio ports, 4 midi playback a
 
 A lot is going on here:
 * Claudia is used to show and make the connections in the system
-* gjacktransport and gjackclock provide for the control over Jacktransport if blue is not doing that
+* gjacktransport and gjackclock can be used for control over Jacktransport if blue is not doing that
 * GMIDImonitor shows midi data messages from the midi keyboard and midi controller that I have attached
 
+note: the midi data you want to use on the Slave must come from the Master that redirects these data to the Slave.
 
 **AND THE SLAVE**
 
@@ -70,13 +71,13 @@ The output of the terminal of the slave should read something like:
 
 ![netone2](http://members.home.nl/mag.knevel/The%20Blue%20Connection/netone2.png)
 
-You can see some initial Xruns hiccups but that is nothing to worry about. Also you see in the slave's terminal some settings of the soundcard of the master: Master JACK period size is 64. Also all the ins and outs are overridden by the Power Of The Master.
+You can see some initial Xruns hiccups but that is nothing to worry about. Also you see in the slave's terminal some settings of the soundcard of the master: Master JACK period size is 64. Also all the ins and outs are overridden by the Power Of The Almighty Master.
 
-Because the Jack daemon is started by the command line on the Slave, we cannot use Claudia to make the connections. But we have another program called Catia:
+Because, on the Slave, the Jack daemon is started by the command line, we cannot use Claudia to make the connections. But we have yet another patchbay program called Catia:
 
 ![slave_catia](http://members.home.nl/mag.knevel/The%20Blue%20Connection/slave_catia.png)
 
-* capture 5 of the System is connected to the capture port of Muse, but also to GMIDImonitor. As you see, the midi keyboard messages, coming from the midi keyboard connected to the Master, are perfectly transferred over the network to the Slave
+* capture 5 of the System is connected to the capture port of Muse, but also to GMIDImonitor. The latter shows and confirms the midi data coming in from the Master. As you see, the midi keyboard messages are perfectly transferred over the network to the Slave
 * the 2 outs of Muse are connected to the playback of the system and audio is transferred back to the Master
 
 ….and we have sound….
@@ -85,7 +86,9 @@ The Wine program is installed on the slave, so we can make use of some of the VS
 
 ![Muse_slave2](http://members.home.nl/mag.knevel/The%20Blue%20Connection/Muse_etc.png)
 
-Big advantage of the sequencer and midi is that it is quite easy to draw Controller settings or use a physical Midi Controller and get visual feedback of the data. On the transport controller of Muse, on the right you can see a button called "Jack". It is this button that lets you connect or disconnect to the Master, so you can do your edits and -when done - tune back in to synchronization of the Master.
+Big advantage of the sequencer and midi is that it is quite easy to draw Controller settings or use a physical Midi Controller and get visual feedback of the data. 
+
+On the transport controller of Muse itself, below on the right, you can see a button called "Jack". It is this button that lets you connect or disconnect to the Master. This means you can do your edits and - when done - tune back in to synchronization of the Master.
 
 
 _date: version 2, october 8d, 2015, blue 2.5.14_
