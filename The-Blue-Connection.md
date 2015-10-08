@@ -2,7 +2,7 @@ _Author: Menno Knevel_
 
 This article describes how to connect 2 (or more) computers with blue/csound as a master controller.
 This can be done if you use blue/csound together with Jack. Control over the time transport mechanism is done by JackTransport and some Jack utilities. All of the Jack utilities are already part of the greater Jack package, you won't have to build anything.
-I'm working in Linux (Linux Mint + KXStudio) on both computers, but nowadays Jack is available for the Mac and Windows as well so this system should work there too.
+I'm working in Linux (Linux Mint + KXStudio) on both computers, but nowadays Jack is available for the Mac and Windows as well so this system should work there too. Some patchbay programs from KXStudio are used for making all the connections.
 
 **WHY?**
 
@@ -76,8 +76,8 @@ Because the Jack daemon is started by the command line on the Slave, we cannot u
 
 ![slave_catia](http://members.home.nl/mag.knevel/The%20Blue%20Connection/slave_catia.png)
 
-* capture 5 of the System is connected to the capture port of Muse, but also to GMIDImonitor. As you see, the midi keyboard messages that is connected to the Master are perfectly transferred over the network to the Slave
-* the 2 outs of use is connected to the playback of the system and audio is transferred back to the Master
+* capture 5 of the System is connected to the capture port of Muse, but also to GMIDImonitor. As you see, the midi keyboard messages, coming from the midi keyboard connected to the Master, are perfectly transferred over the network to the Slave
+* the 2 outs of Muse are connected to the playback of the system and audio is transferred back to the Master
 
 ….and we have sound….
 
