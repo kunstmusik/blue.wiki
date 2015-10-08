@@ -6,7 +6,7 @@ I'm working in Linux (Linux Mint + KXStudio) on both computers, but nowadays Jac
 
 **WHY?**
 
-My personal motivation is a new musical collaboration, where the musical partner is used to working with sequencer programs, such as Muse, together with VST instruments. These programs and the midi protocol as such have their limitations, such as having to abide by the rules of the Twelve-Notes-in-an-Octave music notation and a resolution of only 128 steps (7 bits) for the controllers. It makes sense to give him his own computer and do his thing. As you probably know, blue/Csound paves the way for algorithmic score generation and out-of-the-box thinking. We would like to forge new pieces, each working with his own system, and synchronization provides the bridge between these 2 worlds. 
+My personal motivation is a new musical collaboration, where the musical partner is used to working with sequencer programs, such as Cubase, together with VST instruments. These programs and the midi protocol as such have their limitations, such as having to abide by the rules of the Twelve-Notes-in-an-Octave music notation and a resolution of only 128 steps (7 bits) for the controllers. Having to deal with limitations can force you to follow a predetermined direction. This can be a good thing - and this can be bad for the creative process. So blue/Csound should pave the way for algorithmic score generation and out-of-the-box thinking. We would like to create new pieces, each working with his own system, and synchronization should provide the bridge between these 2 worlds. 
 
 What we want:
 - run blue on the Master, so syncing is done from within blue
