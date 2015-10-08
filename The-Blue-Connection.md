@@ -55,9 +55,9 @@ The netjack module creates 4 playback and capture audio ports, 4 midi playback a
 ![master_claudia](http://members.home.nl/mag.knevel/The%20Blue%20Connection/master_claudia.png)
 
 A lot is going on here:
-1. Claudia is used to show and make the connections in the system
-2. gjacktransport and gjackclock provide for the control over Jacktransport if blue is not doing that
-3. GMIDImonitor shows midi data messages from the midi keyboard and midi controller that I have attached
+* Claudia is used to show and make the connections in the system
+* gjacktransport and gjackclock provide for the control over Jacktransport if blue is not doing that
+* GMIDImonitor shows midi data messages from the midi keyboard and midi controller that I have attached
 
 
 **AND THE SLAVE**
@@ -76,8 +76,8 @@ Because the Jack daemon is started by the command line on the slave, we cannot u
 
 ![slave_catia](http://members.home.nl/mag.knevel/The%20Blue%20Connection/slave_catia.png)
 
-1. capture 5 of the System is connected to the capture port of Muse, but also to GMIDImonitor. As you see, the midi keyboard messages are transferred over the network to the slave
-2. the 2 outs of use is connected to the playback of the system and audio is transferred back to the Master
+* capture 5 of the System is connected to the capture port of Muse, but also to GMIDImonitor. As you see, the midi keyboard messages are transferred over the network to the slave
+* the 2 outs of use is connected to the playback of the system and audio is transferred back to the Master
 
 ….and we have sound….
 
