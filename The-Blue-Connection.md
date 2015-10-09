@@ -36,7 +36,7 @@ Unfortunately, although the readme text of JackNet2 says that JackTransport is p
 
 So i turned to the "older" Jack NetOne - with success!
 
-**THE MASTER….**
+**The Master….**
 
 Start Jack normally - perhaps from within Cadence (as i do) or via the terminal.
 Then, from the terminal, enter this command:
@@ -61,7 +61,7 @@ A lot is going on here:
 
 note: the midi data you want to use on the Slave must come from the Master that redirects these data to the Slave.
 
-**AND THE SLAVE**
+**...and the Slave**
 
 In the terminal you should start the Jack daemon together with Netone:
 
