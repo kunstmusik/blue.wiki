@@ -29,6 +29,8 @@ Instead of using existing images you can design your future sound with a third p
 
 ![Xpaint](http://members.home.nl/mag.knevel/ImagePlayer/XPaint.png)
 
+The painted PNG above can sound like this:
+[imagesound_mono.ogg](http://members.home.nl/mag.knevel/ImagePlayer/imagesound_mono.ogg) and in stereo that would be [imagesound_stereo.ogg](http://members.home.nl/mag.knevel/ImagePlayer/imagesound_stereo.ogg), depending on some settings and adsynt's base frequency.Perhaps not the prettiest sound you have ever heard, but it shows the sounds of different paint brushes.
 
 If you want to start from scratch and need an empty canvas it is good to know that you must start on a BLACK canvas. When I say black, I mean really black, so that there are no traces left of any of the RGB colors. Any residue of color will produce a drone sound or unwanted noise. It is not enough to just use the color black and fill the canvas with it. 
 
