@@ -17,19 +17,7 @@ Good questions. I'll tell you:
 6. the sound generator uses 'adsynt2', which, according to the manual, 'performs additive synthesis with an arbitrary number of partials -not necessarily harmonic- with interpolation.'
 7. low values for the base frequency of adsynt2 will prohibit the overtones to be higher than the Nyquist frequency –  and this causes distortion - unless you like that…
 
-<image of Blue instrument>
-
-
-
-
-
-
-
-
-
-
-
-
+![imageplayer](http://members.home.nl/mag.knevel/ImagePlayer/imageplayer.png)
 
 
 The ImagePlayer has sliders that can narrow down the width of the image and plays only a part of it. Or, when the start and end time is reversed, it will screen the image from right to left instead of from left to right. The XY controllers have influence on the amount of overtones created. Further, the amount of each of the 3 colors of the RGB's amplitude can be regulated at k-time. But, unlike more familiar instruments that have VCO, VCF and VCA etc., this is an instrument to experiment with in order to understand what is happening.
@@ -38,7 +26,7 @@ The ImagePlayer has sliders that can narrow down the width of the image and play
 
 Instead of using existing images you can design your future sound with a third party program. GIMP is well-known, but perhaps for this purpose too complicated. Something lighter and easier to use for drawing and painting is (on Linux!) XPaint, Pinta or Gnome Paint. My personal choice is Xpaint; it has a tool called 'paintbrush' that allows to spray clouds of colors that will later, when scanned by the ImagePlayer, become clusters of tiny sounds. The paintbrush of XPaint has features like Radius and Density and it is fun to experiment with these settings. Xpaint is an old program – some 20 years old – and it looks and feels antique, but the features of the program largely compensate for this :)
 
-<image of Xpaint>
+![Xpaint](http://members.home.nl/mag.knevel/ImagePlayer/XPaint.png)
 
 
 If you want to start from scratch and need an empty canvas it is good to know that you must start on a BLACK canvas. When I say black, I mean really black, so that there are no traces left of any of the RGB colors. Any residue of color will produce a drone sound or unwanted noise. It is not enough to just use the color black and fill an image with it. 
