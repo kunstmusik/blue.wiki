@@ -47,7 +47,7 @@ Or you can just download a prefabricated black image [here](http://members.home.
 
 This is a good thing: it allows you to force some kind of grid, some quantization on the events to be created.
 
-To end this article, some words of Bob Ross: “Happy painting!”
+To end this article, some words from Bob Ross: “Happy painting!”
 
 **Future plans for ImagePlayer**
 
