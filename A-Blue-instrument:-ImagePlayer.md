@@ -41,7 +41,7 @@ Creating this profoundly black image can be done  in GIMP.
 * Right Click on the white Canvas → Tools → Paint Tools → Bucket Fill
 * Choose the color black to fill the canvas
 * Export As → Export Image As PNG
-* set compression level to 0 (compression might lead to pixel distortion and that would that some unwanted sound will be produced in the ImagePlayer)
+* set compression level to 0 (compression might lead to pixel distortion and that would that some unwanted sound will be heard in the ImagePlayer)
 
 Or you can just download a prefabricated black image [here](http://members.home.nl/mag.knevel/ImagePlayer/1000black.png). This image has a resolution of 1000 x 1000 pixels and if you would like it to be smaller, you can cut it. The resolution you choose will have an impact on the resolution – or room – there is for the different frequencies. In an image of 1000 pixels there is room for 1000 different frequencies, while an image with the resolution of 32 there can only be, well, 32 different frequencies.
 
