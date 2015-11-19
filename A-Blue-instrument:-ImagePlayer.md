@@ -1,5 +1,3 @@
-A Blue instrument: ImagePlayer
-
 _Author: Menno Knevel_
 
 Blue has some excellent ways to generate scores by the incorporation of scripts (python, Clojure, Lisp) and Jmask, nGen, NoteProcessors and AthenaCL. More information on this subject can be found here (https://github.com/kunstmusik/blue/wiki/CAACs-in-Blue). Using some of these scripts permit to give it a seed value, so that the user can give some direction in his/her choice as to the score pattern generated; setting the seed to a certain number assures that every time the events are generated, the pattern will sound the same way. The seed gives the user the Power Of Choice – it is not dependent on the moods of the machine...
@@ -8,7 +6,7 @@ There is yet another way to generate scores, that seems random, but in fact is n
  
 I have uploaded in BlueShare an instrument called ImagePlayer. It uses the image opcodes created by Cesare Marilungo. In the manual, have a look at http://csound.github.io/docs/manual/ImageopcodesTop.html. It took me some time to “tame” the image opcodes, so I thought I'd share my findings with the world. Of course, the way the instrument ImagePlayer is devised is – as is always the case with the Csound opcodes – just one way to use the image opcodes.
 
-What can it do? And...how?
+# What can it do? And...how?
 
 Good questions. I'll tell you:
 1. it scans an image – PNG format only
@@ -36,7 +34,7 @@ Good questions. I'll tell you:
 
 The ImagePlayer has sliders that can narrow down the width of the image and plays only a part of it. Or, when the start and end time is reversed, it will screen the image from right to left instead of from left to right. The XY controllers have influence on the amount of overtones created. Further, the amount of each of the 3 colors of the RGB's amplitude can be regulated at k-time. But, unlike more familiar instruments that have VCO, VCF and VCA etc., this is an instrument to experiment with in order to understand what is happening.
 
-Paint!
+# Paint!
 
 Instead of using existing images you can design your future sound with a third party program. GIMP is well-known, but perhaps for this purpose too complicated. Something lighter and easier to use for drawing and painting is (on Linux!) XPaint, Pinta or Gnome Paint. My personal choice is Xpaint; it has a tool called 'paintbrush' that allows to spray clouds of colors that will later, when scanned by the ImagePlayer, become clusters of tiny sounds. The paintbrush of XPaint has features like Radius and Density and it is fun to experiment with these settings. Xpaint is an old program – some 20 years old – and it looks and feels antique, but the features of the program largely compensate for this :)
 
@@ -62,8 +60,10 @@ This is a good thing: it allows you to force some kind of grid, some quantizatio
 
 To use the words of Bob Ross: “Happy painting!”
 
-Future plans for ImagePlayer
+**Future plans for ImagePlayer**
 
 1. it seems feasible that, at some point, jpeg and tiff images can be imported and scanned. On most computers these libraries are already there and it takes an enthusiast developer to implement the code.
 2. the image that is being scanned will be shown in the ImagePlayer instrument once all the JavaFX are implemented.
 3. it might be better to calculate and fill the tables BEFORE the instrument is actually generating the sound. It would free up CPU cycles and would allow to be able to run other instruments in parallel in Blue.
+
+_Blue version 2.6.0test5, november 2015_
