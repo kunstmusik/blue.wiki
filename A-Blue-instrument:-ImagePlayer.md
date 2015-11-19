@@ -1,6 +1,6 @@
 _Author: Menno Knevel_
 
-Blue has some excellent ways to generate scores by the incorporation of scripts (python, Clojure, Lisp) and Jmask, nGen, NoteProcessors and AthenaCL. More information on this subject can be found here (https://github.com/kunstmusik/blue/wiki/CAACs-in-Blue). Using some of these scripts permit to give it a seed value, so that the user can give some direction in his/her choice as to the score pattern generated; setting the seed to a certain number assures that every time the events are generated, the pattern will sound the same way. The seed gives the user the Power Of Choice – it is not dependent on the moods of the machine...
+Blue has some excellent ways to generate scores by the incorporation of scripts (python, Clojure, Lisp) and Jmask, nGen, NoteProcessors and AthenaCL. More information on this subject can be found [here](https://github.com/kunstmusik/blue/wiki/CAACs-in-Blue). Using some of these scripts permit to give it a seed value, so that the user can give some direction in his/her choice as to the score pattern generated; setting the seed to a certain number assures that every time the events are generated, the pattern will sound the same way. The seed gives the user the Power Of Choice – it is not dependent on the moods of the machine...
 
 There is yet another way to generate scores, that seems random, but in fact is not: scan an image and convert it to sound. The sounding result will depend on the image and thus is a stable entity, but the user still has ways to influence the final outcome by changing some of the parameters of the sound. You could in fact see the image as a seed: you don't know yet how an image is going to sound, but it will sound that way every time unless you change something in the image or tweak the parameters of the sound generators. 
  
@@ -29,7 +29,7 @@ Instead of using existing images you can design your future sound with a third p
 ![Xpaint](http://members.home.nl/mag.knevel/ImagePlayer/XPaint.png)
 
 
-If you want to start from scratch and need an empty canvas it is good to know that you must start on a BLACK canvas. When I say black, I mean really black, so that there are no traces left of any of the RGB colors. Any residue of color will produce a drone sound or unwanted noise. It is not enough to just use the color black and fill an image with it. 
+If you want to start from scratch and need an empty canvas it is good to know that you must start on a BLACK canvas. When I say black, I mean really black, so that there are no traces left of any of the RGB colors. Any residue of color will produce a drone sound or unwanted noise. It is not enough to just use the color black and fill the canvas with it. 
 
 Creating this profoundly black image can be done  in GIMP. 
 * start GIMP
