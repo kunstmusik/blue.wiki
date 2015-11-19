@@ -25,7 +25,7 @@ The ImagePlayer has sliders that can narrow down the width of the image and play
 
 # Paint!
 
-Instead of using existing images you can design your future sound with a third party program. GIMP is well-known, but perhaps for this purpose too complicated. Something lighter and easier to use for drawing and painting is (on Linux!) XPaint, Pinta or Gnome Paint. My personal choice is Xpaint; it has a tool called 'paintbrush' that allows to spray clouds of colors that will later, when scanned by the ImagePlayer, become clusters of tiny sounds. The paintbrush of XPaint has features like Radius and Density and it is fun to experiment with these settings. Xpaint is an old program – some 20 years old – and it looks and feels antique, but the features of the program largely compensate for this :)
+Instead of using existing images you can design your future sound with a third party program. GIMP is well-known, but perhaps for this purpose too complicated. Something lighter and easier to use for drawing and painting is (on Linux!) XPaint, Pinta or Gnome Paint. My personal choice is Xpaint; it has a tool called 'spray' that allows to spray clouds of colors that will later, when scanned by the ImagePlayer, become clusters of tiny sounds. The paintbrush of XPaint has features like Radius and Density and it is fun to experiment with these settings. Xpaint is an old program – some 20 years old – and it looks and feels antique, but the features of the program largely compensate for this :)
 
 ![Xpaint](http://members.home.nl/mag.knevel/ImagePlayer/XPaint.png)
 
