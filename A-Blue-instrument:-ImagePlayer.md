@@ -32,17 +32,17 @@ Instead of using existing images you can design your future sound with a third p
 If you want to start from scratch and need an empty canvas it is good to know that you must start on a BLACK canvas. When I say black, I mean really black, so that there are no traces left of any of the RGB colors. Any residue of color will produce a drone sound or unwanted noise. It is not enough to just use the color black and fill an image with it. 
 
 Creating this profoundly black image can be done  in GIMP. 
-1. start GIMP
-2. File → New File
-3. choose image size. This will be the resolution of your “sound palette”
-4. Advanced Options → Color Space → Greyscale
-5. Fill With → Background Color → OK
-6. Right Click on the white Canvas → Tools → Paint Tools → Bucket Fill
-7. Choose the color black to fill the canvas
-8. Export As → Export Image As PNG
-9. set compression level to 0 (compression might lead to pixeldistortion and that would that some unwanted sound will be produced in the ImagePlayer)
+1. 1. start GIMP
+1. 2. File → New File
+1. 3. choose image size. This will be the resolution of your “sound palette”
+1. 4. Advanced Options → Color Space → Greyscale
+1. 5. Fill With → Background Color → OK
+1. 6. Right Click on the white Canvas → Tools → Paint Tools → Bucket Fill
+1. 7. Choose the color black to fill the canvas
+1. 8. Export As → Export Image As PNG
+1. 9. set compression level to 0 (compression might lead to pixeldistortion and that would that some unwanted sound will be produced in the ImagePlayer)
 
-Or you can just download a prefabricated black image [here). This image has a resolution of 1000 x 1000 pixels and if you would like it to be smaller, you can cut it. The resolution you choose will have an impact on the resolution – or room – there is for the different frequencies. In an image of 1000 pixels there is room for 1000 different frequencies, while an image with the resolution of 32 there can only be, well, 32 different frequencies.
+Or you can just download a prefabricated black image [here](http://members.home.nl/mag.knevel/ImagePlayer/1000black.png). This image has a resolution of 1000 x 1000 pixels and if you would like it to be smaller, you can cut it. The resolution you choose will have an impact on the resolution – or room – there is for the different frequencies. In an image of 1000 pixels there is room for 1000 different frequencies, while an image with the resolution of 32 there can only be, well, 32 different frequencies.
 
 This is a good thing: it allows you to force some kind of grid, some quantization on the events to be created.
 
@@ -54,4 +54,4 @@ To use the words of Bob Ross: “Happy painting!”
 2. the image that is being scanned will be shown in the ImagePlayer instrument once all the JavaFX are implemented.
 3. it might be better to calculate and fill the tables BEFORE the instrument is actually generating the sound. It would free up CPU cycles and would allow to be able to run other instruments in parallel in Blue.
 
-_Blue version 2.6.0test5, november 2015_
+_Blue version 2.6.0 test5, november 2015_
