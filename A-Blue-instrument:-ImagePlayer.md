@@ -17,6 +17,7 @@ Good questions. I'll tell you:
 * the sound generator uses 'adsynt2', which, according to the manual, 'performs additive synthesis with an arbitrary number of partials -not necessarily harmonic- with interpolation.'
 * low values for the base frequency of adsynt2 will prohibit the overtones to be higher than the Nyquist frequency –  and this causes distortion - unless you like that…
 
+
 ![imageplayer](http://members.home.nl/mag.knevel/ImagePlayer/imageplayer2.png)
 
 
