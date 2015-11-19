@@ -2,7 +2,7 @@ _Author: Menno Knevel_
 
 Blue has some excellent ways to generate scores by the incorporation of scripts (python, Clojure, Lisp) and Jmask, nGen, NoteProcessors and AthenaCL. More information on this subject can be found here (https://github.com/kunstmusik/blue/wiki/CAACs-in-Blue). Using some of these scripts permit to give it a seed value, so that the user can give some direction in his/her choice as to the score pattern generated; setting the seed to a certain number assures that every time the events are generated, the pattern will sound the same way. The seed gives the user the Power Of Choice – it is not dependent on the moods of the machine...
 
-There is yet another way to generate scores, that seems random, but in fact is not: scan an image and convert it to sound. The sounding result will depend on the image and thus is a stable entity, but the user still has ways to influence the final outcome by changing some of the parameters of the sound. You could in fact see the image as a seed: you don't know yet how an image is going to sound, but it will sound that way every time unless you change something in the image or tweak the parameters of the soundgenerators. 
+There is yet another way to generate scores, that seems random, but in fact is not: scan an image and convert it to sound. The sounding result will depend on the image and thus is a stable entity, but the user still has ways to influence the final outcome by changing some of the parameters of the sound. You could in fact see the image as a seed: you don't know yet how an image is going to sound, but it will sound that way every time unless you change something in the image or tweak the parameters of the sound generators. 
  
 I have uploaded in BlueShare an instrument called ImagePlayer. It uses the image opcodes created by Cesare Marilungo. In the manual, have a look at http://csound.github.io/docs/manual/ImageopcodesTop.html. It took me some time to “tame” the image opcodes, so I thought I'd share my findings with the world. Of course, the way the instrument ImagePlayer is devised is – as is always the case with the Csound opcodes – just one way to use the image opcodes.
 
@@ -32,15 +32,15 @@ Instead of using existing images you can design your future sound with a third p
 If you want to start from scratch and need an empty canvas it is good to know that you must start on a BLACK canvas. When I say black, I mean really black, so that there are no traces left of any of the RGB colors. Any residue of color will produce a drone sound or unwanted noise. It is not enough to just use the color black and fill an image with it. 
 
 Creating this profoundly black image can be done  in GIMP. 
-1. 1. start GIMP
-1. 2. File → New File
-1. 3. choose image size. This will be the resolution of your “sound palette”
-1. 4. Advanced Options → Color Space → Greyscale
-1. 5. Fill With → Background Color → OK
-1. 6. Right Click on the white Canvas → Tools → Paint Tools → Bucket Fill
-1. 7. Choose the color black to fill the canvas
-1. 8. Export As → Export Image As PNG
-1. 9. set compression level to 0 (compression might lead to pixeldistortion and that would that some unwanted sound will be produced in the ImagePlayer)
+* start GIMP
+* File → New File
+* choose image size. This will be the resolution of your “sound palette”
+* Advanced Options → Color Space → Greyscale
+* Fill With → Background Color → OK
+* Right Click on the white Canvas → Tools → Paint Tools → Bucket Fill
+* Choose the color black to fill the canvas
+* Export As → Export Image As PNG
+* set compression level to 0 (compression might lead to pixel distortion and that would that some unwanted sound will be produced in the ImagePlayer)
 
 Or you can just download a prefabricated black image [here](http://members.home.nl/mag.knevel/ImagePlayer/1000black.png). This image has a resolution of 1000 x 1000 pixels and if you would like it to be smaller, you can cut it. The resolution you choose will have an impact on the resolution – or room – there is for the different frequencies. In an image of 1000 pixels there is room for 1000 different frequencies, while an image with the resolution of 32 there can only be, well, 32 different frequencies.
 
@@ -50,8 +50,8 @@ To use the words of Bob Ross: “Happy painting!”
 
 **Future plans for ImagePlayer**
 
-1. it seems feasible that, at some point, jpeg and tiff images can be imported and scanned. On most computers these libraries are already there and it takes an enthusiast developer to implement the code.
-2. the image that is being scanned will be shown in the ImagePlayer instrument once all the JavaFX are implemented.
+1. it seems feasible that, at some point, jpeg and tiff images can be imported and scanned. On most computers these libraries are already there but it takes an enthusiast developer to implement the code.
+2. the image that is being scanned could be shown in the ImagePlayer instrument once all the JavaFX are implemented in Blue.
 3. it might be better to calculate and fill the tables BEFORE the instrument is actually generating the sound. It would free up CPU cycles and would allow to be able to run other instruments in parallel in Blue.
 
 _Blue version 2.6.0 test5, november 2015_
