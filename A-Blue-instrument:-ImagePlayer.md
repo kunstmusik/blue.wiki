@@ -9,13 +9,13 @@ I have uploaded in BlueShare an instrument called ImagePlayer. It uses the image
 # What can it do? And...how?
 
 Good questions. I'll tell you:
-1. it scans an image – PNG format only
-2. scans it from left to right (X- axis) and from top to bottom (Y- axis)
-3. it looks for the RGB pixels in the image. That means Red, Green, Blue.
-4. the intensity of the red, green or blue pixel is converted to a value between 0 and 1
-5. the color white, consisting of all the 3 basic colors, will produce 1 + 1 + 1 respectively
-6. the sound generator uses 'adsynt2', which, according to the manual, 'performs additive synthesis with an arbitrary number of partials -not necessarily harmonic- with interpolation.'
-7. low values for the base frequency of adsynt2 will prohibit the overtones to be higher than the Nyquist frequency –  and this causes distortion - unless you like that…
+* it scans an image – PNG format only
+* scans it from left to right (X- axis) and from top to bottom (Y- axis)
+* it looks for the RGB pixels in the image. That means Red, Green, Blue.
+* the intensity of the red, green or blue pixel is converted to a value between 0 and 1
+* the color white, consisting of all the 3 basic colors, will produce 1 + 1 + 1 respectively
+* the sound generator uses 'adsynt2', which, according to the manual, 'performs additive synthesis with an arbitrary number of partials -not necessarily harmonic- with interpolation.'
+* low values for the base frequency of adsynt2 will prohibit the overtones to be higher than the Nyquist frequency –  and this causes distortion - unless you like that…
 
 ![imageplayer](http://members.home.nl/mag.knevel/ImagePlayer/imageplayer.png)
 
@@ -42,7 +42,7 @@ Creating this profoundly black image can be done  in GIMP.
 8. Export As → Export Image As PNG
 9. set compression level to 0 (compression might lead to pixeldistortion and that would that some unwanted sound will be produced in the ImagePlayer)
 
-Or you can just download a prefabricated black image here. This image has a resolution of 1000 x 1000 pixels and if you would like it to be smaller, you can cut it. The resolution you choose will have an impact on the resolution – or room – there is for the different frequencies. In an image of 1000 pixels there is room for 1000 different frequencies, while an image with the resolution of 32 there can only be, well, 32 different frequencies.
+Or you can just download a prefabricated black image [here). This image has a resolution of 1000 x 1000 pixels and if you would like it to be smaller, you can cut it. The resolution you choose will have an impact on the resolution – or room – there is for the different frequencies. In an image of 1000 pixels there is room for 1000 different frequencies, while an image with the resolution of 32 there can only be, well, 32 different frequencies.
 
 This is a good thing: it allows you to force some kind of grid, some quantization on the events to be created.
 
