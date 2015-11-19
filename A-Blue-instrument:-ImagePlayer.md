@@ -17,7 +17,7 @@ Good questions. I'll tell you:
 * the sound generator uses 'adsynt2', which, according to the manual, 'performs additive synthesis with an arbitrary number of partials -not necessarily harmonic- with interpolation.'
 * low values for the base frequency of adsynt2 will prohibit the overtones to be higher than the Nyquist frequency –  and this causes distortion - unless you like that…
 
-![imageplayer](http://members.home.nl/mag.knevel/ImagePlayer/imageplayer.png)
+![imageplayer](http://members.home.nl/mag.knevel/ImagePlayer/imageplayer2.png)
 
 
 The ImagePlayer has sliders that can narrow down the width of the image and plays only a part of it. Or, when the start and end time is reversed, it will screen the image from right to left instead of from left to right. The XY controllers have influence on the amount of overtones created. Further, the amount of each of the 3 colors of the RGB's amplitude can be regulated at k-time. But, unlike more familiar instruments that have VCO, VCF and VCA etc., this is an instrument to experiment with in order to understand what is happening.
