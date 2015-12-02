@@ -47,7 +47,7 @@ Here is how to create a black canvas in GIMP.
 * Export As → Export Image As PNG
 * set compression level to 0 (compression might lead to pixel distortion and that would that some unwanted sound will be heard in the ImagePlayer)
 
-If you choose to create a “big” image, like for example 500 x 500 pixels, in principle you have created an image that can hold 500 different frequencies from the lowest to the highest. An image of of 32 x 32 has room for only 32 frequencies.
+If you choose to create a “big” image, like for example 500 x 500 pixels, in principle you have created an image that can hold 500 different frequencies from the lowest to the highest frequency. An image of 32 x 32 pixels has room for only 32 frequencies.
 
 This is a good thing: it forces you to some kind of grid, some quantization on the frequencies to be created. Remember that you can scale the frequency range later, when moving the X axis of something i called Voices (in lack of a better term). This frequency range will be build on top of the base frequency.
 
@@ -55,15 +55,15 @@ Here is a lovely example using a high-resolution image (500 x 500)
 
 ![GIMP_high](http://members.home.nl/mag.knevel/ImagePlayer/GIMP_high.png)
 
-Listen to the [result](http://members.home.nl/mag.knevel/ImagePlayer/GIMP_high.ogg). This is a mix of all the RGB pixels in equal volume, but you can set the levels of the RGB individually – or leave out one color as you wish.
+Listen to the [result](http://members.home.nl/mag.knevel/ImagePlayer/GIMP_high.ogg). This is a mix of all the RGB pixels in equal volume, but you can set the levels of the RGB individually – or leave out a color as you wish.
 
 Time for a low-resolution 32 x 32 pixels example:
 
 ![GIMP_low](http://members.home.nl/mag.knevel/ImagePlayer/GIMP_low.png)
 
-It is hard to see the image because of its size, you have to zoom in. The resulting [sound](http://members.home.nl/mag.knevel/ImagePlayer/GIMP_low.ogg) is loud and clear. Notice that there is a greater separation of frequencies than with the high resolution image.
+It is hard to see the image because of its size, you have to zoom in. The resulting [sound](http://members.home.nl/mag.knevel/ImagePlayer/GIMP_low.ogg) however is loud and clear. Notice the bigger separation of frequencies than with the high resolution image.
 
-Back to the image; it is not easy to draw exactly one frequency. The pencil or brush must be set to 1 pixel in order to get only one frequency and it is quite difficult to see it and draw with it. You have to use the magnifier. With low resolutions like images and a a small width you won't need the magnifier because the one-pixel-pencil is 1/32 of the image and should be visible.
+Back to the image; it is not easy to draw exactly one frequency. The pencil or brush must be set to 1 pixel in order to get only one frequency and even then it is likely that you will get the sounding result of a frequency range instead of only one. But this makes it an instrument that separates it from others. And yes, it is quite difficult to see it and draw a line of one pixel. You have to use the magnifier. When working with small, low resolutions images (32 x 32 for example) you won't need the magnifier because you are already zoomed in 1600% or so to be able to see what you are drawing. In this case the one-pixel-pencil is already 1/32 of the image...
 
 I find it interesting that one can draw thick lines, so that the produced sound will be a package of neighbouring frequencies around a centre frequency. And using the jitter function is fun….
 
