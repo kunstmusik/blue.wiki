@@ -61,7 +61,7 @@ Time for a low-resolution 32 x 32 pixels example:
 
 ![GIMP_low](http://members.home.nl/mag.knevel/ImagePlayer/GIMP_low.png)
 
-and the resulting sound [sound](http://members.home.nl/mag.knevel/ImagePlayer/GIMP_low.ogg). Clearly you can hear that there is a greater separation of frequencies than with the high resolution image.
+It is hard to see the image because of its size, you have to zoom in. The resulting [sound](http://members.home.nl/mag.knevel/ImagePlayer/GIMP_low.ogg) is loud and clear. Notice that there is a greater separation of frequencies than with the high resolution image.
 
 Back to the image; it is not easy to draw exactly one frequency. The pencil or brush must be set to 1 pixel in order to get only one frequency and it is quite difficult to see it and draw with it. You have to use the magnifier. With low resolutions like images and a a small width you won't need the magnifier because the one-pixel-pencil is 1/32 of the image and should be visible.
 
