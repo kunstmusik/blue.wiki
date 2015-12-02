@@ -35,7 +35,7 @@ Instead of using existing images you can design your future sound with a third p
 The painted PNG above can sound like this:
 [imagesound_mono.ogg](http://members.home.nl/mag.knevel/ImagePlayer/imagesound_mono.ogg) and in stereo that would be [imagesound_stereo.ogg](http://members.home.nl/mag.knevel/ImagePlayer/imagesound_stereo.ogg), depending on some settings and adsynt's base frequency.Perhaps not the prettiest sound you have ever heard, but it shows the sounds of different paint brushes.
 
-If you want to start from scratch and need an empty canvas it is good to know that you must start on a BLACK canvas.  Black is the color will produces only silence, so this is your “white paper”. 
+If you want to start from scratch and need an empty canvas it is good to know that you must start on a BLACK canvas.  Black is the color that produces only silence, so this is your “white paper”. 
 Here is how to create a black canvas in GIMP. 
 * start GIMP
 * File → New File
