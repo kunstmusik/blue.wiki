@@ -74,6 +74,5 @@ To end this chapter of the article, some words from Bob Ross: “Happy painting!
 1. it seems feasible that, at some point, jpeg and tiff images can be imported and scanned. On most computers these libraries are already there but it takes an enthusiast developer to implement the code.
 2. the image that is being scanned could be shown in the ImagePlayer instrument once all the JavaFX are implemented in Blue.
 3. it might be better to calculate and fill the tables BEFORE the instrument is actually generating the sound. It would free up CPU cycles and would allow to be able to run other instruments in parallel in Blue.
-4. anti-aliasing switch
 
 _Blue version 2.6.0 test5, updated december 2015_
