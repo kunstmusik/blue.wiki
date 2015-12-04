@@ -21,7 +21,7 @@ Good questions. I'll tell you:
 * Y axis is for limiting the screening of the Y axis of the image, so in a way controls the higher frequencies of the image
 
 
-![imageplayer](http://members.home.nl/mag.knevel/ImagePlayer/imageplayer2.png)
+![imageplayer23](http://members.home.nl/mag.knevel/ImagePlayer/ImagePlayer23.png)
 
 
 The ImagePlayer has sliders that can narrow down the width of the image so that it plays only a part of it. Or, when the start and end time is reversed, it will screen the image from right to left instead of from left to right. The XY controllers have influence on the amount of overtones and the range of frequencies. Further, the amount of each of the 3 colors of the RGB's amplitude can be regulated at k-time. But, unlike more familiar instruments that have VCO, VCF and VCA etc., this is an instrument to experiment with in order to understand what is happening.
