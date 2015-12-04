@@ -19,7 +19,7 @@ Good questions. I'll tell you:
 * very low values for the base frequency (1 - 15) of adsynt2 will prohibit the (in)harmonics to be higher than the Nyquist frequency –  and this causes distortion - unless you like that…So an anti-aliasing filter can be enabled and the number of harmonics can be regulated
 * X axis is for scaling the frequency range
 * Y axis is for limiting the screening of the Y axis of the image, so in a way controls the higher frequencies of the image
-
+* very high frequencies may be produced. This will create [aliasing](https://en.wikipedia.org/wiki/Aliasing) and may be desirable. If not, there is a switch for turning on the anti-aliasing filter and adjust the higher part of the frequencies to your liking.
 
 ![imageplayer23](http://members.home.nl/mag.knevel/ImagePlayer/ImagePlayer23.png)
 
