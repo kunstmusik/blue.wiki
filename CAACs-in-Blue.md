@@ -1,13 +1,10 @@
 _Author: Menno Knevel_
 
-First some background:
-I do my composition work alone. Blue is my main composition program.
-At the moment, this is my work flow: there is this poet that gives me a finished poem as a starting point for a sound composition. Next step is that I am looking for sound material that fits this text. Or, I have found an interesting sound and wonder if there's a poem that fits it. I like (and sometimes need!) the feedback I get from Computer-Aided Algorithmic Composition (CAAC). It triggers ideas like a sparring partner does.
+Blue is my main composition program.  Blue is very good at incorporating third-party algorithmic score programs.
+I like (and sometimes need!) the feedback I get from Computer-Aided Algorithmic Composition programs (CAAC). It triggers ideas like a sparring partner does. So, when using a CAAC, I have to trust my ears and taste to evaluate the auditive feedback of the generated score list. Empirically, I gently manipulate the code of the CAAC in order to understand its effects on the score list.
+This is the way i like to choose the right generated score as basis material. Not very scientific, but intuitive and clearly driven by my passion for sound.
 
-I am not a programmer but do like to make use of the broad possibilities of Csound together with Blue. So, when using a CAAC, I have to trust my ears and taste to evaluate the auditive feedback of the generated score list. Empirically, I gently manipulate the code of the CAAC in order to understand its effects on the score list.
-This is the way i learn and choose the right generated score as basis material. Not very scientific, but intuitive and clearly driven by my passion for sound.
-
-I have made a serious attempt to master a programming language like Python, but somehow I lost the connection with sound and became unhappy and obstinate. It was too big a detour from my goal: score production.
+I have made a serious attempt to master a programming language like Python, but somehow I lost the connection with sound and became unhappy and obstinate. It was too big a detour from the real goal: score production, creating musical events and ideas.
 Conclusion: I'd better stick to some CAAC programs that already exist and invest my time mastering these. These programs were developed with Csound and/or MIDI data generation in mind, so the musical structuring is already there. 
 
 **One of the biggest advantages of blue is the possibility to integrate the use of text-based CAACs.**
@@ -195,7 +192,7 @@ Con:
 
 ***
 
-_date: december 2014_, _updated may 2015_
+_date: december 2014_, _updated January 2016_
 _blue version: 2.6.0 test3_
 
 Downloads:
