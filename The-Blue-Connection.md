@@ -26,7 +26,7 @@ _in this example of blue, the green Object starts the jacktransport, the red Obj
 
 Another way to synchronize 2 machines over the network could be done using OSC or Midiclock. But i think in this case it would be more transparent to make some Generic Objects in blue containing the Jacktransport commands, but i have to admit i did not investigate the OSC option nor Midiclock yet. If you have positive experience with this method, please keep me posted. 
 
-So, back to Jack! The advantage of using the Jack system is obvious; it lets you connect whatever program with, well, whatever program. And with the lowest latency possible. Watching a youtube instruction film about certain functions in Audacity while Audactiy and blue are open is no problem;there is no fighting over the same audiodriver. If you want, the JackMixer can adjust the volume control of the different programs.
+So, back to Jack! The advantage of using the Jack system is obvious; it lets you connect whatever program with, well, whatever program. And with the lowest latency possible. Watching a youtube instruction film about certain functions in Audacity while Audactiy and blue are open is no problem; there is no fighting over the same audiodriver and can live happily along side each other. If you want, there is a mixer, called JackMixer, that can adjust the volume control of the running programs.
 
 I run Jack2, but it should make no difference whether you run Jack1 or Jack2.
 To complicate matters, there are 2 utilities that are designed to make a connection between a master computer and a slave (or slaves) via Jack utilities: NetOne and NetJack2.
@@ -90,7 +90,13 @@ Big advantage of a sequencer and midi is that it is quite easy to draw Controlle
 
 On the transport controller of Muse, below on the right you can see a button called "Jack". It is this button that lets you connect or disconnect to the Master. This means you can do your edits freely without being synced and bothered by the Master and - when done - tune back in to synchronization of the Master.
 
+Some words on the setup of the midi controller/keyboards. They must be routed via the Master computer - they must be connected to the IN-bus of the NetJack midi connector. This is because on the Slave, no audio or midi connections can be made anymore! These options are completely taken over by the Master. 
 
-_date: version 2, october 8d, 2015, blue 2.5.14_
+On the Slave, a Jack Midi In must be created and assigned to a midi track. This is the way to record midi events in a midi track, which in turned should point to the software synthesizer. Different knobs of the VST synthesizer can be assigned to a midi controller (CCxx). Then on how to record an play back the midi events for this VST:
+* the mixer strip of the software synthesizer has a knob that lets you choose between NONE, READ, WRITE or TOUCH. Use WRITE or TOUCH to record midi events.
+
+***under construction****
+
+_date: version 3beta, october 9th, 2015, blue 2.5.14_
 
 
