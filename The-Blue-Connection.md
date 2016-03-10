@@ -97,6 +97,6 @@ On the Slave, a Jack Midi In must be created and assigned to a midi track. This 
 
 ***under construction****
 
-_date: version 3beta, october 9th, 2015, blue 2.5.14_
+_date: version 3beta, March 9th, 2015, blue 2.5.14_
 
 
