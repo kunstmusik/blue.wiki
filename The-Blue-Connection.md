@@ -92,11 +92,23 @@ On the transport controller of Muse, below on the right you can see a button cal
 
 Some words on the setup of the midi controller/keyboards. They must be routed via the Master computer - they must be connected to the IN-bus of the NetJack midi connector. This is because on the Slave, no audio or midi connections can be made anymore! These options are completely taken over by the Master. 
 
-On the Slave, a Jack Midi In must be created and assigned to a midi track. This is the way to record midi events in a midi track, which in turned should point to the software synthesizer. Different knobs of the VST synthesizer can be assigned to a midi controller (CCxx). Then on how to record an play back the midi events for this VST:
-* the mixer strip of the software synthesizer has a knob that lets you choose between NONE, READ, WRITE or TOUCH. Use WRITE or TOUCH to record midi events.
+# XRun troubles!
 
-***under construction****
+Muse is a nice program but not fully mature - for our needs that is:
+* it is not possible to use the midi CC system to control the VST for reason i do not comprehend yet
+* using Muse's alternative system, ie. Automation, much like the Automation Line in Blue, works but is too limited  the Automation Points as it can only edit one point at the time
 
-_date: version 3beta, March 9th, 2015, blue 2.5.14_
+We have put in a lot of work to get a solution:
+* Use Carla to mount the VST and assign with Carla the midi controllers for sound modification
+* link the midi controller input to a capture port of Muse
+* you can record the CC's in Muse
+* Muse spits out the midi data to Carla, that has a VST (or LV2, DDSI) synthesizer running
+* because of this system and midi data being transferred over the network by Jack, i had to increase the latency of the soundcard of the Master to match that of the Slave
 
+# Epilogue...
+
+This whole computer setup with Blue on one machine as a Master and Muse on a secondary machine (Slave) will be the starting point for new compositions for the time to come. We wanted it so that both persons could work together in sync by the JackTransport system, but also the possibility to do work individually; this can be achieved by pressing the Jack button in Muse on the Slave - this way it is disconnected from Blue on the Master. When the individual work in Muse is done, just click Muse's Jack button again and the computers will be linked again!
+
+
+_date: version blue 2.5.14_3beta, March 26th, 2015
 
