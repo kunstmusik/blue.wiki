@@ -94,16 +94,14 @@ Some words on the setup of the midi controller/keyboards. They must be routed vi
 
 # XRun troubles!
 
-Muse is a nice program but not fully mature - for our needs that is:
-* it is not possible to use the midi CC system to control the VST for reason i do not comprehend yet
-* using Muse's alternative system, ie. Automation, much like the Automation Line in Blue, works but is too limited  the Automation Points as it can only edit one point at the time
+Muse is a nice program but not fully mature - for our needs that is: using Muse's alternative system, ie. Automation, much like the Automation Line in Blue, works but is too limited  the Automation Points as it can only edit one point at the time. It is better to stick with recording parts, and to copy/paste parts with the midi CC inside.
 
 We have put in a lot of work to get a solution:
 * Use Carla to mount the VST and assign with Carla the midi controllers for sound modification
 * link the midi controller input to a capture port of Muse
 * you can record the CC's in Muse
 * Muse spits out the midi data to Carla, that has a VST (or LV2, DDSI) synthesizer running
-* because of this system and midi data being transferred over the network by Jack, i had to increase the latency of the soundcard of the Master to match that of the Slave
+* because of this system and midi data being transferred over the network by Jack, i had to increase the latency of the soundcard of the Master to match that of the Slave (from 64 samples to 512!)
 
 # Epilogue...
 
