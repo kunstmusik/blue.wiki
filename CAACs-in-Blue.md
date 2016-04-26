@@ -59,7 +59,7 @@ Pro:
 
 Con: 	
 * there is no seed, so on every run you get different results. The composition will be different every time and the piece is never finished?!
-* Python-based, so takes some time to get the results
+* Python-based, so takes some time to compute the results as Python is not fast
 * lot of options. It's not a program that I could master in a day. Took me a week.
 
 
