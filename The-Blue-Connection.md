@@ -77,6 +77,7 @@ Because, on the Slave, the Jack daemon is started by the command line, we cannot
 
 ![slave_catia](http://members.home.nl/mag.knevel/The%20Blue%20Connection/slave_catia.png)
 
+or use the patchbay from within Carla.
 * capture 5 of the System is connected to the capture port of Muse, but also to GMIDImonitor. The latter shows and confirms the midi data coming in from the Master. As you see, the midi keyboard messages are perfectly transferred over the network to the Slave and GMIDImonitor on the Master ánd the Slave show the same midi data
 * the 2 outs of Muse are connected to the playback of the system and audio is transferred back to the Master via the network
 
@@ -92,20 +93,21 @@ On the transport controller of Muse, below on the right you can see a button cal
 
 Some words on the setup of the midi controller/keyboards. They must be routed via the Master computer - they must be connected to the IN-bus of the NetJack midi connector. This is because on the Slave, no audio or midi connections can be made anymore! These options are completely taken over by the Master. 
 
-# XRun troubles!
+# XRun troubles!?
 
-Muse is a nice program but not fully mature - for our needs that is: using Muse's alternative system, ie. Automation, much like the Automation Line in Blue, works but is too limited  the Automation Points as it can only edit one point at the time. It is better to stick with recording parts, and to copy/paste parts with the midi CC inside.
+The NetJack system can produce some X-networkruns. This can happen when you open or close a new VST. Don't worry about this, as they do not produce an interrupted kind of sound as you perhaps know from "real" XRuns. As long as the JackTransport system does not collapse, just keep on going and you'll be fine!
 
-We have put in a lot of work to get a solution:
+On the Slave side -->
 * Use Carla to mount the VST and assign with Carla the midi controllers for sound modification
-* link the midi controller input to a capture port of Muse
-* you can record the CC's in Muse
-* Muse spits out the midi data to Carla, that has a VST (or LV2, DDSI) synthesizer running
-* because of this system and midi data being transferred over the network by Jack, i had to increase the latency of the soundcard of the Master to match that of the Slave (from 64 samples to 512!)
+* link the midi controller input to a capture port of Muse/QTractor
+* you can record the CC's.
+* Muse/QTractor spits out the midi data to Carla, that has a VST (or LV2, DDSI) synthesizer running
+* this system works fine but i had to increase the latency of the soundcard of the Master from 64 samples to 512. This causes a latency of 10.7ms - not perfect, but still very usable! 
+* save your VSTs settings with Carla.
 
 # Epilogue...
 
-This whole computer setup with Blue on one machine as a Master and Muse on a secondary machine (Slave) will be the starting point for new compositions for the time to come. We wanted it so that both persons could work together in sync by the JackTransport system, but also the possibility to do work individually; this can be achieved by pressing the Jack button in Muse on the Slave - this way it is disconnected from Blue on the Master. When the individual work in Muse is done, just click Muse's Jack button again and the computers will be linked again!
+This whole computer setup with Blue on one machine as a Master and Muse or QTractor on a secondary machine (Slave) will be the starting point for new compositions for the time to come. We wanted it so that both persons could work together in sync by the JackTransport system, but also the possibility to do work individually; this can be achieved by pressing the Jack button in Muse on the Slave/setting JackTransport to None in Options from QTractor - this way it is disconnected from Blue on the Master. When the individual work in Muse/QTractor is done, just click Muse's Jack button again and the computers will be linked again!
 
 
 _date: version blue 2.5.14_3beta, March 26th, 2015
