@@ -110,5 +110,5 @@ On the Slave side -->
 This whole computer setup with Blue on one machine as a Master and Muse or QTractor on a secondary machine (Slave) will be the starting point for new compositions for the time to come. We wanted it so that both persons could work together in sync by the JackTransport system, but also the possibility to do work individually; this can be achieved by pressing the Jack button in Muse on the Slave/setting JackTransport to None in Options from QTractor - this way it is disconnected from Blue on the Master. When the individual work in Muse/QTractor is done, just click Muse's Jack button again and the computers will be linked again!
 
 
-_date: version blue 2.5.14_3beta, March 26th, 2015
+_date: version blue 2.6.1, Septembre 26th, 2016
 
