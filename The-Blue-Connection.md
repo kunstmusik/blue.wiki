@@ -71,25 +71,25 @@ The output of the terminal of the slave should read something like:
 
 ![netone2](http://members.home.nl/mag.knevel/The%20Blue%20Connection/netone2.png)
 
-You can see some initial Xruns hiccups but that is nothing to worry about. Also you see in the slave's terminal some settings of the soundcard of the master: Master JACK period size is 64. Also all the ins and outs are overridden by the Power Of The Almighty Master.
+You can see some initial Xruns hiccups but that is nothing to worry about. Also you see in the slave's terminal some settings of the soundcard of the master: Master JACK period size is 64. If you notice Xruns you can increase this to 128, 256, 512 etc.. The higher the number, the higher the latency will be. Notice that in the image all the ins and outs are overridden by the Power Of The Almighty Master.
 
-Because, on the Slave, the Jack daemon is started by the command line, we cannot use Claudia to make the connections. But we have yet another patchbay program called Catia that shows it all:
+Because, on the Slave, the Jack daemon is started by the command line, we cannot use Claudia anymore to make the connections. But we have yet another patchbay program called Catia that allows making connections:
 
 ![slave_catia](http://members.home.nl/mag.knevel/The%20Blue%20Connection/slave_catia.png)
 
 or use the patchbay from within Carla.
-* capture 5 of the System is connected to the capture port of Muse, but also to GMIDImonitor. The latter shows and confirms the midi data coming in from the Master. As you see, the midi keyboard messages are perfectly transferred over the network to the Slave and GMIDImonitor on the Master ánd the Slave show the same midi data
+* capture 5 of the System is connected to the capture port of another DAW, this one's called Muse (like QTractor), but also to GMIDImonitor. The latter shows and confirms the midi data coming in from the Master. As you see, the midi keyboard messages are perfectly transferred over the network to the Slave and GMIDImonitor on the Master ánd the Slave show the same midi data
 * the 2 outs of Muse are connected to the playback of the system and audio is transferred back to the Master via the network
 
 ….and we have sound….
 
-The Wine program is installed on the slave, so we can make use of some of the VST plugins. Not all of them work under Wine, you just have to try them out which do work and which don't. LV2, DDSI and LADSPA are available as well of course.The image below shows our sequencer –  Muse in this case – playing a VST instrument while it is synchronized by the Master computer. A condition for the sequencer is that it shows a midi in port. This port is used to be able to record the midi messages into the sequencer.
+The Wine program is installed on the slave, so we can make use of some of the VST plugins. Not all of them work under Wine, you just have to try them out which do work and which don't. LV2, DDSI and LADSPA are available as well of course.The image below shows our sequencer –  QTractor in this case – playing a VST instrument while it is synchronized by the Master computer. A condition for the sequencer is that it shows a midi in port. This port is used to be able to record the midi messages into the sequencer.
 
-![Muse_slave2](http://members.home.nl/mag.knevel/The%20Blue%20Connection/Muse_etc.png)
+![QTractor_slave2](http://members.home.nl/mag.knevel/The%20Blue%20Connection/QTractor.png)
 
 Big advantage of a sequencer and midi is that it is quite easy to draw Controller settings or use a physical Midi Controller and get visual feedback of the data. 
 
-On the transport controller of Muse, below on the right you can see a button called "Jack". It is this button that lets you connect or disconnect to the Master. This means you can do your edits freely without being synced and bothered by the Master and - when done - tune back in to synchronization of the Master.
+With F12 in QTractor you get access to the option whether to sync to JackTransport or not. It is this button that lets you connect or disconnect to the Master. This means you can do your edits freely without being synced and bothered by the Master and - when done - tune back in to synchronization of the Master.
 
 Some words on the setup of the midi controller/keyboards. They must be routed via the Master computer - they must be connected to the IN-bus of the NetJack midi connector. This is because on the Slave, no audio or midi connections can be made anymore! These options are completely taken over by the Master. 
 
@@ -110,5 +110,5 @@ On the Slave side -->
 This whole computer setup with Blue on one machine as a Master and Muse or QTractor on a secondary machine (Slave) will be the starting point for new compositions for the time to come. We wanted it so that both persons could work together in sync by the JackTransport system, but also the possibility to do work individually; this can be achieved by pressing the Jack button in Muse on the Slave/setting JackTransport to None in Options from QTractor - this way it is disconnected from Blue on the Master. When the individual work in Muse/QTractor is done, just click Muse's Jack button again and the computers will be linked again!
 
 
-_date: version blue 2.6.1, Septembre 26th, 2016
+_date: version blue 2.6.1, November 7th, 2016
 
