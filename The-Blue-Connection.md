@@ -85,7 +85,7 @@ or use the patchbay from within Carla.
 
 The Wine program is installed on the slave, so we can make use of some of the VST plugins. Not all of them work under Wine, you just have to try them out which do work and which don't. LV2, DDSI and LADSPA are available as well of course.The image below shows our sequencer –  QTractor in this case – playing a VST instrument while it is synchronized by the Master computer. A condition for the sequencer is that it shows a midi in port. This port is used to be able to record the midi messages into the sequencer.
 
-![QTractor_slave2](http://members.home.nl/mag.knevel/The%20Blue%20Connection/QTractor.png)
+![QTractor_slave](http://members.home.nl/mag.knevel/The%20Blue%20Connection/QTractor.png)
 
 Big advantage of a sequencer and midi is that it is quite easy to draw Controller settings or use a physical Midi Controller and get visual feedback of the data. 
 
