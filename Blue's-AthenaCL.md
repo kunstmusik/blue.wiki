@@ -15,7 +15,7 @@ The flexibility of Blue, in that it is easy to make Objects shrink or stretch, a
 Stretching an ExternalObject also re-evaluates the start times of the events produced by AthenaCL. Stretching produces more room in between the notes, shrinking makes the pattern dense – sometimes so dense that notes become a sound texture that resembles grain modulation. Fading in and out such Objects can produce nice, moving-over-time textures.
 
 The command for calling AthenaCL, using the ExternalObject and giving back the score is “python athenaPipe.py $infile”. Steven Yi, creator of Blue, has made a little program athenaPipe.py that forges the contents of the AthenaCL commands sent from Blue so, that the score that comes back into Blue is ready for use. Be sure to put this program in your PYTHONPATH, so your system will find it. If not, put in the whole path. On Linux systems, the path will most likely be /usr/local/lib/python2.7/dist-packages or the like.
-
+![score](http://members.home.nl/mag.knevel/Blue's AthenaCL/score.png)
 A way to add comments (#blah) was added to AthenaPipe.py. This is very useful, because Blue uses the acronyms for commands of AthenaCl ; it’s pretty compact and looks like an alien language. Comments are important here for later reference, as well as keeping the manual of AthenaCL open…
 
 ## Basic Layout in Blue of an AthenaCL ExternalObject
@@ -41,7 +41,7 @@ EXAMPLE: pidf 1,2 where the notes in the second group (B6,B7) will be 2 times mo
 
 ## More score for more p-fields please!
 
-In the previous example, a rudimentary score was created; the start times were entirely  determined by the TextureModule, "ha" in this case. Other TextureModules will result in different timings or chords, but also in how pitches are being changed according to the rules of that particular TextureModule. The TextureModules themselves have some presets, that make them how they react to the timing of the events and the modifying of the notes (like transposition or octave scaling). These presets, or "selectors" can be modified by the user at will. But it's better to start with the presets, as there is already so much going on....easy does it!
+In the previous example, a rudimentary score was created; the start times were entirely  determined by the TextureModule, "ha" in this case. Other TextureModules will result in different timings or chords, but also in how pitches are being changed according to the rules of that particular TextureModule. The TextureModules themselves have some presets, that make them how they react to the timing of the events and the modifying of the notes (like transposition or octave scaling). These presets, or "selectors" can be modified at will. But it's better to start with the presets, as there is already so much going on....easy does it!
 
 Here are some examples of what small changes to some parameters can provoke:
 ....to do...
@@ -51,4 +51,4 @@ Caveats:
 * when editing the externalObject, be sure that you do not leave your cursor blinking on an extra, empty line. When an extra empty line is created, AthenaPipe.py will see that as an extra, but empty p-field. Result is: no result,an empty window with no events...
 
 
-...###under construction###... sounding examples needed                                                 
+...###under construction###... sounding examples needed...soon                                                
