@@ -14,7 +14,7 @@ The flexibility of Blue, in that it is easy to make Objects shrink or stretch, a
 
 Stretching an ExternalObject also re-evaluates the start times of the events produced by AthenaCL. Stretching produces more room in between the notes, shrinking makes the pattern dense – sometimes so dense that notes become a sound texture that resembles grain modulation. Fading in and out such Objects can produce nice, moving-over-time textures.
 
-The command in the ExternalObject for calling AthenaCL and giving back the score is “python athenaPipe.py $infile”. Steven Yi, creator of Blue, made a little program athenaPipe.py that models the contents of the AthenaCL commands sent from Blue so, that the score that comes back into Blue is ready for use. Be sure to put this program in your PYTHONPATH. 
+The command in the ExternalObject for calling AthenaCL and giving back the score is “python athenaPipe.py $infile”. Steven Yi, creator of Blue, made a little program athenaPipe.py that models the contents of the AthenaCL commands sent from Blue so, that the score that comes back into Blue is ready for use. Be sure to put this program in your PYTHONPATH, so the system will find it. 
 
 A way to add comments (#blah) was added. This is very useful, because AthenaCL uses acronyms for commands ; it’s pretty compact and looks like an alien language. Comments are inevitable here, as well as keeping the manual of AthenaCL open…
 
@@ -26,15 +26,8 @@ A way to add comments (#blah) was added. This is very useful, because AthenaCL u
 
 In AthenaCL this will translated to:
 
-pi{}ti{} :: pin
-name this PathInstance: b
-enter a pitch set, sieve, spectrum, or set-class: D2,E1
-      SC 3-2B as (D2,E1)? (y, n, or cancel): y
-      add another set? (y, n, or cancel): y
-enter a pitch set, sieve, spectrum, or set-class: B5, B6
-      SC 4-6 as (B5,B6)? (y, n, or cancel): y
-      add another set? (y, n, or cancel): n
-PI b added to PathInstances.
+image  pin.png 
+
 Hence the y,y and y,n in this command – we are just following the layout of the AthenaCL program.
 Numbers may be used also instead of note names.
 
@@ -44,6 +37,7 @@ EXAMPLE: pidf 1,2 where the notes in the second group (B6,B7) will be 2 times mo
 4. create the texture that contains the path (notes).
 EXAMPLE: tin a 1 3 creates a new texture called “a” and has 3 extra p-fields p4, p5, p5
 
-It is easy to get an empty window because it is easy to make mistakes when inputting data. When you create 3 extra p-fields as in the example “tin a 1 3”, these p-fields expect to be named: x0, x1 and x2...
-
+Caveat: 
+* When you create 3 extra p-fields as in the example “tin a 1 3”, these p-fields expect to be named: x0, x1 and x2...
+* be sure that you do not leave your cursor blinking on an extra, empty line. When an extra empty line is created, AthenaPipe.py will see that as an extra, but empty p-field. Result is: no result and an empty window...
 ...###under construction###...                                                
