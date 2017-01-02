@@ -22,19 +22,19 @@ A way to add comments (#blah) was added. This is very useful, because AthenaCL u
 
 1. set EventMode to CsoundExternal. EXAMPLE: emo ce = set EventMode Output to CsoundExternal
 2. choose the TextureModule. EXAMPLE: tmo ha = set TextureModule Output to HarmonicAssembly. The TextureModule has great impact on how the timing and note pitches or chords are formed.
-3. input notes. EXAMPLE: pin pathA C7, B3 means that a path (pitches of notes) with the name “pathA” will be created to hold the notes C7 and B3.  May also contain groups of notes. EXAMPLE: pin b D2, E1,y,y,B5,B6,y,n meaning create a path called b that holds 1 group of the 2 notes D2 and E1, then create another group that contains B5 and B6.
+3. input notes. EXAMPLE: pin pathA C7, B3 means that a path (pitches of notes) with the name “pathA” will be created to hold the notes C7 and B3.
 4. create the texture that contains the path (notes).
 EXAMPLE: tin a 1 3 creates a new texture called “a” and has 3 extra p-fields p4, p5, p5
 
-
+Inputting notes may also contain groups of notes. EXAMPLE: pin b D2, E1,y,y,B5,B6,y,n meaning create a path called b that holds 1 group of the 2 notes D2 and E1, then create another group that contains B5 and B6.
 In AthenaCL this will translated to:
 
 ![PIN](http://members.home.nl/mag.knevel/Blue's AthenaCL/pin.png)
 
 Hence the y,y and y,n in this command – we are just following the layout of the AthenaCL program.
-Numbers may be used also instead of note names.
+Numbers may be used instead of note names.
 
-A bigger weight can be given to a group of notes,
+A bigger weight can be given to a group of notes, if you want to hear more of those notes than notes in another group.
 EXAMPLE: pidf 1,2 where the notes in the second group (B6,B7) will be 2 times more present than the notes of the first group (D2,E1)
 
 Caveats: 
@@ -42,4 +42,4 @@ Caveats:
 * be sure that you do not leave your cursor blinking on an extra, empty line. When an extra empty line is created, AthenaPipe.py will see that as an extra, but empty p-field. Result is: no result and an empty window...
 
 
-...###under construction###...                                                
+...###under construction###... sounding examples needed                                                 
