@@ -26,7 +26,7 @@ A way to add comments (#blah) was added. This is very useful, because AthenaCL u
 
 In AthenaCL this will translated to:
 
-image  pin.png 
+![PIN](http://members.home.nl/mag.knevel/Blue's AthenaCL/pin.png)
 
 Hence the y,y and y,n in this command – we are just following the layout of the AthenaCL program.
 Numbers may be used also instead of note names.
