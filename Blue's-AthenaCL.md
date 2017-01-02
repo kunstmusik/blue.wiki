@@ -16,7 +16,8 @@ Stretching an ExternalObject also re-evaluates the start times of the events pro
 
 The command for calling AthenaCL, using the ExternalObject and giving back the score is “python athenaPipe.py $infile”. Steven Yi, creator of Blue, has made a little program athenaPipe.py that forges the contents of the AthenaCL commands sent from Blue so, that the score that comes back into Blue is ready for use. Be sure to put this program in your PYTHONPATH, so your system will find it. If not, put in the whole path. On Linux systems, the path will most likely be /usr/local/lib/python2.7/dist-packages or the like.
 ![score](http://members.home.nl/mag.knevel/Blue's AthenaCL/score.png)
-A way to add comments (#blah) was added to AthenaPipe.py. This is very useful, because Blue uses the acronyms for commands of AthenaCl ; it’s pretty compact and looks like an alien language. Comments are important here for later reference, as well as keeping the manual of AthenaCL open…
+
+A way to add comments (#blah) was added to AthenaPipe.py. This is very useful, because Blue uses the acronyms for commands of AthenaCl ; it’s a pretty compact language and looks alien. Comments are important here for later reference, as well as keeping the manual of AthenaCL open to check out all the options…
 
 ## Basic Layout in Blue of an AthenaCL ExternalObject
 
