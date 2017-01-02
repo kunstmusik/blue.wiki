@@ -8,7 +8,7 @@ Without being able to give a seed, every time events are generated they are gene
 
 On one hand, the outcome of the events may be unreliable (but produced within the severe set of rules), on the other hand it is also surprisingly fun! And fun is an important incentive to “play and enjoy” with the sound material.  Soccer icon Johan Cruyff spoke the famous words: “Every advantage has its disadvantage.”
 
-How Blue handles AthenaCL
+## How Blue handles AthenaCL
 
 The flexibility of Blue, in that it is easy to make Objects shrink or stretch, and the moving around of this Object in the composition, the way it is designed to integrate external score programs such as AthenaCL, makes it even more fun and appealing to want to use it.
 
