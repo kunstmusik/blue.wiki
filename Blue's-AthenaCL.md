@@ -1,3 +1,5 @@
+_Author: Menno Knevel_
+
 # AthenaCL in Blue
 
 It took me quite some time to understand the construction of ideas behind AthenaCL, but once you understand, it is logical, although sometimes rigid in its use. This reason, together with the fact that it is NOT possible to set a seed value, has kept me from using AthenaCL.
