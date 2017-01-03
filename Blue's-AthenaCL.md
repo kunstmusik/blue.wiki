@@ -12,9 +12,10 @@ On one hand, the outcome of the events may be unreliable (but of course produced
 
 The flexibility of Blue, in that it is easy to make Objects shrink or stretch, the moving around of this Object anywhere within the composition, the way it is designed to integrate external score programs such as AthenaCL - all this makes it even more fun and appealing to want to use it. Where JMask/CMask is great fun and perfect to get more or less predictable results, AthenaCL has a lot more options, is far less transparent in what the final resulting events will be. It is fun if you like surprises!
 
-Stretching an ExternalObject in Blue also re-evaluates the start times of the events produced by AthenaCL. Stretching produces more room in between the notes, shrinking makes the pattern dense – sometimes so dense that notes become a sound texture that resembles grain modulation. Fading in and out such Objects can produce nice, moving-over-time textures.
+Stretching an ExternalObject in Blue also re-evaluates the start times of the events produced by AthenaCL. Stretching produces more room in between the notes, shrinking makes the pattern dense – sometimes so dense that notes become a sound texture that resembles grain modulation. Fading in and out such Objects can produce nice, moving-over-time textures. Here is a sounding example and a screenshot of an attempt to build an ObjectBuilder for AthenaCL.
 
-...example....
+[grains.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/grains.ogg)
+![ObjectBuilder](http://members.home.nl/mag.knevel/Blue's AthenaCL/ObjectBuilder.png)
 
 The command for calling AthenaCL from the ExternalObject and giving back the score to Blue is “python athenaPipe.py $infile”. Steven Yi, creator of Blue, has written a little program by the name athenaPipe.py that forges the contents of the AthenaCL commands sent from Blue so, that the score that comes back into Blue is ready for use. athenaPipe.py can be found in the examples folder of Blue. Be sure to put this program in your PYTHONPATH, so your system may find it. If not, just put in the whole path. On Linux systems, the path will most likely be /usr/local/lib/python2.7/dist-packages or the like.
 ![score](http://members.home.nl/mag.knevel/Blue's AthenaCL/score.png)
