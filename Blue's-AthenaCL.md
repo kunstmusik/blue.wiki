@@ -52,6 +52,6 @@ Here are some examples of what small changes to some parameters can provoke:
 Caveats: 
 * When you create 3 extra p-fields as in the example “tin a 1 3”, these p-fields expect to be named: x0, x1 and x2...
 * when editing the externalObject, be sure that you do not leave your cursor blinking on an extra, empty line. When an extra empty line is created, AthenaPipe.py will see that as an extra, but empty p-field. Result is: no result,an empty window with no events...
-
+![score!](http://members.home.nl/mag.knevel/Blue's AthenaCL/score!.png)![no score](http://members.home.nl/mag.knevel/Blue's AthenaCL/no_score.png)
 
 ...###under construction###... sounding examples needed...soon                                                
