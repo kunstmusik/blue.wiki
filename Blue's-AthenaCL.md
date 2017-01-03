@@ -2,7 +2,7 @@ _Author: Menno Knevel_
 
 # AthenaCL in Blue
 
-It took me quite some time to understand the construction of ideas behind [AthenaCL](http://www.flexatone.org/athena.html), but once you understand the basics, it is logical, although sometimes rigid to use; a type error is done in the blink of the eye and hard to detect as there is no feedback at all. This reason, together with the fact that it is NOT possible to set a seed value, has kept me from using AthenaCL extensively.
+It took me quite some time to understand the construction of ideas behind [AthenaCL](http://www.flexatone.org/athena.html), but once you understand the basics, it is logical, although sometimes rigid to use; a type error is done in the blink of the eye and hard to detect as there is no feedback at all apart from the returned empty window. Also, using the Python language for score generation is sslloooowww, much slower than nGen or JMask. It takes a few seconds to generate the hundreds of events. These reasons, AND the fact that it is NOT possible to set a seed value, has kept me from using AthenaCL extensively.
 
 Without being able to give a seed, every time events are generated the clock time is used as the program's seed – and the clock always changes. This means, when you decide you like a certain combination of events and wish to keep it, you  can forget it, as the next time you will be running the same AthenaCL script, a new set of possibly very different events will be produced. In that perspective, AthenaCL is unpredictable and thus unreliable. The only option then is to Freeze the ExternalObject and hope you like this frozen texture, or you should simply accept the fact that it will be the same but different every time you run the script... 
 
