@@ -58,4 +58,6 @@ Caveats:
 ![score!](http://members.home.nl/mag.knevel/Blue's AthenaCL/score!.png)
 ...produces correct output...
 
+_Blue version 2.7dev, januari 2017_
+
 ...###under construction###... more sounding examples needed...soon                                                
