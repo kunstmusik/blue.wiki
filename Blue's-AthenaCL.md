@@ -53,7 +53,7 @@ Here are some examples of what small changes to some parameters can provoke: 3 f
 ![second](http://members.home.nl/mag.knevel/Blue's AthenaCL/second.png)
 ![third](http://members.home.nl/mag.knevel/Blue's AthenaCL/third.png)
 
-...and the [result](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/grains.ogg).
+...and the [result](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/changes.ogg).
   
 Caveats: 
 * When you create 3 extra p-fields as in the example “tin a 1 3”, these p-fields expect to be named: x0, x1 and x2...
@@ -67,5 +67,4 @@ Caveats:
 the ParameterObjects of AthenaCL become so complicated i try something out there. The command "timap" shows an image of how that ParameterObject will look like - it gives you an idea of what to expect.
 
 _Blue version 2.7dev, januari 2017_
-
-...###under construction###... more sounding examples needed...soon                                                
+                                               
