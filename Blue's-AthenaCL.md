@@ -16,7 +16,7 @@ Stretching an ExternalObject in Blue also re-evaluates the start times of the ev
 
 ![ObjectBuilder](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/ObjectBuilder.png)
 
-The command for calling AthenaCL from the ExternalObject and giving back the score to Blue is “python athenaPipe.py $infile”. Steven Yi, creator of Blue, has written a little program by the name athenaPipe.py that forges the contents of the AthenaCL commands sent from Blue so, that the score that comes back into Blue is ready for use. athenaPipe.py can be found in the examples folder of Blue. Be sure to put this program in your PYTHONPATH, so your system may find it. If not, just put in the whole path. On Linux systems, the path will most likely be /usr/local/lib/python2.7/dist-packages or the like.
+The command for calling AthenaCL from the ExternalObject and giving back the score to Blue is “python athenaPipe.py $infile”. Steven Yi, creator of Blue, has written a little program by the name athenaPipe.py that transforms the contents of the AthenaCL commands sent from Blue so, that AthenaCL can read that temporary file and sends the score back to athenaPipe.py, that, in turn, sends it back to Blue. athenaPipe.py can be found in the examples folder of Blue. Be sure to put this program in your PYTHONPATH, so your system may find it. If it is not in PYTHONPATH, just use the whole path in the commandline. On Linux systems, the path will most likely be /usr/local/lib/python2.7/dist-packages or the like.
 
 ![score](http://members.home.nl/mag.knevel/Blue's AthenaCL/score.png)
 
@@ -47,16 +47,24 @@ EXAMPLE: pidf 1,2 where the notes in the second group (B6,B7) will be 2 times mo
 
 In the previous example, a rudimentary score was created; the start times were entirely derived from the TextureModule, "ha" in this case, that stands for HarmonicAssembly. Other TextureModules will result in different timings or sometimes even chords, but also in how pitches are being modified according to the rules of that particular TextureModule. The TextureModules themselves have presets, that make them how they react to the timing of the events and the modifying of the notes (like transposition or octave scaling). These presets, or "selectors" can be modified at will. But it's better to start with the presets, as there is already so much going on....easy does it!
 
-Here are some examples of what small changes to some parameters can provoke:
-....to do...
+Here are some examples of what small changes to some parameters can provoke: 3 fragments of 20 seconds each. Same basic instrument and same notes, but small changes in TextureModule and Temperament (= scale division)
+
+![first](http://members.home.nl/mag.knevel/Blue's AthenaCL/first.png)
+![second](http://members.home.nl/mag.knevel/Blue's AthenaCL/second.png)
+![third](http://members.home.nl/mag.knevel/Blue's AthenaCL/third.png)
+
+...and the [result](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/grains.ogg).
   
 Caveats: 
 * When you create 3 extra p-fields as in the example “tin a 1 3”, these p-fields expect to be named: x0, x1 and x2...
 * when editing the externalObject, be sure that you do not leave your cursor blinking on an extra, empty line. When an extra empty line is created, AthenaPipe.py will see that as an extra, but empty p-field. Result is: no result,an empty window with no events...
+
 ![no score](http://members.home.nl/mag.knevel/Blue's AthenaCL/no_score.png)
 ...empty newline = no score
 ![score!](http://members.home.nl/mag.knevel/Blue's AthenaCL/score!.png)
 ...produces correct output...
+* in a terminal i have the terminal open, running Python2.7 and AthenaCL (AthenaCL only runs with Python2). Sometimes 
+the ParameterObjects of AthenaCL become so complicated i try something out there. The command "timap" shows an image of how that ParameterObject will look like - it gives you an idea of what to expect.
 
 _Blue version 2.7dev, januari 2017_
 
