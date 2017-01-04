@@ -66,5 +66,10 @@ Caveats:
 * in a terminal i have the terminal open, running Python2.7 and AthenaCL (AthenaCL only runs with Python2). Sometimes 
 the ParameterObjects of AthenaCL become so complicated i try something out there. The command "timap" shows an image of how that ParameterObject will look like - it gives you an idea of what to expect.
 
+## Dust
+
+Soon i will be publishing the .blue files, as well as the ObjectBuilder for the AthenaCL score generator. Once the dust of the construction of building the final Blue2.7 settles... Because i am working with the beta version at the moment, the XML code of the saved files are likely to be changed and will not be backwards compatible.
+
+
 _Blue version 2.7dev, januari 2017_
                                                
