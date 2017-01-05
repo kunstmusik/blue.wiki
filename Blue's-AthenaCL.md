@@ -70,6 +70,15 @@ the ParameterObjects of AthenaCL become so complicated i try something out there
 
 Soon i will be publishing the .blue files, as well as the ObjectBuilder for the AthenaCL score generator. Once the dust of the construction of building the final Blue2.7 settles... Because i am working with the beta version at the moment, the XML code of the saved files are likely to be changed and will not be backwards compatible.
 
+## On the ObjectBuilder: the AthenaCL score generator
+
+Some decisions were made so that the collaboration of Blue and AthenaCL code would make sense. When one would work in Python/AtheanCL only, it would suffice to put in some notes and create the Texture without any additions. It is even possible to not give any note; when creating the Texture, AthenaCL will default to one note, i.e. C4, and to the automatic generation of several parameters like rhythm, duration of note, amplitude, BPM, panning etc. etc. This is a basic setup so that it produce a midi file.
+
+![TIv](http://members.home.nl/mag.knevel/Blue's AthenaCL/tiv.png)
+
+Because we are working with Blue, we want to add those kind of parameters ourselves. We must accomplish this by adding extra p-fields, to hold those parameters (x0, x1....xN).This way we can point them to the right extra p-fields so that will make sense for our particular Csound instrument. Other options of the AthenaCL system are simply not working or not needed for working from within Blue; AthenaCL has a pitch analysis system and way to produce an image showing all produced events. It can produce a copy of a Texture (TextureClone) that we don't need because we can do the copying, moving, stretching and shrinking of Objects in Blue ourselves. The AthenaCL ObjectBuilder is adapted for use in Blue only.
+
+![ObjectBuilder](http://members.home.nl/mag.knevel/Blue's AthenaCL/AthenaCL_ObjectBuilder.png)
 
 _Blue version 2.7dev, januari 2017_
                                                
