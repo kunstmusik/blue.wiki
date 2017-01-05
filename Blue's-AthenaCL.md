@@ -78,7 +78,7 @@ Some decisions had to be made so that the collaboration of Blue and the AthenaCL
 
 Because we are working with Blue, we want to add those kind of parameters ourselves. The design of the Csound instrument dictates the order and meaning of the extra p-fields. We accomplish this by adding these p-fields to hold those parameters in x0, x1,...xN in the code of the ObjectBuilder. 
 
-Other options of the AthenaCL system are simply not working in Blue, or not needed; AthenaCL has a pitch analysis system that now cannot be used, also an image showing all produced events cannot be shown. In AthenaCL  a copy of a Texture can be made (TextureClone) but we don't need to do so: in Blue we can do the copying, moving, and scaling of Objects ourselves. The AthenaCL ObjectBuilder is adapted for use with Blue only.
+Other options of the AthenaCL system are simply not working in Blue, or not needed; AthenaCL has a pitch analysis system that now cannot be used, also an image showing all produced events cannot be shown. In AthenaCL  a copy of a Texture can be made (TextureClone) but we don't need that anymore: now, in Blue we can do the copying, moving, and scaling of Objects. The AthenaCL ObjectBuilder is adapted for use with Blue only.
 
 ![ObjectBuilder](http://members.home.nl/mag.knevel/Blue's AthenaCL/AthenaCL_ObjectBuilder.png)
 
