@@ -80,5 +80,10 @@ Because we are working with Blue, we want to add those kind of parameters oursel
 
 ![ObjectBuilder](http://members.home.nl/mag.knevel/Blue's AthenaCL/AthenaCL_ObjectBuilder.png)
 
+## Epilogue
+
+Wanting to use the AthenaCL system with Blue forced me to make some decisions. I needed to organize the options that remained in groups. It made me aware that building a score generator is different from building an instrument. There is still a lot of data to put in manually - on the other hand, the Dropdown Menu containing the ParameterObject's Names or Texture Modules gives a far better overview then i have ever had comparing to the terminal/Python/AthenaCL program only. Now, it is easier and more fun to try out things more quickly, although an opened manual of AthenaCl is never far away...
+
+
 _Blue version 2.7dev, januari 2017_
                                                
