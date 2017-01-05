@@ -12,7 +12,7 @@ On one hand, the outcome of the events may be unreliable (but of course within t
 
 The flexibility of Blue, in that it is easy to make Objects shrink or stretch, the moving around of this Object anywhere within the composition, the way it is designed to integrate external score programs such as AthenaCL - all this makes it even more fun and appealing to want to use it. While JMask/CMask is great fun and perfect to get more or less predictable results, AthenaCL has a lot more options, is far less transparent in what the final resulting events will be. It is fun if you like surprises!
 
-Stretching an ExternalObject in Blue also re-evaluates the start times of the events produced by AthenaCL. Stretching produces more room in between the notes, shrinking makes the pattern dense – sometimes so dense that notes become a sound texture that resembles grain modulation. Fading in and out such Objects can produce nice, moving-over-time textures. Time for is a sounding [example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/grains.ogg)!
+Stretching an ExternalObject in Blue also re-evaluates the start times of the events produced by AthenaCL. Stretching produces more room in between the notes, shrinking makes the pattern dense – sometimes so dense that notes become a sound texture that resembles grain modulation. Fading in and out such Objects can produce nice, moving-over-time textures. Time for a sounding [example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/grains.ogg)!
 
 The command for calling AthenaCL from the ExternalObject and giving back the score to Blue is “python athenaPipe.py $infile”. Steven Yi, creator of Blue, has written a little program by the name athenaPipe.py that transforms the contents of the AthenaCL commands sent from Blue so, that AthenaCL can read that temporary file and sends the score back to athenaPipe.py, that, in turn, sends it back to Blue. athenaPipe.py can be found in the examples folder of Blue. Be sure to put this program in your PYTHONPATH, so your system may find it. If it is not in PYTHONPATH, just use the whole path in the commandline. On Linux systems, the path will most likely be /usr/local/lib/python2.7/dist-packages or the like.
 
@@ -35,7 +35,7 @@ This is what it would look like if you were running AthenaCL from a terminal run
 
 ![PIN](http://members.home.nl/mag.knevel/Blue's AthenaCL/pin.png)
 
-Now you understand why the y,y and y,n in the ExternalObject – we are just following the layout of the AthenaCL program.
+Now you understand why the y,y and y,n are present in the ExternalObject – we are just following the layout of the AthenaCL program.
 (Note that also numbers may be used instead of note names.)
 
 A bigger weight can be given to a group of notes, if you want to hear more of those notes than the notes in the other group.
