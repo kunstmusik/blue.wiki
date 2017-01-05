@@ -66,23 +66,25 @@ Caveats:
 * in a terminal i have the terminal open, running Python2.7 and AthenaCL (AthenaCL only runs with Python2). Sometimes 
 the ParameterObjects of AthenaCL become so complicated i try something out there. The command "timap" shows an image of how that ParameterObject will look like - it gives you an idea of what to expect.
 
-## Dust
+_## Dust_
 
-Soon i will be publishing the .blue files, as well as the ObjectBuilder for the AthenaCL score generator. Once the dust of the construction of building the final Blue2.7 settles... Because i am working with the beta version at the moment, the XML code of the saved files are likely to be changed and will not be backwards compatible.
+_Soon i will be publishing the .blue files, as well as the ObjectBuilder for the AthenaCL score generator. Once the dust of the construction of building the final Blue2.7 settles... Because i am working with the beta version at the moment, the XML code of the saved files are likely to be changed and will not be backwards compatible._
 
 ## On the ObjectBuilder: the AthenaCL score generator
 
-Some decisions were made so that the collaboration of Blue and AthenaCL code would make sense. When one would work in Python/AtheanCL only, it would suffice to put in some notes and create the Texture without any additions. It is even possible to not give any note; when creating the Texture, AthenaCL will default to one note, i.e. C4, and to the automatic generation of several parameters like rhythm, duration of note, amplitude, BPM, panning etc. etc. This is a basic setup so that it produce a midi file.
+Some decisions had to be made so that the collaboration of Blue and the AthenaCL code would make sense, and so that it would make AthenaCL simpler for the user. For example, when one would work in Python/AtheanCL only, it would suffice to put in some notes and create the Texture without any additions. It is even possible to not give any notes; when creating the Texture, AthenaCL will default to one note, i.e. C4, and to the automatic generation of several parameters like rhythm, duration of note, amplitude, BPM, panning etc. etc. This is a basic setup so that it produce a midi file. In the AthenaCL sore generator notes are internally copied and stored in P4.
 
 ![TIv](http://members.home.nl/mag.knevel/Blue's AthenaCL/tiv.png)
 
-Because we are working with Blue, we want to add those kind of parameters ourselves. We must accomplish this by adding extra p-fields, to hold those parameters (x0, x1....xN).This way we can point them to the right extra p-fields so that will make sense for our particular Csound instrument. Other options of the AthenaCL system are simply not working or not needed for working from within Blue; AthenaCL has a pitch analysis system and way to produce an image showing all produced events. It can produce a copy of a Texture (TextureClone) that we don't need because we can do the copying, moving, stretching and shrinking of Objects in Blue ourselves. The AthenaCL ObjectBuilder is adapted for use in Blue only.
+Because we are working with Blue, we want to add those kind of parameters ourselves. The design of the Csound instrument dictates the order and meaning of the extra p-fields. We accomplish this by adding these p-fields to hold those parameters in x0, x1,...xN in the code of the ObjectBuilder. 
+
+Other options of the AthenaCL system are simply not working in Blue, or not needed; AthenaCL has a pitch analysis system that now cannot be used, also an image showing all produced events cannot be shown. In AthenaCL  a copy of a Texture can be made (TextureClone) but we don't need to do so: in Blue we can do the copying, moving, and scaling of Objects ourselves. The AthenaCL ObjectBuilder is adapted for use with Blue only.
 
 ![ObjectBuilder](http://members.home.nl/mag.knevel/Blue's AthenaCL/AthenaCL_ObjectBuilder.png)
 
 ## Epilogue
 
-Wanting to use the AthenaCL system with Blue forced me to make some decisions. I needed to organize the options that remained into groups. It made me aware that building a score generator is different from building an instrument. There is still a lot of data to put in manually - on the other hand, the Dropdown Menu containing the ParameterObject's Names or Texture Modules gives a far better overview then i have ever had comparing to the terminal/Python/AthenaCL program only. Now, it is easier and more fun to try out things more quickly, although an opened [manual](http://www.flexatone.org/static/docs/athenacl/www/index.htm) of AthenaCl is never far away...
+Wanting to use the AthenaCL system with Blue forced me to make some decisions. I needed to organize the options that remained into groups. It made me aware that building a score generator is different from building an instrument. There is still a lot of data to put in manually - on the other hand, the Dropdown Menu containing the ParameterObject's Names or Texture Modules gives a far better overview then i have ever had when compared to the terminal/Python/AthenaCL program. As an ObjectBuilder, it is easier and more fun to try out things more quickly, although the [manual](http://www.flexatone.org/static/docs/athenacl/www/index.htm) of AthenaCl is never far away...
 
 
 _Blue version 2.7dev, januari 2017_
