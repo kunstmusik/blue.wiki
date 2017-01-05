@@ -12,7 +12,7 @@ On one hand, the outcome of the events may be unreliable (but of course within t
 
 The flexibility of Blue, in that it is easy to make Objects shrink or stretch, the moving around of this Object anywhere within the composition, the way it is designed to integrate external score programs such as AthenaCL - all this makes it even more fun and appealing to want to use it. While JMask/CMask is great fun and perfect to get more or less predictable results, AthenaCL has a lot more options, is far less transparent in what the final resulting events will be. It is fun if you like surprises!
 
-Stretching an ExternalObject in Blue also re-evaluates the start times of the events produced by AthenaCL. Stretching produces more room in between the notes, shrinking makes the pattern dense – sometimes so dense that notes become a sound texture that resembles grain modulation. Fading in and out such Objects can produce nice, moving-over-time textures. Here is a sounding [example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/grains.ogg) and a screenshot of an attempt to build an ObjectBuilder for the AthenaCL score generator.
+Stretching an ExternalObject in Blue also re-evaluates the start times of the events produced by AthenaCL. Stretching produces more room in between the notes, shrinking makes the pattern dense – sometimes so dense that notes become a sound texture that resembles grain modulation. Fading in and out such Objects can produce nice, moving-over-time textures. Time for is a sounding [example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/grains.ogg)!
 
 ![ObjectBuilder](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/ObjectBuilder.png)
 
@@ -60,9 +60,9 @@ Caveats:
 * when editing the externalObject, be sure that you do not leave your cursor blinking on an extra, empty line. When an extra empty line is created, AthenaPipe.py will see that as an extra, but empty p-field. Result is: no result,an empty window with no events...
 
 ![no score](http://members.home.nl/mag.knevel/Blue's AthenaCL/no_score.png)
-...empty newline = no score
+_...empty newline = no score_
 ![score!](http://members.home.nl/mag.knevel/Blue's AthenaCL/score!.png)
-...produces correct output...
+._..produces correct output..._
 * in a terminal i have the terminal open, running Python2.7 and AthenaCL (AthenaCL only runs with Python2). Sometimes 
 the ParameterObjects of AthenaCL become so complicated i try something out there. The command "timap" shows an image of how that ParameterObject will look like - it gives you an idea of what to expect.
 
@@ -75,6 +75,7 @@ _Soon i will be publishing the .blue files, as well as the ObjectBuilder for the
 Some decisions had to be made so that the collaboration of Blue and the AthenaCL code would make sense, and so that it would make AthenaCL simpler for the user. For example, when one would work in Python/AtheanCL only, it would suffice to put in some notes and create the Texture without any additions. It is even possible to not give any notes; when creating the Texture, AthenaCL will default to one note, i.e. C4, and to the automatic generation of several parameters like rhythm, duration of note, amplitude, BPM, panning etc. etc. This is a basic setup so that it produce a midi file. In the AthenaCL sore generator notes are internally copied and stored in P4.
 
 ![TIv](http://members.home.nl/mag.knevel/Blue's AthenaCL/tiv.png)
+_ptyhon2.7 and AthenaCL running from the terminal_
 
 Because we are working with Blue, we want to add those kind of parameters ourselves. The design of the Csound instrument dictates the order and meaning of the extra p-fields. We accomplish this by adding these p-fields to hold those parameters in x0, x1,...xN in the code of the ObjectBuilder. 
 
