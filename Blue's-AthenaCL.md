@@ -14,8 +14,6 @@ The flexibility of Blue, in that it is easy to make Objects shrink or stretch, t
 
 Stretching an ExternalObject in Blue also re-evaluates the start times of the events produced by AthenaCL. Stretching produces more room in between the notes, shrinking makes the pattern dense – sometimes so dense that notes become a sound texture that resembles grain modulation. Fading in and out such Objects can produce nice, moving-over-time textures. Time for is a sounding [example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/grains.ogg)!
 
-![ObjectBuilder](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/ObjectBuilder.png)
-
 The command for calling AthenaCL from the ExternalObject and giving back the score to Blue is “python athenaPipe.py $infile”. Steven Yi, creator of Blue, has written a little program by the name athenaPipe.py that transforms the contents of the AthenaCL commands sent from Blue so, that AthenaCL can read that temporary file and sends the score back to athenaPipe.py, that, in turn, sends it back to Blue. athenaPipe.py can be found in the examples folder of Blue. Be sure to put this program in your PYTHONPATH, so your system may find it. If it is not in PYTHONPATH, just use the whole path in the commandline. On Linux systems, the path will most likely be /usr/local/lib/python2.7/dist-packages or the like.
 
 ![score](http://members.home.nl/mag.knevel/Blue's AthenaCL/score.png)
