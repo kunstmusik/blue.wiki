@@ -25,11 +25,11 @@ A possibility to add comments (#blah) was added to AthenaPipe.py. This is very u
 ## Basic Layout in Blue of an AthenaCL ExternalObject
 
 In short, what we will be doing here is creating - in Csound terms - p1, p2, p3 and p4 (notes):
-1. set EventMode to CsoundExternal. EXAMPLE: emo ce = set EventMode Output to CsoundExternal
-2. choose the TextureModule. EXAMPLE: tmo ha = set TextureModule Output to HarmonicAssembly. The TextureModule has great impact on how the timing and note pitches or chords are formed.
-3. input notes. EXAMPLE: pin pathA C7, B3 means that a new path instance (pitches of notes) with the name “pathA” will be created to hold the notes C7 and B3.
-4. create the texture that contains this path (notes).
-EXAMPLE: tin a 1 1 creates a new texture called “a” and has 1 extra p-field p4
+1.  set EventMode to CsoundExternal. EXAMPLE: emo ce = set EventMode Output to CsoundExternal
+2. 
+3. 
+4. 
+
 
 Inputting notes may also contain groups of notes. EXAMPLE: pin b D2, E1,y,y,B5,B6,y,n meaning: create a path instance called "b" that holds 1 group of the notes D2 and E1, then create another group that contains B5 and B6.
 
