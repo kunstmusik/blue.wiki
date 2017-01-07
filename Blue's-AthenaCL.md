@@ -2,25 +2,25 @@ _Author: Menno Knevel_
 
 # AthenaCL in Blue
 
-It took me quite some time to understand the construction of ideas behind [AthenaCL](http://www.flexatone.org/athena.html), but once you understand the basics, it is logical, although sometimes rigid to use; a type error is done in the blink of the eye and hard to detect as there is no feedback at all apart from the returned empty window. Also, using the Python language for score generation is sslloooowww, much slower than nGen or JMask. It takes a few seconds to generate the hundreds of events. These reasons, AND the fact that it is NOT possible to set a seed value, has kept me from using AthenaCL extensively.
+It took me quite some time to understand the construction of ideas behind [athenaCL](http://www.flexatone.org/athena.html), but once you understand the basics, it is logical, although sometimes rigid to use; a type error is done in the blink of the eye and hard to detect as there is no feedback at all apart from the returned empty window. Also, using the Python language for score generation is sslloooowww, much slower than nGen (C language) or JMask (Java). It takes a few seconds to generate the hundreds of events. These reasons, AND the fact that it is NOT possible to set a seed value, has kept me from using athenaCL extensively.
 
-Without being able to give a seed, every time events are generated the clock time is used as the program's seed – and the clock always changes. This means, when you decide you like a certain combination of events and wish to keep it, you  can forget it, as the next time you will be running the same AthenaCL script, a new set of possibly very different events will be produced. In that perspective, AthenaCL is unpredictable and thus unreliable. The only option then is to Freeze the ExternalObject and hope you like this frozen texture. Or you should just simply accept the fact that it will be the same but different every time you run the script... 
+Without being able to give a seed, every time events are generated the clock time is used as the program's seed – and the clock always changes. This means, when you decide you like a certain combination of events and wish to keep it, you  can forget it, as the next time you will be running the same athenaCL script, a new set of possibly very different events will be produced. In that perspective, athenaCL is unpredictable and thus unreliable. The only option then is to Freeze the ExternalObject and hope you like this frozen texture. Or you should just simply accept the fact that it will be the same but different every time you run the script... 
 
-On one hand, the outcome of the events may be unreliable (but of course within the set of rules you gave), on the other hand, AthenaCL is also surprisingly fun! And, as you know, fun is an important incentive to “play and enjoy” with the sound material.  So, once again, the famous words of soccer icon Johan Cruyff: “Every advantage has its disadvantage.” So - hurray for AthenaCL :)
+On one hand, the outcome of the events may be unreliable (but of course within the set of rules you gave), on the other hand, athenaCL is also surprisingly fun! And, as you know, fun is an important incentive to “play and enjoy” with the sound material.  So, once again, the famous words of soccer icon Johan Cruyff: “Every advantage has its disadvantage.” So - hurray for athenaCL :)
 
-## How Blue handles AthenaCL
+## How Blue handles athenaCL
 
-The flexibility of Blue, in that it is easy to make Objects shrink or stretch, the moving around of this Object anywhere within the composition, the way it is designed to integrate external score programs such as AthenaCL - all this makes it even more fun and appealing to want to use it. While JMask/CMask is great fun and perfect to get more or less predictable results, AthenaCL has a lot more options, is far less transparent in what the final resulting events will be. It is fun if you like surprises!
+The flexibility of Blue, in that it is easy to make Objects shrink or stretch, the moving around of this Object anywhere within the composition, the way it is designed to integrate external score programs such as athenaCL - all this makes it even more fun and appealing to want to use it. While JMask/CMask is great fun and perfect to get more or less predictable results, athenaCL has a lot more options, is far less transparent in what the final resulting events will be. It is fun if you like surprises!
 
-Stretching an ExternalObject in Blue also re-evaluates the start times of the events produced by AthenaCL. Stretching produces more room in between the notes, shrinking makes the pattern dense – sometimes so dense that notes become a sound texture that resembles grain modulation. Fading in and out such Objects can produce nice, moving-over-time textures. Time for a sounding [example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/grains.ogg)!
+Stretching an ExternalObject in Blue also re-evaluates the start times of the events produced by athenaCL. Stretching produces more room in between the notes, shrinking makes the pattern dense – sometimes so dense that notes become a sound texture that resembles grain modulation. Fading in and out such Objects can produce nice, moving-over-time textures. Time for a sounding [example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/grains.ogg)!
 
-The command for calling AthenaCL from the ExternalObject and giving back the score to Blue is “python athenaPipe.py $infile”. Steven Yi, creator of Blue, has written a little program by the name athenaPipe.py that transforms the contents of the AthenaCL commands sent from Blue so, that AthenaCL can read that temporary file and sends the score back to athenaPipe.py, that, in turn, sends it back to Blue. athenaPipe.py can be found in the examples folder of Blue. Be sure to put this program in your PYTHONPATH, so your system may find it. If it is not in PYTHONPATH, just use the whole path in the commandline. On Linux systems, the path will most likely be /usr/local/lib/python2.7/dist-packages or the like.
+The command for calling athenaCL from the ExternalObject and giving back the score to Blue is “python athenaPipe.py $infile”. Steven Yi, creator of Blue, has written a little program by the name athenaPipe.py that transforms the contents of the athenaCL commands sent from Blue so, that athenaCL can read that temporary file and sends the score back to athenaPipe.py, that, in turn, sends it back to Blue. athenaPipe.py can be found in the examples folder of Blue. Be sure to put this program in your PYTHONPATH, so your system may find it. If it is not in PYTHONPATH, just use the whole path in the commandline. On Linux systems, the path will most likely be /usr/local/lib/python2.7/dist-packages or the like.
 
 ![score](http://members.home.nl/mag.knevel/Blue's AthenaCL/score.png)
 
-A possibility to add comments (#blah) was added to AthenaPipe.py. This is very useful, because Blue uses the acronyms for commands of AthenaCl ; it’s a pretty compact language and looks alien. Comments are important here for later reference, as well as keeping the manual of AthenaCL open to check out all its options.
+A possibility to add comments (#blah) was added to athenaPipe.py. This is very useful, because Blue uses the acronyms for commands of athenaCl ; it’s a pretty compact language and looks alien. Comments are important here for later reference, as well as keeping the manual of athenaCL open to check out all its options.
 
-## Basic Layout in Blue of an AthenaCL ExternalObject
+## Basic Layout in Blue of an athenaCL ExternalObject
 
 In short, what we will be doing here is creating - in Csound terms - p1, p2, p3 and p4 (notes):
 * set EventMode to CsoundExternal. EXAMPLE: emo ce = set EventMode Output to CsoundExternal
@@ -31,11 +31,11 @@ EXAMPLE: tin a 1 1 creates a new texture called “a” and has 1 extra p-field 
 
 Inputting notes may also contain groups of notes. EXAMPLE: pin b D2, E1,y,y,B5,B6,y,n meaning: create a path instance called "b" that holds 1 group of the notes D2 and E1, then create another group that contains B5 and B6.
 
-This is what it would look like if you were running AthenaCL from a terminal running Python2.7:
+This is what it would look like if you were running athenaCL from a terminal running Python2.7:
 
-![PIN](http://members.home.nl/mag.knevel/Blue's AthenaCL/pin.png)
+![PIN](http://members.home.nl/mag.knevel/Blue's athenaCL/pin.png)
 
-Now you understand why the y,y and y,n are present in the ExternalObject – we are just following the layout of the AthenaCL program.
+Now you understand why the y,y and y,n are present in the ExternalObject – we are just following the layout of the athenaCL program.
 (Note that also numbers may be used instead of note names.)
 
 A bigger weight can be given to a group of notes, if you want to hear more of those notes than the notes in the other group.
@@ -55,31 +55,33 @@ Here are some examples of what small changes to some parameters can provoke: 3 f
   
 Caveats: 
 * When you create 3 extra p-fields as in the example “tin a 1 3”, these p-fields expect to be named: x0, x1 and x2...
-* when editing the externalObject, be sure that you do not leave your cursor blinking on an extra, empty line. When an extra empty line is created, AthenaPipe.py will see that as an extra, but empty p-field. Result is: no result,an empty window with no events...
+* when editing the externalObject, be sure that you do not leave your cursor blinking on an extra, empty line. When an extra empty line is created, athenaPipe.py will see that as an extra, but empty p-field. Result is: no result,an empty window with no events...
 
 ![no score](http://members.home.nl/mag.knevel/Blue's AthenaCL/no_score.png)
 _...empty newline = no score_
 ![score!](http://members.home.nl/mag.knevel/Blue's AthenaCL/score!.png)
 ._..produces correct output..._
-* in a terminal i have the terminal open, running Python2.7 and AthenaCL (AthenaCL only runs with Python2). Sometimes 
-the ParameterObjects of AthenaCL become so complicated i try something out there. The command "timap" shows an image of how that ParameterObject will look like - it gives you an idea of what to expect.
+* in a terminal i have the terminal open, running Python2.7 and athenaCL (athenaCL only runs with Python2). Sometimes 
+the ParameterObjects of athenaCL become so complicated i try something out there. The command "timap" shows an image of how that ParameterObject will look like - it gives you an idea of what to expect.
 
 _## Dust_
 
-_Soon i will be publishing the .blue files, as well as the ObjectBuilder for the AthenaCL score generator. Once the dust of the construction of building the final Blue2.7 settles... Because i am working with the beta version at the moment, the XML code of the saved files are likely to be changed and will not be backwards compatible._
+_Soon i will be publishing the .blue files, as well as the ObjectBuilder for the athenaCL score generator. Once the dust of the construction of building the final Blue2.7 settles... Because i am working with the beta version at the moment, the XML code of the saved files are likely to be changed and will not be backwards compatible._
 
-## On the ObjectBuilder: the AthenaCL score generator
+## On the ObjectBuilder: the athenaCL score generator
 
-Some decisions had to be made so that the collaboration of Blue and the AthenaCL code would make sense, and so that it would make AthenaCL simpler for the user. For example, when one works in Python/AtheanCL only, it would suffice to put in some notes and create the Texture without any additions. It is even possible to not give any notes at all; when creating the Texture, AthenaCL will default to using one note, i.e. C4, as well as to the automatic generation of several parameters like rhythm, duration of note, amplitude, BPM, panning etc. etc. This is a basic setup for midi file creation. In the Blue's AthenaCL sore generator notes are internally copied and stored in P4.
+Some decisions had to be made so that the collaboration of Blue and the athenaCL code would make sense, and so that it would make athenaCL simpler for the user. For example, when one works in Python/atheanCL only, it would suffice to put in some notes and create the Texture without any additions. It is even possible to not give any notes at all; when creating the Texture, athenaCL will default to using one note, i.e. C4, as well as to the automatic generation of several parameters like rhythm, duration of note, amplitude, BPM, panning etc. etc. This is a basic setup for midi file creation. In the Blue's athenaCL sore generator notes are internally copied and stored in P4.
 
 ![TIv](http://members.home.nl/mag.knevel/Blue's AthenaCL/tiv.png)
-_ptyhon2.7 and AthenaCL running from the terminal_
+_ptyhon2.7 and athenaCL running from the terminal_
 
 Because we are working with Blue, we want to add those kind of parameters ourselves. The design of the Csound instrument dictates the order and meaning of the extra p-fields. We accomplish this by adding these p-fields to  the auxiliary parameters x0, x1,...xN in the code page of the ObjectBuilder. 
 
-Other options of the AthenaCL system are simply not working in Blue, or not needed; AthenaCL has a pitch analysis system that now cannot be used, also an image showing all produced events cannot be shown. In AthenaCL  a copy of a Texture can be made (TextureClone) but we don't need that anymore: now, on the timeline of Blue we can do the copying, moving, and scaling of Objects. The AthenaCL ObjectBuilder is adapted for use with Blue only.
+Other options of the athenaCL system are simply not working in Blue, or not needed; athenaCL has a pitch analysis system that now cannot be used, also an image showing all produced events cannot be shown. In athenaCL  a copy of a Texture can be made (TextureClone) but we don't need that anymore: now, on the timeline of Blue we can do the copying, moving, and scaling of Objects. The athenaCL ObjectBuilder is adapted for use with Blue only.
 
 ![ObjectBuilder](http://members.home.nl/mag.knevel/Blue's AthenaCL/AthenaCL_ObjectBuilder.png)
+
+The design of athenaCL is somewhat different from the Csound p-field system. In Csound, the first 3 p-fields are fixed: p1 for instrument number, p2 for the start time of a note and p3 stands for the duration of a note. But athenaCl a musical approach is used. The rhythm - or Pulse - is divided into 3 portions: duration (the time until a next event), the sustain of the note, add an accent, and if yes, how much? Also, some of the Rhythm Parameters are not taking the BPM (beats per minut) into account at all, other do. In the manual: "Pulses are noted as a list of three values: a divisor, a multiplier, and an accent. a Pulse of (1,1,1) is a quarter note, equal in duration to a beat. For example: ((4,2,1),(4,2,1), (4,3,1))." In Csound terms this means that p2 and p3 are intertwined and related to each other. I've tried to make this idea clear visually in the athenaCL score generator by putting the + sign in between p2 and p3 in the athenaCL score generator.  
 
 ## Epilogue
 
