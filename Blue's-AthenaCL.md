@@ -81,7 +81,13 @@ Other options of the athenaCL system are simply not working in Blue, or not need
 
 ![ObjectBuilder](http://members.home.nl/mag.knevel/Blue's AthenaCL/AthenaCL_ObjectBuilder.png)
 
-The design of athenaCL is somewhat different from the Csound p-field system. In Csound, the first 3 p-fields are fixed: p1 for instrument number, p2 for the start time of a note and p3 stands for the duration of a note. But athenaCl a musical approach is used. The rhythm - or Pulse - is divided into 3 portions: duration (the time until a next event), the sustain of the note, add an accent, and if yes, how much? Also, some of the Rhythm Parameters are not taking the BPM (beats per minut) into account at all, other do. In the manual: "Pulses are noted as a list of three values: a divisor, a multiplier, and an accent. a Pulse of (1,1,1) is a quarter note, equal in duration to a beat. For example: ((4,2,1),(4,2,1), (4,3,1))." In Csound terms this means that p2 and p3 are intertwined and related to each other. I've tried to make this idea clear visually in the athenaCL score generator by putting the + sign in between p2 and p3 in the athenaCL score generator.  
+The design of athenaCL is somewhat different from the Csound p-field system. In Csound, the first 3 p-fields are fixed: p1 for instrument number, p2 for the start time of a note and p3 stands for the duration of a note. But athenaCl a musical approach is used. The rhythm - or Pulse - is divided into 3 portions: duration (the time until a next event), the sustain of the note, add an accent, and if yes, how much? Also, some of the Rhythm Parameters are not taking the BPM (beats per minut) into account at all, other do. In the manual: "Pulses are noted as a list of three values: a divisor, a multiplier, and an accent. a Pulse of (1,1,1) is a quarter note, equal in duration to a beat. For example: ((4,2,1),(4,2,1), (4,3,1))." In Csound terms this means that p2 and p3 are intertwined and related to each other. I've tried to make this idea clear visually in the athenaCL score generator by putting the + sign in between p2 and p3 in the athenaCL score generator. 
+
+The athenaCl score generator does well in scrambling your notes, but it can make your samples to live as well. You can set op a directory of samples and let the score program choose the samples. How it does this job, is up to the user by setting the right parameters.
+
+![sample dir](http://members.home.nl/mag.knevel/Blue's AthenaCL/sampledir.png)
+
+Here is a [sounding example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/sampledir.ogg)!of the athenaCL score generator and what it can do to some samples as found in the assigned sampledirectory...sounds like someone has been slicing tapes back in the '50s.  
 
 ## Epilogue
 
