@@ -87,7 +87,7 @@ The athenaCl score generator does well in scrambling your notes, but it can make
 
 ![sample dir](http://members.home.nl/mag.knevel/Blue's AthenaCL/sampledir.png)
 
-Here is a [sounding example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/sampledir.ogg)!of the athenaCL score generator and what it can do to some samples as found in the assigned sampledirectory...sounds like someone has been slicing tapes back in the '50s.  
+Here is a [sounding example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/sampledir.ogg) of the athenaCL score generator and what it can do to some samples as found in the assigned sampledirectory...sounds like someone has been slicing tapes back in the '50s.  
 
 ## Epilogue
 
