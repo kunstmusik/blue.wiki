@@ -2,15 +2,17 @@ _Author: Menno Knevel_
 
 # AthenaCL in Blue
 
-It took me quite some time to understand the construction of ideas behind [athenaCL](http://www.flexatone.org/athena.html), but once you understand the basics, it is logical, although sometimes rigid to use; a type error is done in the blink of the eye and hard to detect as there is no feedback at all apart from the returned empty window. Also, using the Python language for score generation is sslloooowww, much slower than nGen (C language) or JMask (Java). It takes a few seconds to generate the hundreds of events. These reasons, AND the fact that it is NOT possible to set a seed value, has kept me from using athenaCL extensively.
+AthenaCL generates values by using (musical) algorithms. Okay, athenaCL does other things, like pitch analyses, but for our purpose, only the score generator part is used. In Blue i chose the ObjectBuilder to hold athenaCL, as i think it is well suited for the task.
+ 
+It took me quite some time to understand the system of ideas behind [athenaCL](http://www.flexatone.org/athena.html), but once you understand the basics, it is logical - although sometimes rigid to use; a type error is done in the blink of the eye and hard to detect; there is no feedback at all, apart from a returned empty window. Also, using the Python language for score generation somewhat slower than nGen (C language) or JMask (Java). It takes a few moments to generate the hundreds of events, but in practise does not pose a big problem when you look at what it gives. 
 
-Without being able to give a seed, every time events are generated the clock time is used as the program's seed – and the clock always changes. This means, when you decide you like a certain combination of events and wish to keep it, you  can forget it, as the next time you will be running the same athenaCL script, a new set of possibly very different events will be produced. In that perspective, athenaCL is unpredictable and thus unreliable. The only option then is to Freeze the ExternalObject and hope you like this frozen texture. Or you should just simply accept the fact that it will be the same but different every time you run the script... 
+But the fact that it is NOT possible to set a seed value has kept me from using athenaCL extensively. Without being able to give a seed, every time events are generated, the clock time is used as the program's seed – and the clock always changes. This means, when you decide you like a certain combination of events and wish to keep it -forget it, as the next time you will be running the same athenaCL script, a new set of different events will be produced. In that perspective, athenaCL is unpredictable and thus unreliable. The only option then is to Freeze the athenaCL ObjectBuilder and hope you like this frozen texture. Or you should just simply accept the fact that it will be the same but different every time you run the script... 
 
 On one hand, the outcome of the events may be unreliable (but of course within the set of rules you gave), on the other hand, athenaCL is also surprisingly fun! And, as you know, fun is an important incentive to “play and enjoy” with the sound material.  So, once again, the famous words of soccer icon Johan Cruyff: “Every advantage has its disadvantage.” So - hurray for athenaCL :)
 
 ## How Blue handles athenaCL
 
-The flexibility of Blue, in that it is easy to make Objects shrink or stretch, the moving around of this Object anywhere within the composition, the way it is designed to integrate external score programs such as athenaCL - all this makes it even more fun and appealing to want to use it. While JMask/CMask is great fun and perfect to get more or less predictable results, athenaCL has a lot more options, is far less transparent in what the final resulting events will be. It is fun if you like surprises!
+The flexibility of Blue, in that it is easy to make Objects shrink or stretch, the moving around of this Object anywhere within the composition, the way it is designed to integrate external score programs such as athenaCL - all this makes it even more fun and appealing to want to use it. While JMask/CMask with its seed option is great fun and perfect to get more or less predictable results, athenaCL has a lot more options, is far less transparent in what the final resulting events will be. It is fun if you like surprises!
 
 Stretching an ExternalObject in Blue also re-evaluates the start times of the events produced by athenaCL. Stretching produces more room in between the notes, shrinking makes the pattern dense – sometimes so dense that notes become a sound texture that resembles grain modulation. Fading in and out such Objects can produce nice, moving-over-time textures. Time for a sounding [example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/grains.ogg)!
 
@@ -18,28 +20,28 @@ The command for calling athenaCL from the ExternalObject and giving back the sco
 
 ![score](http://members.home.nl/mag.knevel/Blue's AthenaCL/score.png)
 
-A possibility to add comments (#blah) was added to athenaPipe.py. This is very useful, because Blue uses the acronyms for commands of athenaCl ; it’s a pretty compact language and looks alien. Comments are important here for later reference, as well as keeping the manual of athenaCL open to check out all its options.
+A possibility to add comments (#blah) was added to athenaPipe.py. This is very useful, because Blue uses the acronyms for commands of athenaCl ; it’s a pretty compact language and looks alien. Comments are important here for later reference, as well as keeping the manual of athenaCL open to check out all its options. In our athenaCL ObjectBuilder the comment text can also be entered in a textfield - use it!
 
 ## Basic Layout in Blue of an athenaCL ExternalObject
 
-In short, what we will be doing here is creating - in Csound terms - p1, p2, p3 and p4 (notes):
-* set EventMode to CsoundExternal. EXAMPLE: emo ce = set EventMode Output to CsoundExternal
-* choose the TextureModule. EXAMPLE: tmo ha = set TextureModule Output to HarmonicAssembly. The TextureModule has great impact on how the timing and note pitches or chords are formed. 
-* input notes. EXAMPLE: pin pathA C7, B3 means that a new path instance (pitches of notes) with the name “pathA” will be created to hold the notes C7 and B3. 
+In short, what we will be doing here is creating - in Csound terms - p1, p2, p3 and p4 (notes) example:
+* set EventMode to CsoundExternal. EXAMPLE: "emo ce" = set EventMode Output to CsoundExternal
+* choose the TextureModule. EXAMPLE: "tmo ha" = set TextureModule Output to HarmonicAssembly. The TextureModule has great impact on how the timing and note pitches or chords are formed. 
+* input notes. EXAMPLE: "pin pathA C7, B3" means that a new path instance (pitches of notes) with the name “pathA” will be created to hold the notes C7 and B3. 
 * create the texture that contains this path (notes).
-EXAMPLE: tin a 1 1 creates a new texture called “a” and has 1 extra p-field p4
+EXAMPLE: "tin a 1 1" creates a new texture called “a” and has 1 extra p-field p4
 
-Inputting notes may also contain groups of notes. EXAMPLE: pin b D2, E1,y,y,B5,B6,y,n meaning: create a path instance called "b" that holds 1 group of the notes D2 and E1, then create another group that contains B5 and B6.
+Inputting notes may also contain groups of notes. EXAMPLE: "pin b D2, E1,y,y,B5,B6,y,n" means: create a path instance called "b" that holds 1 group of the notes D2 and E1, then create another group that contains B5 and B6.
 
 This is what it would look like if you were running athenaCL from a terminal running Python2.7:
 
 ![PIN](http://members.home.nl/mag.knevel/Blue's athenaCL/pin.png)
 
-Now you understand why the y,y and y,n are present in the ExternalObject – we are just following the layout of the athenaCL program.
+Now you understand why the "y,y and y,n" are present in the ObjectBuilder – we are just following the layout of the athenaCL program.
 (Note that also numbers may be used instead of note names.)
 
 A bigger weight can be given to a group of notes, if you want to hear more of those notes than the notes in the other group.
-EXAMPLE: pidf 1,2 where the notes in the second group (B6,B7) will be 2 times more present than the notes of the first group (D2,E1)
+EXAMPLE: "pidf 1,2" where the notes in the second group (B6,B7) will be 2 times more present than the notes of the first group (D2,E1)
 
 ## More score for more p-fields please!
 
