@@ -53,7 +53,7 @@ Here are some examples of what small changes to some parameters can provoke: 3 f
 ![second](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/second.png)
 ![third](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/third.png)
 
-...and the [result](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/changes.ogg).
+...and the [result](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/changes.mp3).
   
 Caveats: 
 * When you create 3 extra p-fields as in the example “tin a 1 3”, these p-fields expect to be named: x0, x1 and x2...
