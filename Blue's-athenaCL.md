@@ -65,7 +65,7 @@ _...empty newline = no score_
 ._..produces correct output..._
 * in a terminal i have the terminal open, running Python2.7 and athenaCL (athenaCL only runs with Python2). Sometimes the ParameterObjects of athenaCL become so complicated i try something out using athenaCL from the terminal. The command "timap", for example, shows an image of how that ParameterObject will look like - it gives you an idea of what to expect. Impossible to show from within Blue...
 
-## On the ObjectBuilder: the athenaCL score generator
+## Presenting the ObjectBuilder: the athenaCL score generator
 
 So, some decisions had to be made so that the collaboration of Blue and the athenaCL code would make sense, and  that it would make athenaCL simpler for the user. For example, when one works in Python/atheanCL only, it would suffice to put in some notes and create the Texture without any additional parameters. It is even possible to not give any notes at all; when creating the Texture, athenaCL will default to using one note, i.e. C4, as well as to the automatic generation of several parameters like rhythm, duration of note, amplitude, BPM, panning etc. etc. In fact, this is a basic setup for the midi file creation that athenaCL can do. In the Blue's athenaCL score generator however, notes are internally copied and stored in P4. The user has to assign p-fields for amplitude and so on.
 
