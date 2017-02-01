@@ -49,9 +49,9 @@ In the previous example, a rudimentary score was created; the start times were e
 
 Here are some examples of what small changes to some parameters can provoke: 3 fragments of 20 seconds each. Same basic instrument and same notes, but small changes in TextureModule and Temperament (= scale division)
 
-![first](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/first.png)
-![second](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/second.png)
-![third](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/third.png)
+![firstA](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/firstA.png)
+![secondA](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/secondA.png)
+![thirdA](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/thirdA.png)
 
 ...and the [result](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/changes.mp3).
   
@@ -76,7 +76,7 @@ The design of the Csound instrument dictates the order and meaning of the extra 
 
 Other options of the athenaCL system are simply not working in Blue, or not needed; as stated in the beginning of this article, athenaCL has a pitch analysis system that now cannot be used. Also the image showing all produced events cannot be shown. In athenaCL  a copy of a Texture can be made (TextureClone) but we don't need that in Blue: now, on the timeline in Blue we can do the copying, moving, and scaling of Objects.
 
-![ObjectBuilder](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/athenaCLmodule.png)
+![athenaCLmodule](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/athenaCLmodule.png)
 
 The design of the athenaCL system is somewhat different from the Csound p-field system. In Csound, the first 3 p-fields are fixed: p1 for instrument number, p2 for the start time of a note and p3 stands for the duration of a note. But athenaCl has a more musical approach. The rhythm - or Pulse - is divided into 3 portions: duration (the time until a next event), the sustain of the note, add an accent, and if yes, how much? Also, some of the Rhythm Parameters are not taking the BPM (beats per minut) into account at all, other do. In the manual: "Pulses are noted as a list of three values: a divisor, a multiplier, and an accent. a Pulse of (1,1,1) is a quarter note, equal in duration to a beat. For example: ((4,2,1),(4,2,1), (4,3,1))." In Csound terms this means that p2 and p3 are intertwined and related to each other. I've tried to make this idea clear visually in the athenaCL score generator by putting the + sign in between p2 and p3 in the athenaCL score generator. 
 
