@@ -77,23 +77,23 @@ The design of the Csound instrument dictates the order and meaning of the extra 
 Other options of the athenaCL system are simply not working in Blue, or not needed; as stated in the beginning of this article, athenaCL has a pitch analysis system that now cannot be used. Also the image showing all produced events cannot be shown. In athenaCL  a copy of a Texture can be made (TextureClone) but we don't need that in Blue: now, on the timeline in Blue we can do the copying, moving, and scaling of Objects.
 
 ![athenaCLmodule](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/athenaCLmodule.png)
+_the athenaCL ObjectBuilder_
 
-The design of the athenaCL system is somewhat different from the Csound p-field system. In Csound, the first 3 p-fields are fixed: p1 for instrument number, p2 for the start time of a note and p3 stands for the duration of a note. But athenaCl has a more musical approach. The rhythm - or Pulse - is divided into 3 portions: duration (the time until a next event), the sustain of the note, add an accent, and if yes, how much? Also, some of the Rhythm Parameters are not taking the BPM (beats per minut) into account at all, other do. In the manual: "Pulses are noted as a list of three values: a divisor, a multiplier, and an accent. a Pulse of (1,1,1) is a quarter note, equal in duration to a beat. For example: ((4,2,1),(4,2,1), (4,3,1))." In Csound terms this means that p2 and p3 are intertwined and related to each other. I've tried to make this idea clear visually in the athenaCL score generator by putting the + sign in between p2 and p3 in the athenaCL score generator. 
+The design of the athenaCL system is somewhat different from the Csound p-field system. In Csound, the first 3 p-fields are fixed: p1 for instrument number, p2 for the start time of a note and p3 stands for the duration of a note. But athenaCl has a more musical approach. The rhythm - or Pulse - is divided into 3 portions: duration (the time until a next event), the sustain of the note, add an accent, and if yes, how much? Also, some of the Rhythm Parameters are not taking the BPM (beats per minut) into account at all, other do. In the manual: "Pulses are noted as a list of three values: a divisor, a multiplier, and an accent. a Pulse of (1,1,1) is a quarter note, equal in duration to a beat. For example: ((4,2,1),(4,2,1), (4,3,1))." In Csound terms this means that p2 and p3 are intertwined and related to each other. I've tried to make this idea clear visually in the athenaCL score generator by putting the + sign in between p2 and p3 in the athenaCL score generator. [This](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/ObjectBuilder_athenaCLnotes.blue) is the blue file for note generation.
+
 
 The athenaCl score generator does well in scrambling your notes, but it can make your samples to live as well. You can set op a directory of samples and let the score program choose the samples. How it does this job, is up to the user by setting the right parameters.
 
 ![sample dir](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/sampledir.png)
 
-Here is a [sounding example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/samples.ogg) of the athenaCL score generator and what it can do to some samples as found in the assigned Sample Directory...sounds like someone has been slicing tapes back in the '50s.  
+Here is a [sounding example](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/samples.ogg) of the athenaCL score generator and what it can do to some samples as found in the assigned Sample Directory...sounds like someone has been slicing tapes back in the '50s. [Here](http://members.home.nl/mag.knevel/Blue's%20AthenaCL/ObjectBuilder_athenaCLsamples.blue) is the blue file.
+
+
 
 ## Epilogue
 
 Wanting to use the AthenaCL system with Blue forced me to make some decisions. I needed to organize the remaining options into groups. It made me aware that building a score generator in Blue is different from building an instrument. There is still a lot of data to put in manually - on the other hand, the Dropdown Menu containing the ParameterObject's Names or Texture Modules gives a far better overview then i have ever had when compared to the terminal/Python/AthenaCL program. The ObjectBuilder has a better overview of what the athenaCL settings will likely do when pushing the TEST button. Generating score has become easier and it is more fun to try out things quickly, although the [manual](http://www.flexatone.org/static/docs/athenacl/www/index.htm) of AthenaCl is never far away...
 
-_## Dust_
 
-_Soon i will be publishing the .blue files, as well as the ObjectBuilder for the athenaCL score generator. Once the dust of the construction of building the final Blue2.7 settles... Because i am working with the beta version at the moment, the XML code of the saved files are likely to be changed and will not be backwards compatible._
-
-
-_Blue version 2.7dev, januari 2017_
+_Blue version 2.7dev, februari 2017_
                                                
