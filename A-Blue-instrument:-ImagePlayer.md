@@ -11,7 +11,7 @@ I have uploaded in BlueShare an instrument called ImagePlayer. It uses the image
 Good questions. I'll tell you:
 * it scans an image – PNG format only
 * scans the image from left to right (X- axis) and from top to bottom (Y- axis). But can be changed to move in the opposite direction.
-* the higher part of the image corresponds to the lower frequencies, the bottom to the higher frequencies 
+* the higher part of the image corresponds to the lower frequencies, the bottom to the higher frequencies. Or the other way around. 
 * it looks for the RGB pixels in the image. That means Red, Green, Blue.
 * the intensity of the red, green or blue pixel is converted to a value between 0 and 1
 * the color white (all the 3 basic colors summed), will produce 1 + 1 + 1 respectively
@@ -21,7 +21,7 @@ Good questions. I'll tell you:
 * Y axis is for limiting the screening of the Y axis of the image, so in a way controls the higher frequencies of the image
 * very high frequencies may be produced. This will create [aliasing](https://en.wikipedia.org/wiki/Aliasing) and may be desirable. If not, there is a switch for turning on the anti-aliasing filter and adjust the higher part of the frequencies to your liking.
 
-![imageplayer24](http://members.home.nl/mag.knevel/ImagePlayer/imageplayer24.png)
+![imageplayer3.0](http://members.home.nl/mag.knevel/ImagePlayer/ImagePlayer3.0.png)
 
 
 The ImagePlayer has sliders that can narrow down the width of the image so that it plays only a part of it. Or, when the start and end time is reversed, it will screen the image from right to left instead of from left to right. The XY controllers have influence on the amount of overtones and the range of frequencies. Further, the amount of each of the 3 colors of the RGB's amplitude can be regulated at k-time. But, unlike more familiar instruments that have VCO, VCF and VCA etc., this is an instrument to experiment with in order to understand what is happening.
@@ -79,4 +79,4 @@ To end this chapter of the article, some words from Bob Ross: “Happy painting!
 2. the image that is being scanned could be shown in the ImagePlayer instrument once all the JavaFX are implemented in Blue.
 3. it might be better to calculate and fill the tables BEFORE the instrument is actually generating the sound. It would free up CPU cycles and would allow to be able to run other instruments in parallel in Blue.
 
-_Blue version 2.6.0 test5, updated december 2015_
+_Blue version 2.6.0 test5, updated februari 2017_
