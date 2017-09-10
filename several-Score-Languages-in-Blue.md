@@ -10,7 +10,11 @@ Using the External Object from Blue, and using the right command, SL are well in
 
 **Some SLs**
 
-1. microcsound - http://untwelve.org/static/microcsound/microcsound_docs.html
+1. microcsound
+
+This program can be found here: http://untwelve.org/static/microcsound/microcsound_docs.html
+
+The image below shows a part of the microcsound language.
 
 ![microcsound](http://members.home.nl/mag.knevel/Score%20languages/microcsound.png)
 
@@ -22,11 +26,11 @@ csbeats is included in Csound. This image shows a part of the csbeats language.
 
 3. scot
 
-scot is included in Csound. This image shows a part of the scot language. An [old PDF manual](http://members.home.nl/mag.knevel/Score%20languages/csdmn197.pdf) of the Csound Manual (1996) has great documentation on scot.
+scot is included in Csound. An [old PDF manual](http://members.home.nl/mag.knevel/Score%20languages/csdmn197.pdf) of the Csound Manual (1996) has great documentation on scot.
 
 ![scot](http://members.home.nl/mag.knevel/Score%20languages/scot.png)
 
-This is the translation of:
+In the traditional musical score this translates to:
 
 ![scotscore](http://members.home.nl/mag.knevel/Score%20languages/scot_score.png)
 
