@@ -34,4 +34,7 @@ In the traditional musical score this translates to:
 
 ![scotscore](http://members.home.nl/mag.knevel/Score%20languages/scot_score.png)
 
+Caveat:
+- some SLs contain ftables. These must be copied and pasted in the Tables Tab. The ftables of the SLs are not recognized and are omitted.  
+
 ===under construction===
