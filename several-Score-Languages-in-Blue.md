@@ -10,7 +10,7 @@ Using the External Object from Blue, and using the right command, SLs work well 
 
 1. microcsound
 
-The program and doumentation can be found here: http://untwelve.org/static/microcsound/microcsound_docs.html
+The program and documentation can be found here: http://untwelve.org/static/microcsound/microcsound_docs.html
 
 _The image below shows part of the microcsound language._
 ![microcsound](http://members.home.nl/mag.knevel/Score%20languages/microcsound.png)
@@ -35,4 +35,4 @@ In the traditional musical score this translates to:
 Caveat:
 - some SLs contain ftables. These must be copied and pasted in the Tables Tab. The ftables of the SLs are not recognized and are omitted.  
 
-Blue version 2.7.1_test, updated september 2017
+_Blue version 2.7.1_test, updated september 2017_
