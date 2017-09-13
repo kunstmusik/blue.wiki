@@ -12,16 +12,14 @@ Using the External Object from Blue, and using the right command, SLs work well 
 
 The program and doumentation can be found here: http://untwelve.org/static/microcsound/microcsound_docs.html
 
-The image below shows part of the microcsound language.
-
+_The image below shows part of the microcsound language._
 ![microcsound](http://members.home.nl/mag.knevel/Score%20languages/microcsound.png)
 
 2. csbeats
 
 csbeats is included in Csound. Information on csbeats can be found in the [Csound manual](http://csound.github.io/docs/manual/CsBeats.html). 
 
-This image shows part of the csbeats language.
-
+_This image shows part of the csbeats language._
 ![csbeats](http://members.home.nl/mag.knevel/Score%20languages/csbeats.png)
 
 3. scot
