@@ -33,6 +33,6 @@ In the traditional musical score this translates to:
 ![scotscore](http://members.home.nl/mag.knevel/Score%20languages/scot_score.png)
 
 Caveat:
-- some SLs contain ftables. These must be copied and pasted in the Tables Tab. The ftables of the SLs are not recognized and are omitted.  
+- some SLs contain ftables. These must be copied and pasted in the Tables Tab, as ftables put in the ScoreObject Editor of Blue are not recognized and are omitted.  
 
 _Blue version 2.7.1_test, updated september 2017_
