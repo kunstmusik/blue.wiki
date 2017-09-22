@@ -16,12 +16,14 @@ _this section shows some of the microcsound language._
 ![microcsound](http://members.home.nl/mag.knevel/Score%20languages/microcsound.png)
 
 
+
 **csbeats**
 
 csbeats is included in Csound. Information on csbeats can be found in the [Csound manual](http://csound.github.io/docs/manual/CsBeats.html). 
 
 _part of the csbeats language._
 ![csbeats](http://members.home.nl/mag.knevel/Score%20languages/csbeats.png)
+
 
 
 **scot**
