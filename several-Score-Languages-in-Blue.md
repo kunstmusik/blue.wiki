@@ -6,23 +6,23 @@ Where Computer-Aided Algorithmic Composition programs (CAAC, see: https://github
 
 Using the External Object from Blue, and using the right command, SLs work well within Blue.
 
-**Some SLs**
+## **Some SLs**
 
-1. microcsound
+**microcsound**
 
 The program and documentation can be found here: http://untwelve.org/static/microcsound/microcsound_docs.html
 
 _this section shows some of the microcsound language._
 ![microcsound](http://members.home.nl/mag.knevel/Score%20languages/microcsound.png)
 
-2. csbeats
+**csbeats**
 
 csbeats is included in Csound. Information on csbeats can be found in the [Csound manual](http://csound.github.io/docs/manual/CsBeats.html). 
 
 _part of the csbeats language._
 ![csbeats](http://members.home.nl/mag.knevel/Score%20languages/csbeats.png)
 
-3. scot
+**scot**
 
 scot is included in Csound. An [old PDF manual](http://members.home.nl/mag.knevel/Score%20languages/csdmn197.pdf) of the Csound Manual (1996) has great documentation on scot.
 
