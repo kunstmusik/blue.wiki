@@ -1,4 +1,5 @@
 ***under construction***
+
 _author: Menno Knevel_
 
 Because of some internal changes in Blue after version 0.124.3, some instruments and effects from BlueShare do not work any more.
@@ -231,3 +232,5 @@ _`klfoa	= <LFOA>`_
 _`kfreq	= <Freq>`_
 _`ishape	= i(<Shape>)`_
 _`klfo	lfo klfoa, klfof, ishape`_
+
+***
