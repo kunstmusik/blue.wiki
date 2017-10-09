@@ -1,4 +1,5 @@
 ***under construction***
+_author: Menno Knevel_
 
 Because of some internal changes in Blue after version 0.124.3, some instruments and effects from BlueShare do not work any more.
 
@@ -18,3 +19,9 @@ This is a list of all the effects as found in BlueShare, showing if they work ou
 
 ***
 ### Time Effects
+* Tempo-Sync Stereo Delay: okay
+hoe werkt de BPM samen met Note Length? 
+idel = ( 1/(ibpm/60) * inl ) dus ze wekrn op elkaar. Moet Note Length dan op 1 staan?!
+Kan waarde van BPM en Note Length ook rechtstreeks ingegeven worden?
+
+BlueShare: werkt
