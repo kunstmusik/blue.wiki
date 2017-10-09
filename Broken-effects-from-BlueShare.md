@@ -61,48 +61,46 @@ _Also, only stereo impulses can be provided_
 ***
 ### Spectral
 
-- Crossfilt: not okay
+* crossfilt: not okay
 
-`error:  Unable to find opcode entry for 'pvsfilter' with matching argument types:`
-`Found: f pvsfilter ffkk`
+_`error:  Unable to find opcode entry for 'pvsfilter' with matching argument types:`_
+_`Found: f pvsfilter ffkk`_
 
-solution: 
-` setup1:`
- `fsig1 	pvsfilter	 ftps1, ftps3, <depth>, i(<vol>)`
- `fsig2 	pvsfilter	 ftps2, ftps4, <depth>, i(<vol>)`
- `goto end`
+_solution: _
+_` setup1:`_
+ _`fsig1 	pvsfilter	 ftps1, ftps3, <depth>, i(<vol>)`_
+ _`fsig2 	pvsfilter	 ftps2, ftps4, <depth>, i(<vol>)`_
+ _`goto end`_
 
- setup2:
- fsig1 	pvsfilter	 ftps3, ftps1, <depth>, i(<vol>)
- fsig2 	pvsfilter	 ftps4, ftps2, <depth>, i(<vol>)
+_` setup2:`_
+ _`fsig1 	pvsfilter	 ftps3, ftps1, <depth>, i(<vol>)`_
+ _`fsig2 	pvsfilter	 ftps4, ftps2, <depth>, i(<vol>)`_
 
-probleem:
-INIT ERROR in instr 3 (opcode blueEffect0): diskin2: number of output args inconsistent with number of file channels
-ar1	ar2	diskin	"/home/menno/box.wav"	gk_blue_auto1	0	0	0	0	0	0	0	
-oplossing: stereo wavs aanbieden,
- ar1, ar2	diskin2	 "<file>", <speed>, 0, <loop>
+_only stereo files are supported_
 
-ireverse = i(<rev>) en set AL on
+_Also: `ireverse = i(<rev>)` and set AL to on_
 
-kan Swap sources niet aankrijgen-->why??
+_Unable to set Swap sources. Why??_
 
-- spectralarp:
-error:  Unable to find opcode entry for 'oscili' with matching argument types:
-Found: k oscili kkik
-oplossing:
-kmod1 oscili <moddepth>, <modfreq>*kjit, <tablenum>, i(<phase1>)
-kmod2 oscili <moddepth>, <modfreq>*kjit, <tablenum>, i(<phase2>)
+* spectralarp: not okay
 
-- spectralfilter: werkt, crash
-Links en Rechts lijken omgewisseld
+_`error:  Unable to find opcode entry for 'oscili' with matching argument types:`_
+_`Found: k oscili kkik`_
 
-- spectralfreeze: wekrt
+_Solution:_
+_`kmod1 oscili <moddepth>, <modfreq>*kjit, <tablenum>, i(<phase1>)`_
+_`kmod2 oscili <moddepth>, <modfreq>*kjit, <tablenum>, i(<phase2>)`_
 
-- spectralsmooth: werkt
+* spectralfilter: okay
 
-- spectralscale_shift: werkt
+_Left and Right channel are reversed?_
 
-- voc: crash bij Swap Sources not checked
-oplossing??:
-irev = i(<rev>)
-ar1, ar2	diskin2	 "<file>", <speed>, 0, <loop>
+* spectralfreeze: okay
+
+* spectralsmooth: okay
+
+* spectralscale_shift: okay
+
+* voc: not okay
+
+_crash when Swap Sources not checked_
