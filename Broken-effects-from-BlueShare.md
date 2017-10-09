@@ -209,3 +209,25 @@ _`end:`_
 * Chorus: okay
 
 _to get ALs available, i changed some code to: `idpth = i(<depth>) imax = i(<maxLfo>) imin = i(<minLfo>)`_
+
+***
+### Modulators
+
+* Waveguide1: okay
+
+* Mod-mod: okay
+
+* VRingMod: not okay
+
+_`error:  Unable to find opcode entry for '=' with matching argument types:`_
+_`Found: i = k`_
+
+_sine wave ftable = missing_
+
+_solution:_
+_`gisine	ftgenonce   1, 0, 2048, 10, 1`_
+_`klfof	= <LFOF>`_
+_`klfoa	= <LFOA>`_
+_`kfreq	= <Freq>`_
+_`ishape	= i(<Shape>)`_
+_`klfo	lfo klfoa, klfof, ishape`_
