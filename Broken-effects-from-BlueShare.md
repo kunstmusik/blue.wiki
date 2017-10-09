@@ -120,3 +120,36 @@ _`amod2 oscili <moddepth>, <modfreq>*kjit, <tablenum>, <phase2>`_
 _should be:_
 _`amod1 oscili <moddepth>, <modfreq>*kjit, <tablenum>, i(<phase1>)`_
 _`amod2 oscili <moddepth>, <modfreq>*kjit, <tablenum>, i(<phase2>)`_
+
+***
+### EQ
+
+* ChannelStrip: not okay
+
+_`error: syntax error, unexpected ',', expecting NEWLINE  (token ", ") `_
+_`>>>-1==-1),  <<<`_
+
+_Solution: `cggoto (<eq1mode>==-1), eq1_end`_
+
+_same goes for other eq, eq3, eq4, eq5_
+
+- EQ-1: okay
+
+- ParaEQ: okay
+
+_but i changed: _
+_ifreq	=	<frqTiny>+<frqBig>_
+_iboost	=	<boostTiny>+<boostBig>_
+_iq	=	<qTiny>+<qBig>_
+
+_aout1	pareq	ain1, ifreq, iboost, iq_
+_aout2	pareq	ain2, ifreq, iboost, iq_
+
+_to_
+_kfreq	=	<frqTiny>+<frqBig>_
+_kboost	=	<boostTiny>+<boostBig>_
+_kq	=	<qTiny>+<qBig>_
+
+_aout1	pareq	ain1, kfreq, kboost, kq_
+_aout2	pareq	ain2, kfreq, kboost, kq_
+_to get it to work at k-rate and with ALs_
