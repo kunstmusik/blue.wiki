@@ -37,6 +37,8 @@ _don't know how to get it to work..._
 
 _must be: `cggoto (kon == 1 && kwait== 0), delout` but don't know how to get it to work..._
 
+***
+
 ### Reverb
 
 * ReverbSC: okay
@@ -55,3 +57,52 @@ _there are 2 of the same instances uploaded to BlueShare_
 
 _does work, but distorts quickly. Solution: `awetl, awetr pconvolve    kwet*((ain1+ain2)*.5), "<impulseResponse>", ipartitionsize`_
 _Also, only stereo impulses can be provided_
+
+***
+### Spectral
+
+- Crossfilt: not okay
+
+`error:  Unable to find opcode entry for 'pvsfilter' with matching argument types:`
+`Found: f pvsfilter ffkk`
+
+solution: 
+` setup1:`
+ `fsig1 	pvsfilter	 ftps1, ftps3, <depth>, i(<vol>)`
+ `fsig2 	pvsfilter	 ftps2, ftps4, <depth>, i(<vol>)`
+ `goto end`
+
+ setup2:
+ fsig1 	pvsfilter	 ftps3, ftps1, <depth>, i(<vol>)
+ fsig2 	pvsfilter	 ftps4, ftps2, <depth>, i(<vol>)
+
+probleem:
+INIT ERROR in instr 3 (opcode blueEffect0): diskin2: number of output args inconsistent with number of file channels
+ar1	ar2	diskin	"/home/menno/box.wav"	gk_blue_auto1	0	0	0	0	0	0	0	
+oplossing: stereo wavs aanbieden,
+ ar1, ar2	diskin2	 "<file>", <speed>, 0, <loop>
+
+ireverse = i(<rev>) en set AL on
+
+kan Swap sources niet aankrijgen-->why??
+
+- spectralarp:
+error:  Unable to find opcode entry for 'oscili' with matching argument types:
+Found: k oscili kkik
+oplossing:
+kmod1 oscili <moddepth>, <modfreq>*kjit, <tablenum>, i(<phase1>)
+kmod2 oscili <moddepth>, <modfreq>*kjit, <tablenum>, i(<phase2>)
+
+- spectralfilter: werkt, crash
+Links en Rechts lijken omgewisseld
+
+- spectralfreeze: wekrt
+
+- spectralsmooth: werkt
+
+- spectralscale_shift: werkt
+
+- voc: crash bij Swap Sources not checked
+oplossing??:
+irev = i(<rev>)
+ar1, ar2	diskin2	 "<file>", <speed>, 0, <loop>
