@@ -66,7 +66,7 @@ _Also, only stereo impulses can be provided_
 _`error:  Unable to find opcode entry for 'pvsfilter' with matching argument types:`_
 _`Found: f pvsfilter ffkk`_
 
-_solution: _
+_solution:_
 _` setup1:`_
  _`fsig1 	pvsfilter	 ftps1, ftps3, <depth>, i(<vol>)`_
  _`fsig2 	pvsfilter	 ftps2, ftps4, <depth>, i(<vol>)`_
