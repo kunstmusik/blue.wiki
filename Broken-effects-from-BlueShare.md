@@ -182,31 +182,22 @@ _Improvements can be to change the filters settings to k-rate instead of i-rate:
 _`ilp	=	i(<LP>)`_
 _`istack	=	i(<stack>)`_
 _`kcofreq	=	<cofA>+<cofB>`_
-
 _`cggoto (ilp == 1), doLP`_
 _`cggoto (istack > 1), doHPStack`_
-
 _`aout1	atone	ain1, kcofreq`_
 _`aout2	atone	ain2, kcofreq`_
 _`goto end`_
-
 _`doHPStack:`_
-
 _`aout1	atonex	ain1, kcofreq, istack`_
 _`aout2	atonex	ain2, kcofreq, istack`_
 _`goto end`_
-
 _`doLP:`_
 _`cggoto (istack > 1), doLPStack`_
-
 _`aout1	tone	ain1, kcofreq`_
 _`aout2	tone	ain2, kcofreq`_
 _`goto end`_
-
 _`doLPStack:`_
-
 _`aout1	tonex	ain1, kcofreq, istack`_
 _`aout2	tonex	ain2, kcofreq, istack`_
 _`goto end`_
-
 _`end:`_
