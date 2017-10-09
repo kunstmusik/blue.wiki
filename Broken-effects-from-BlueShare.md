@@ -137,7 +137,7 @@ _same goes for other eq, eq3, eq4, eq5_
 
 - ParaEQ: okay
 
-_but i changed: _
+_i changed:_
 `_ifreq	=	<frqTiny>+<frqBig>_`
 `_iboost	=	<boostTiny>+<boostBig>_`
 `_iq	=	<qTiny>+<qBig>_`
@@ -153,3 +153,60 @@ _to_
 `_aout1	pareq	ain1, kfreq, kboost, kq_`
 `_aout2	pareq	ain2, kfreq, kboost, kq_`
 _to get it to work at k-rate and with ALs_
+
+***
+### Filters
+- FilterSweeper: not okay
+
+_`klfo	loopseg	ktempo/60/<nbBeats>*<subDiv>/4, 0, <sweep_freq>`_
+_solution:_
+_`klfo	loopseg	ktempo/60/<nbBeats>*<subDiv>/4, 1, 0, <sweep_freq>`_
+
+_i do not understand the LFO workings??_
+
+* VPhaserM: okay
+
+* MoogVCF: okay
+
+_but AutomationAllowed option is not set and can be set to get ALs in Score Tab_
+
+- LPF18: okay
+
+_remove `iscale = 32768`  because this can lead to distortion (too loud)_
+
+* Tone Filter: okay
+
+_When Lowpass is not checked, it acts as a HighPass_
+
+_Improvements can be to change the filters settings to k-rate instead of i-rate:_
+_`ilp	=	i(<LP>)`_
+_`istack	=	i(<stack>)`_
+_`kcofreq	=	<cofA>+<cofB>`_
+
+_`cggoto (ilp == 1), doLP`_
+_`cggoto (istack > 1), doHPStack`_
+
+_`aout1	atone	ain1, kcofreq`_
+_`aout2	atone	ain2, kcofreq`_
+_`goto end`_
+
+_`doHPStack:`_
+
+_`aout1	atonex	ain1, kcofreq, istack`_
+_`aout2	atonex	ain2, kcofreq, istack`_
+_`goto end`_
+
+_`doLP:`_
+_`cggoto (istack > 1), doLPStack`_
+
+_`aout1	tone	ain1, kcofreq`_
+_`aout2	tone	ain2, kcofreq`_
+_`goto end`_
+
+_`doLPStack:`_
+
+_`aout1	tonex	ain1, kcofreq, istack`_
+_`aout2	tonex	ain2, kcofreq, istack`_
+_`goto end`_
+
+_`end:`_
