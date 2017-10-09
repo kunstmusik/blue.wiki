@@ -138,18 +138,18 @@ _same goes for other eq, eq3, eq4, eq5_
 - ParaEQ: okay
 
 _but i changed: _
-_ifreq	=	<frqTiny>+<frqBig>_
-_iboost	=	<boostTiny>+<boostBig>_
-_iq	=	<qTiny>+<qBig>_
+`_ifreq	=	<frqTiny>+<frqBig>_`
+`_iboost	=	<boostTiny>+<boostBig>_`
+`_iq	=	<qTiny>+<qBig>_`
 
-_aout1	pareq	ain1, ifreq, iboost, iq_
-_aout2	pareq	ain2, ifreq, iboost, iq_
+`_aout1	pareq	ain1, ifreq, iboost, iq_`
+`_aout2	pareq	ain2, ifreq, iboost, iq_`
 
 _to_
-_kfreq	=	<frqTiny>+<frqBig>_
-_kboost	=	<boostTiny>+<boostBig>_
-_kq	=	<qTiny>+<qBig>_
+`_kfreq	=	<frqTiny>+<frqBig>_`
+`_kboost	=	<boostTiny>+<boostBig>_`
+`_kq	=	<qTiny>+<qBig>_`
 
-_aout1	pareq	ain1, kfreq, kboost, kq_
-_aout2	pareq	ain2, kfreq, kboost, kq_
+`_aout1	pareq	ain1, kfreq, kboost, kq_`
+`_aout2	pareq	ain2, kfreq, kboost, kq_`
 _to get it to work at k-rate and with ALs_
