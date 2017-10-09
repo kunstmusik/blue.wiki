@@ -28,3 +28,7 @@ _Not clear to me if BPM and Note Length are connected in the right way?_
 _This code could be changed to get an Automation Line in the Score Tab: `ibpm = i(<Tempo>), inll = i(<LDelay>),inlr = i(<RDelay>)` instead of `ibpm = <Tempo>, inll = <LDelay>, inlr = <RDelay>`_
 
 _and `ifb = <Fdback>, delayw ado1 * ifb, delayw ado2 * ifb` can be replaced by `kfb = <Fdback>, delayw ado1 * kfb, delayw ado2 * kfb` to get it working at k-rate_
+
+* SyncDelay: not okay
+
+_don't know how to get it working..._
