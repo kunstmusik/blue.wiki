@@ -201,3 +201,8 @@ _`aout1	tonex	ain1, kcofreq, istack`_
 _`aout2	tonex	ain2, kcofreq, istack`_
 _`goto end`_
 _`end:`_
+
+### Chorus
+
+* Chorus: okay
+
