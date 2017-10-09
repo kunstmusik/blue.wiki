@@ -117,7 +117,6 @@ _`_Found: a oscili kkik_`_
 _Solution: _
 _`amod1 oscili <moddepth>, <modfreq>*kjit, <tablenum>, <phase1>`_
 _`amod2 oscili <moddepth>, <modfreq>*kjit, <tablenum>, <phase2>`_
-
-__must be:__
+_should be:_
 _`amod1 oscili <moddepth>, <modfreq>*kjit, <tablenum>, i(<phase1>)`_
 _`amod2 oscili <moddepth>, <modfreq>*kjit, <tablenum>, i(<phase2>)`_
