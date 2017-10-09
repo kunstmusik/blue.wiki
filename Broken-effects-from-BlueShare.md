@@ -32,3 +32,7 @@ _and `ifb = <Fdback>, delayw ado1 * ifb, delayw ado2 * ifb` can be replaced by `
 * SyncDelay: not okay
 
 _don't know how to get it working..._
+
+* Sniplooper: not okay
+
+_must be: `cggoto (kon == 1 && kwait== 0), delout` but don't know how to get it working..._
