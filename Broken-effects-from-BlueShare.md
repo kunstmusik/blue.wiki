@@ -2,8 +2,9 @@
 
 Because of some internal changes in Blue after version 0.124.3, some instruments and effects from BlueShare do not work any more.
 
-A quote from the manual:"In 0.124.3, a change was made that breaks backwards compatibility. Previously, if a BSBObject
-was set to have > "Automation Allowed" but was not itself automated, it would compile as a
+A quote from the manual:
+>In 0.124.3, a change was made that breaks backwards compatibility. Previously, if a BSBObject
+>was set to have > "Automation Allowed" but was not itself automated, it would compile as a
 > constant in the generated CSD. As of 0.124.3, if a widget is made to allow automation, the Csound
 > code that uses the widget value must accept a k-rate signal, whether the API is used or not.
 > If you have a project that rendered fine before 0.124.3 but afterwards can not render due to
