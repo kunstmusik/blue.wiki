@@ -31,8 +31,27 @@ _and `ifb = <Fdback>, delayw ado1 * ifb, delayw ado2 * ifb` can be replaced by `
 
 * SyncDelay: not okay
 
-_don't know how to get it working..._
+_don't know how to get it to work..._
 
 * Sniplooper: not okay
 
-_must be: `cggoto (kon == 1 && kwait== 0), delout` but don't know how to get it working..._
+_must be: `cggoto (kon == 1 && kwait== 0), delout` but don't know how to get it to work..._
+
+### Reverb
+
+* ReverbSC: okay
+
+_there are 2 of the same instances uploaded to BlueShare_
+
+* PConvExtended: okay
+
+* Freeverbw: okay
+
+* Advanced Reverb: okay
+
+* Schroeder Reverb: okay
+
+* PConvolve: okay
+
+_does work, but distorts quickly. Solution: `awetl, awetr pconvolve    kwet*((ain1+ain2)*.5), "<impulseResponse>", ipartitionsize`_
+_Also, only stereo impulses can be provided_
