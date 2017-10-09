@@ -202,7 +202,10 @@ _`aout2	tonex	ain2, kcofreq, istack`_
 _`goto end`_
 _`end:`_
 
+***
+
 ### Chorus
 
 * Chorus: okay
 
+to get ALs available, i changed some code to: `idpth = i(<depth>) imax = i(<maxLfo>) imin = i(<minLfo>)`
