@@ -208,4 +208,4 @@ _`end:`_
 
 * Chorus: okay
 
-to get ALs available, i changed some code to: `idpth = i(<depth>) imax = i(<maxLfo>) imin = i(<minLfo>)`
+_to get ALs available, i changed some code to: `idpth = i(<depth>) imax = i(<maxLfo>) imin = i(<minLfo>)`_
