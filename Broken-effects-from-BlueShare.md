@@ -13,4 +13,8 @@ A quote from the manual:
 > set the widget to not allow automation or change the Csound code so that it will work with the
 > generated k-rate signal.
 
-This is a list of all the effects as found in BlueShare, showing if they work out-of-the-box or that they are in need of some repairs. 
+This is a list of all the effects as found in BlueShare, showing if they work out-of-the-box or that they are in need of some repairs.
+
+
+***
+#  Time Effects
