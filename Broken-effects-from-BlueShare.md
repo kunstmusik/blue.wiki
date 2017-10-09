@@ -104,3 +104,20 @@ _Left and Right channel are reversed?_
 * voc: not okay
 
 _crash when Swap Sources not checked_
+
+### Spatial
+
+* MonoToStereo: okay
+
+* Ring-modulate: not okay
+
+`_error:  Unable to find opcode entry for 'oscili' with matching argument types:_`
+`_Found: a oscili kkik_`
+
+_Solution: _
+_`amod1 oscili <moddepth>, <modfreq>*kjit, <tablenum>, <phase1>`_
+_`amod2 oscili <moddepth>, <modfreq>*kjit, <tablenum>, <phase2>`_
+
+_must be:_
+_`amod1 oscili <moddepth>, <modfreq>*kjit, <tablenum>, i(<phase1>)`_
+_`amod2 oscili <moddepth>, <modfreq>*kjit, <tablenum>, i(<phase2>)`_
