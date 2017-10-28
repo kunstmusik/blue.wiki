@@ -150,6 +150,8 @@ Since nGen is _not_ open source, it is not possible to create a nGenObject in Bl
 The $outfile will be the name of a temporary file that nGen will write score data into. After the program is finished, Blue will open up that temp file, read in the score data, and then remove the temp file.
 In nGen, as a standalone program, ftables are read back in, but in Blue it does not work that way. You have to manually copy the ftables to the Tables section, and there remove the '>'. In Blue, the design for the External SoundObject is that it expects to parse only i-statements and ignores other statements.
 
+Please keep in mind, working with Blue and nGen, it doesn't matter if you choose 'beats' or 'events' - the quantity of the generated lines are the same. as the SoundObject forces the strating times to be scaled.
+
 A big advantage of nGen is the seed - in the example rs(113). You can give a seed between 0 and 65536 and on every run you get the same random value sequence. This gives you full control over your sequences. It is even possible to re-seed for every p-field.
 Here is the result of the example that uses seed 113: [nGen_seed113.ogg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen_seed113.ogg)
 and here is another example using the same material but now with seed 10: [nGen_seed10.ogg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen_seed10.ogg)
