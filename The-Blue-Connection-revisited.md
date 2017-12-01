@@ -27,7 +27,7 @@ _the OSC control Sound SoundObject_
 
 # Ardour is a Slave!
 
-Playing, recording and editing sounds in a non-destructive way has always been the foundation of Ardour, but recently Ardour has been upgraded with a good Midi system.
+Playing, recording and editing sounds in a non-destructive way has always been the foundation of Ardour, and recently Ardour has been upgraded with a good Midi system.
 
 ![Ardour](http://members.home.nl/mag.knevel/OSC/Ardour.png)
 
