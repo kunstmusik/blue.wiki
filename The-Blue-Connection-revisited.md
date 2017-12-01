@@ -11,25 +11,28 @@ But there is a even better way to achieve this goal, using the OSC protocol. Thi
 * does not clutter the network as Jack Transport does, so
 * the secondary computer, that is being controlled by Blue, responds faster
 
-Where, with the Jack Transport system, one computer gets TOTAL control of the sound system of the slave, with OSC the Slave stays autonomous and remains boss of its internal sound card. In turn, this also means that the 2 computers can achieve a lower latency without getting Xruns using its own sound card instead of being dependent of the "busy" network activities of Jack Transport .
+Where, with the Jack Transport system, one computer gets TOTAL control of the sound system of the slave, in the OSC system the Slave stays autonomous and remains in control of its internal sound card. This also means that the 2 computers can achieve a lower latency without Xruns, using the audio and midi in- and outputs of its sound card instead of being dependent of the "busy" network activities of Jack Transport.
 
-A Sound SoundObject can be downloaded from BlueShare, called OSC control.
+A Sound SoundObject can be downloaded from BlueShare, called OSC control, designed to move the playbackhead of the DAW on the Slave quickly.
 
 ![OSC Sound SoundObject](http://members.home.nl/mag.knevel/OSC/OSCobject.png)
 
 * at the moment, there are 5 different ways to control the playbackhead of Ardour
-* standard input port for Ardour = 3819
+* the standard input port for Ardour = 3819
 
 ![OSC control](http://members.home.nl/mag.knevel/OSC/SoundObject.png)
+_the OSC control Sound SoundObject_
 
 # Ardour is a Slave!
 
-Playing, recording and editing sounds in a non-destructive way has always been the foundation, but recently Ardour has been upgraded with a good Midi system.
+Playing, recording and editing sounds in a non-destructive way has always been the foundation of Ardour, but recently Ardour has been upgraded with a good Midi system.
 
 ![Ardour](http://members.home.nl/mag.knevel/OSC/Ardour.png)
 
-Because the OSC protocol works on a one sample level resolution, one of the Clocks of Ardour can be set to "samples". This is a handy feature, because entering a certain sample position the OSC control Object of Blue and running Blue,  forces the playbackhead of Ardour to move to this sample number. Very precise at almost no network cost.
+Because the OSC protocol works on a one-sample level resolution, one of the Clocks of Ardour can be set to "samples". This is a handy, because entering a certain sample position in the OSC control Object of Blue and running Blue,  forces the playbackhead of Ardour to move to this sample number. Very precise at almost no network cost!
 
 ![samples](http://members.home.nl/mag.knevel/OSC/samples.png)
 
-Ardour is [well suited](http://manual.ardour.org/using-control-surfaces/controlling-ardour-with-osc/) for OSC. Lucky for us, the Midi system works great, as in the Editor view of Ardour, the notes can be created but also midi controllers - not unlike the Automation Lines in Blue - can be drawn or recorded in a separate track under the notes. This produces a good overview of midi notes and controllers.
+Ardour is [well suited](http://manual.ardour.org/using-control-surfaces/controlling-ardour-with-osc/) for OSC use. Lucky for us, the Midi system works great, as can be seen in the Editor view of Ardour. MIdi notes can be created but also midi controllers - it looks like the Automation Lines in Blue -. The midi controller values can be drawn or recorded in a separate track under the notes track. This produces a good overview of midi notes and controllers.
+
+Blue version 2.7.3dev, december 2017
