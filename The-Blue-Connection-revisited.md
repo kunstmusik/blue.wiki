@@ -13,7 +13,7 @@ But there is a even better way to achieve this goal, using the OSC protocol. Thi
 
 Where, with the Jack Transport system, one computer gets TOTAL control of the sound system of the slave, in the OSC system the Slave stays autonomous and remains in control of its internal sound card. This also means that the 2 computers can achieve a much lower latency, without Xruns, using the audio and midi in- and outputs of its internal sound card instead of being dependent of the "busy" network activities of Jack Transport.
 
-A Sound SoundObject can be downloaded from BlueShare, called "OSC control", designed to move the playbackhead of the DAW on the Slave quickly. Only a handful of Ardours' OSC option has been used.
+A Sound SoundObject can be downloaded from BlueShare, called "OSC control", designed to move the playbackhead of the DAW on the Slave quickly. Only a handful of Ardours' OSC options has been used.
 
 ![OSC Sound SoundObject](http://members.home.nl/mag.knevel/OSC/OSCobject.png)
 
