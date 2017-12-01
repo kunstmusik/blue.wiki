@@ -25,3 +25,4 @@ Because the OSC protocol works on a one sample level resolution, one of the Cloc
 
 ![samples](http://members.home.nl/mag.knevel/OSC/samples.png)
 
+Ardour is [well suited](http://manual.ardour.org/using-control-surfaces/controlling-ardour-with-osc/) for OSC. Lucky for us, the Midi system works great, as in the Editor view of Ardour, the notes can be created but also midi controllers - not unlike the Automation Lines in Blue - can be drawn or recorded in a separate track under the notes. This produces a good overview of midi notes and controllers.
