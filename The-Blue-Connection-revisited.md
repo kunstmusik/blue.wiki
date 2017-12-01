@@ -23,6 +23,8 @@ A Sound SoundObject can be downloaded from BlueShare, called "OSC control", desi
 ![OSC control1.0](http://members.home.nl/mag.knevel/OSC/SoundObject2.png)
 _the OSC control Sound SoundObject_
 
+
+
 # Ardour is a Slave!
 
 Playing, recording and editing sounds in a non-destructive way has always been the foundation of Ardour, but recently Ardour has been upgraded with a good Midi system.
