@@ -3,7 +3,7 @@ _author: Menno Knevel_
 
 # Lighter and Faster
 
-There is a way to connect two computers, running Blue on one computer and a DAW on another, and let Blue do the controlling of that DAW. This can be done by the Jack Transport mechanism, as described here: https://github.com/kunstmusik/blue/wiki/The-Blue-Connection
+Connecting two computers, running Blue on one computer and a DAW on another, and let Blue do the controlling of that DAW. This can be done by the Jack Transport mechanism, as described here: https://github.com/kunstmusik/blue/wiki/The-Blue-Connection
 
 But there is a even better way to achieve this goal, using the OSC protocol. This protocol proves to be better, because
 * it is very fast
