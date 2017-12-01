@@ -3,17 +3,22 @@ author: Menno Knevel
 
 # Lighter and Faster
 
-There is a way to connect two computers, run Blue on one computer and a DAW on another, and let Blue do the controlling of that DAW. This can be done by the Jack Transport mechanism, as i describe here: https://github.com/kunstmusik/blue/wiki/The-Blue-Connection
+There is a way to connect two computers, running Blue on one computer and a DAW on another, and let Blue do the controlling of that DAW. This can be done by the Jack Transport mechanism, as described here: https://github.com/kunstmusik/blue/wiki/The-Blue-Connection
 
-But there is a better way to achieve this, using the OSC protocol. This protocol is better, because
+But there is a even better way to achieve this goal, using the OSC protocol. This protocol proves to be better, because
 * it is very fast
 * it is very precise, in that you can now control the DAW from Blue within the resolution of 1 sample
 * does not clutter the network as Jack Transport does, so
 * the secondary computer, that is being controlled by Blue, responds faster
 
+Where, with the Jack Transport system, one computer gets TOTAL control of the sound system of the slave, with OSC the Slave stays autonomous and remains boss of its internal sound card. In turn, this also means that the 2 computers can achieve a lower latency without getting Xruns using its own sound card instead of being dependent of the "busy" network activities of Jack Transport .
+
 A Sound SoundObject can be downloaded from BlueShare, called OSC control.
 
 ![OSC Sound SoundObject](http://members.home.nl/mag.knevel/OSC/OSCobject.png)
+
+* at the moment, there are 5 different ways to control the playbackhead of Ardour
+* standard input port for Ardour = 3819
 
 # Ardour is a Slave!
 
