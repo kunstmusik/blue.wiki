@@ -37,7 +37,7 @@ The OSC protocol works on a one-sample level resolution and one of the Clocks of
 
 Ardour is [well suited](http://manual.ardour.org/using-control-surfaces/controlling-ardour-with-osc/) for OSC use. Lucky for us, the new Midi system works great, as can be seen in the Editor view of Ardour. MIdi notes can be created but also midi controllers - it looks like the Automation Lines in Blue -. The midi controller values can be drawn or recorded in a separate track under the notes track. This produces a good overview of midi notes and controllers.
 
-_Entering "localhost" as IP address allows you to run Blue and Ardour (as slave) on the same computer_
+_Update: Entering "localhost" as IP address allows you to run Blue and Ardour (as slave) on the same computer_
 
 
 Blue version 2.7.3dev, december 2017
