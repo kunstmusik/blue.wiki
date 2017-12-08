@@ -20,7 +20,7 @@ A Sound SoundObject can be downloaded from BlueShare, called "OSC control", desi
 * at the moment, there are 5 different ways to control the playbackhead of Ardour
 * the standard input port for Ardour = 3819
 
-![OSCobject1punt1.png](http://members.home.nl/mag.knevel/OSC/OSCobject1punt1.png)
+![OSCobject1punt10.png](http://members.home.nl/mag.knevel/OSC/OSCobject1punt10.png)
 _the OSC control Sound SoundObject_
 
 
