@@ -81,4 +81,4 @@ To end this chapter of the article, some words from Bob Ross: “Happy painting!
 2. the image that is being scanned could be shown in the ImagePlayer instrument once all the JavaFX are implemented in Blue.
 3. it might be better to calculate and fill the tables BEFORE the instrument is actually generating the sound. It would free up CPU cycles and would allow to be able to run other instruments in parallel in Blue.
 
-_Blue version 2.6.0 test5, updated februari 2017_
+_Blue version 2.7.3, updated decembre 2017_
