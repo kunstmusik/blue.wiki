@@ -2,9 +2,9 @@ _Author: Menno Knevel_
 
 Blue has some excellent ways to generate scores by the incorporation of scripts (python, Clojure, Lisp) and Jmask, nGen, NoteProcessors and AthenaCL. More information on this subject can be found [here](https://github.com/kunstmusik/blue/wiki/CAACs-in-Blue). Using some of these scripts permit to give it a seed value, so that the user can give some direction in his/her choice as to the score pattern generated; setting the seed to a certain number assures that every time the events are generated, the pattern will sound the same way. The seed gives the user the Power Of Choice – it is not dependent on the moods of the machine...
 
-There is yet another way to generate scores, that seems random, but in fact is not: scan an image and convert it to sound. The sounding result will depend on the image and thus is a stable entity, but the user still has ways to influence the final outcome by changing some of the parameters of the sound. You could in fact see the image as a seed: you don't know yet how an image is going to sound, but it will sound that way every time unless you change something in the image or tweak the parameters of the sound generators. 
+There is yet another way to generate scores, that seems random, but in fact is not: scan an image and convert it to sound. The sounding result will depend on the image. In fact it is a stable entity, but the user still has ways to influence the final outcome by changing some of the parameters of the resulting sound. You could in fact see the image as a seed: you don't know yet how an image is going to sound, but it will sound that way every time unless you change something in the image or tweak the parameters of the sound generators. 
  
-I have uploaded in BlueShare an instrument called ImagePlayer. It uses the image opcodes created by Cesare Marilungo. In the manual, have a look at http://csound.github.io/docs/manual/ImageopcodesTop.html. It took me some time to “tame” the image opcodes, so I thought I'd share my findings with the world. Of course, the way the instrument ImagePlayer is devised is – as is always the case with the Csound opcodes – just one way to use the image opcodes.
+I have uploaded in BlueShare an instrument called ImagePlayer. It uses the image opcodes created by Cesare Marilungo. In the manual, have a look at http://csound.github.io/docs/manual/ImageopcodesTop.html.
 
 # What can it do? And...how?
 
@@ -12,19 +12,21 @@ Good questions. I'll tell you:
 * it scans an image – PNG format only
 * scans the image from left to right (X- axis) and from top to bottom (Y- axis). But can be changed to move in the opposite direction.
 * the higher part of the image corresponds to the lower frequencies, the bottom to the higher frequencies. Or the other way around. 
-* it looks for the RGB pixels in the image. That means Red, Green, Blue.
+* it looks for the RGB information in the image. That means Red, Green, Blue. White, for example, contains all the 3 basic colors.
 * the intensity of the red, green or blue pixel is converted to a value between 0 and 1
 * the color white (all the 3 basic colors summed), will produce 1 + 1 + 1 respectively
 * the sound generator uses 'adsynt2', which, according to the manual, 'performs additive synthesis with an arbitrary number of partials -not necessarily harmonic- with interpolation.'
-* very low values for the base frequency (1 - 15) of adsynt2 will prohibit the (in)harmonics to be higher than the Nyquist frequency –  and this causes distortion - unless you like that…So an anti-aliasing filter can be enabled and the number of harmonics can be regulated
-* X axis is for scaling the frequency range
+* basic frequency can be set on the fly
+* X axis is the time scale. Begin and end of the image to scan can be set
 * Y axis is for limiting the screening of the Y axis of the image, so in a way controls the higher frequencies of the image
 * very high frequencies may be produced. This will create [aliasing](https://en.wikipedia.org/wiki/Aliasing) and may be desirable. If not, there is a switch for turning on the anti-aliasing filter and adjust the higher part of the frequencies to your liking.
 
 ![imageplayer3](http://members.home.nl/mag.knevel/ImagePlayer/ImagePlayer3.png)
 
 
-The ImagePlayer has sliders that can narrow down the width of the image so that it plays only a part of it. Or, when the start and end time is reversed, it will screen the image from right to left instead of from left to right. The XY controllers have influence on the amount of overtones and the range of frequencies. Further, the amount of each of the 3 colors of the RGB's amplitude can be regulated at k-time. But, unlike more familiar instruments that have VCO, VCF and VCA etc., this is an instrument to experiment with in order to understand what is happening.
+The ImagePlayer has sliders that can narrow down the width of the image so that it plays only a part of it. Or, when the start and end time is reversed, it will screen the image from right to left instead of from left to right. The XY controllers have influence on the range of frequencies as well as the part of the image to scan. Further, the amount of each of the 3 colors of the RGB's amplitude can be regulated at k-time. The 'range depth' slider widens or shrinks the range of the lower and higher frequencies, while you can set 'base frequency' to position the lowest frequency.
+
+Unlike more familiar instruments that have VCO, VCF and VCA etc., this is an instrument to experiment with in order to understand what is happening.
 
 # Paint!
 
