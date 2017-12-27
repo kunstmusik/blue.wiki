@@ -38,3 +38,7 @@ The nGen score generator is an ObjectBuilder Object. The way to call nGen is "ng
 4. "only" 2 DDFs for one p-field are included in one ObjectBuilder Object. The nGen score generator has 2 DDF windows, so it is possible to move from one set of values to a second set of values (DDF A --> DDF B). When you need to be able to make more "moves" just copy the ObjectBuilder, stick it to the previous one and you can go on "moving" another 2 times...
 
 The nGen ObjectBuilder and an example can be downloaded with this Blue file.
+
+nGen - http://mikelkuehn.com/index.php/ng Author: Mikel Kuehn
+
+_Blue version 2.7.3, januari 2018_
