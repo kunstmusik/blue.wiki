@@ -39,9 +39,11 @@ The nGen score generator is an ObjectBuilder Object. The way to call nGen is "ng
 ![mountainA](http://members.home.nl/mag.knevel/nGen/MountainA1.png)
 The nGen score generator has 2 DDF windows, so it is possible to move from one set of values to a second set of values (DDF A --> DDF B). When you need to be able to make more "moves" just copy the ObjectBuilder, stick it to the previous one and you can go on "moving" another 2 times...
 ![mountainB](http://members.home.nl/mag.knevel/nGen/MountainB1.png)
+
+Here, the "monster" comes to life with the first ObjectBuilder, then goes to sleep with the [second](http://members.home.nl/mag.knevel/nGen/mountain.ogg)
 ![crossing](http://members.home.nl/mag.knevel/nGen/crossing.png)
 
-The Mountain comes to life with the first ObjectBuilder, goes to sleep with the[second](http://members.home.nl/mag.knevel/nGen/mountain.ogg)
+This is done by crossing the 2 Objects.
 
 The nGen ObjectBuilder and an example can be downloaded with this Blue file.
 
