@@ -38,6 +38,9 @@ The nGen score generator is an ObjectBuilder Object. The way to call nGen is "ng
 4. "only" 2 DDFs for one p-field are included in one ObjectBuilder Object. 
 ![mountainA](http://members.home.nl/mag.knevel/nGen/MountainA1.png)
 The nGen score generator has 2 DDF windows, so it is possible to move from one set of values to a second set of values (DDF A --> DDF B). When you need to be able to make more "moves" just copy the ObjectBuilder, stick it to the previous one and you can go on "moving" another 2 times...
+![mountainB](http://members.home.nl/mag.knevel/nGen/MountainB1.png)
+![crossing](http://members.home.nl/mag.knevel/nGen/crossing.png)
+The Mountain comes to life with the first ObjectBuilder, goes to sleep with the second[second](http://members.home.nl/mag.knevel/nGen/samplesmountain.ogg)
 
 The nGen ObjectBuilder and an example can be downloaded with this Blue file.
 
