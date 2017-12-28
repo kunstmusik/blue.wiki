@@ -36,7 +36,7 @@ The nGen score generator is an ObjectBuilder Object. The way to call nGen is "ng
 2. use of macro's, expressions and the File Preprocessing of the textual nGen are not possible.
 3. some textual functions and command cannot be included, like 'rd' (= global random dev). This is replaced by 'dv' (= p-field rand dev) and the global 'rs' (= global random seed) that makes it sufficient for most needs.
 4. "only" 2 DDFs for one p-field are included in one ObjectBuilder Object. 
-![mountainA](http://members.home.nl/mag.knevel/nGen/mountainA.png)
+![mountainA](http://members.home.nl/mag.knevel/nGen/MountainA1.png)
 The nGen score generator has 2 DDF windows, so it is possible to move from one set of values to a second set of values (DDF A --> DDF B). When you need to be able to make more "moves" just copy the ObjectBuilder, stick it to the previous one and you can go on "moving" another 2 times...
 
 The nGen ObjectBuilder and an example can be downloaded with this Blue file.
