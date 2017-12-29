@@ -26,8 +26,13 @@ i have tried to push the BSB widgets of Blue to the max. It would have been nice
 
 Where JMask and its GUI is a more drawing matter, the nGen score generator is 'choosing options and entering text'.
 
-----photo of nGen score generator----
-----photo of nGen text---------
+![beta](http://members.home.nl/mag.knevel/nGen/nGen_beta.png)
+
+This is the original version of nGen:
+
+![betatext](http://members.home.nl/mag.knevel/nGen/nGentext_beta.png)
+
+As you can see, it's not a GUI like JMask that guides you through the process in that, when you click on an option, only those screens associated with this chosen option pops up. The nGen score generator does however make transparent how the syntax of nGen is organized; Dynamic Data Functions, Commands, Input Filter, Output filter - the structure and idea behind nGen is exposed to the user in an organized way. p-fields are read from left to right, like the textual version. nGen calculates completely each p-field before going to the next one. Some tricks can be applied, for example blah blah
 
 ## What not?
 
