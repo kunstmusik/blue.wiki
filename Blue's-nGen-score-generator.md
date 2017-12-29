@@ -36,18 +36,17 @@ As you can see, it's not a GUI like JMask that guides you through the process in
 
 ## What not?
 
-The nGen score generator is an ObjectBuilder Object. The way to call nGen is "ngen $infile $outfile". Blue spits out the nGen code and receives the score data only! Differences with the textual nGen are:
-1. Comments but also ftables are stripped (unlike the textual nGen). This means the ftables should be copied to the Tables Tab of Blue beforehand.
+The nGen score generator is an ObjectBuilder Object. nGen is called by "ngen $infile $outfile" in the command line. Blue spits out the nGen code to nGen itself and receives the score data only! Everything else is stripped. This leads to that there are some differences between using nGen as a standalone program or its use from within Blue.
+
+1. Comments, but also ftables are stripped (unlike the textual nGen). This means the ftables should be copied to the Tables Tab of Blue beforehand.
 2. use of macro's, expressions and the File Preprocessing of the textual nGen are not possible.
-3. some textual functions and command cannot be included, like 'rd' (= global random dev). This is replaced by 'dv' (= p-field rand dev) and the global 'rs' (= global random seed) that makes it sufficient for most needs.
-4. "only" 2 DDFs for one p-field are included in one ObjectBuilder Object. 
+3. a few textual functions and commands cannot be included, like 'rd' (= global random dev). This is replaced by 'dv' (= p-field rand dev) command and the global 'rs' (= global random seed), which makes it sufficient for most needs.
+4. "only" 2 DDFs for one p-field are included in one ObjectBuilder Object, due to limited space on the computer screen.  
 ![mountainA](http://members.home.nl/mag.knevel/nGen/MountainA1.png)
 The nGen score generator has 2 DDF windows, so it is possible to move from one set of values to a second set of values (DDF A --> DDF B). When you need to be able to make more "moves" just copy the ObjectBuilder, stick it to the previous one and you can go on "moving" another 2 times...
 ![mountainB](http://members.home.nl/mag.knevel/nGen/MountainB1.png)
-
-Here, the "monster" comes to life with the first ObjectBuilder, then goes to sleep with the [second](http://members.home.nl/mag.knevel/nGen/mountain.ogg)
+As a sounding [example](http://members.home.nl/mag.knevel/nGen/mountain.ogg) for such use, the first ObjectBuilder Object is used (2 moves) that builds up the sonic tension with an opening lowpass filter, then closes again with a
 ![crossing](http://members.home.nl/mag.knevel/nGen/crossing.png)
-
 This is done by crossing the 2 Objects.
 
 The nGen ObjectBuilder and an example can be downloaded with this Blue file.
