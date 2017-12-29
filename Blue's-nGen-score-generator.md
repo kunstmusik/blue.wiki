@@ -6,25 +6,25 @@ _Author: Menno Knevel_
 
 ## Motivation
 
-Incorporated in Blue is JMask, a Java equivalent of CMask. It covers most of CMask's options and, as a GUI, provides a good overview. Great stuff - love it! nGen on the other hand has some other characteristics that makes me want to have the choice between JMask and nGen, according to the results i'm looking for. Modeled after Score 11 from Aleck Brinkman, it's the same thing but different from JMask/CMask.
+Incorporated in Blue is JMask, a Java equivalent of CMask. It covers most of CMask's options and, as a GUI, provides a good overview. Great stuff - love it! nGen on the other hand has some other characteristics that makes me want to have the choice between JMask and nGen, depending the results i'm looking for. Modeled after Score 11 from Aleck Brinkman, it's the same thing but different from JMask/CMask.
 
 nGen strenghts:
 * nice rhythms structures can be produced
-* by nature, working with [chords](http://members.home.nl/mag.knevel/nGen/fused.ogg) are easy
+* working with [chords](http://members.home.nl/mag.knevel/nGen/fused.ogg) is easy
 * p-fields can be made interdependent: one p-field can have an impact on another
 * working with note names is an option
 * has a seed option, so random events can be 'controlled random events'
 
 
-In short - compared to JMask/CMask, it's a more musical system. The fact that nGen is also capable of creating Midi note events (where p4 = amplitude and p5 = pitch), prooves this. But it also able to easy generate hundreds of events for granulated sounds, using samples or other sources. In this regard, in my opinion, JMask would be the better choice; it gives a good overview of the granulations' movements in time due to it's GUI. And JMask provides for masks, or borders, so it is easy to model and control the generated events inside these borders.
+In short - compared to JMask/CMask, it's a more musical system. The fact that nGen is also capable of creating Midi note events (where p4 = amplitude and p5 = pitch), prooves this. But it also able to easily generate hundreds of events for granulated sounds, using samples or other sources. In this regard, in my opinion, JMask would be the better choice; it gives a good overview of the granulations' movements in time due to it's GUI. And JMask provides for masks, or borders, so it is easy to model and control the generated events inside these borders.
 
-So it's the same but different, dependent on what you want to achieve.
+So it's the same but different, depending on what you want to achieve.
 
 ## End result
 
-i have tried to push the BSB widgets of Blue to the max. It would have been nice to get an overview of all 12 p-fields from 1 to 12 going from top to bottom, but the values from the Vertical Slider goes from bottom to top :P . And you still have to have mastered already the textual nGen in order to be able to make the right choice from the DropDown Menu. What ís an improvement, in my opinion, is that the idea behind and structure of nGen is far better now. It makes it less a _black box_ and makes me want to try out stuff on-the-fly and more intuitively. Don't expect to always get a nice screen filled with hundreds of events when you push the TEST button of the ObjectBuilder - probably a user error due to incorrect choices or data text format. So, don't close the manual of nGen yet...
+i have tried to push the BSB widgets of Blue to the max. It would have been nice to get an overview of all 12 p-fields from 1 to 12 going from top to bottom, but the values from the Vertical Slider goes from bottom to top :P . And you still have to already have mastered the textual nGen in order to be able to make the right choice from the DropDown Menu. What ís an improvement is that the idea and structure of nGen is far better now. It makes it less a _black box_ and makes me want to try out stuff on-the-fly. Don't expect to always get a nice screen filled with hundreds of events when you push the TEST button of the ObjectBuilder - probably a user error due to incorrect choices or data text format. So, don't close the manual of nGen yet...
 
-Where JMask and its GUI is a more drawing matter, the nGen score generator is 'choosing options and entering text'.
+Where the GUI of JMask has a different approach, the nGen score generator is based on 'choosing options and entering text'.
 
 ![beta](http://members.home.nl/mag.knevel/nGen/nGen_beta.png)
 
