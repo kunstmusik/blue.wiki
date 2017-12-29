@@ -36,7 +36,7 @@ As you can see, it's not a GUI like JMask that guides you through the process in
 
 ## What not?
 
-The nGen score generator is an ObjectBuilder Object. nGen is called by "ngen $infile $outfile" in the command line. Blue spits out the nGen code to nGen itself and receives the score data only! Everything else is stripped. This leads to that there are some differences between using nGen as a standalone program or its use from within Blue.
+The nGen score generator is an ObjectBuilder Object. nGen is called by "ngen $infile $outfile" in the command line. Blue spits out the nGen code to nGen itself and receives the score data only! Everything else is stripped. This leads to some differences between using nGen as a standalone program or its use from within Blue.
 
 1. Comments, but also ftables are stripped (unlike the textual nGen). This means the ftables should be copied to the Tables Tab of Blue beforehand.
 2. use of macro's, expressions and the File Preprocessing of the textual nGen are not possible.
@@ -45,7 +45,7 @@ The nGen score generator is an ObjectBuilder Object. nGen is called by "ngen $in
 ![mountainA](http://members.home.nl/mag.knevel/nGen/MountainA1.png)
 The nGen score generator has 2 DDF windows, so it is possible to move from one set of values to a second set of values (DDF A --> DDF B). When you need to be able to make more "moves" just copy the ObjectBuilder, stick it to the previous one and you can go on "moving" another 2 times...
 ![mountainB](http://members.home.nl/mag.knevel/nGen/MountainB1.png)
-As a sounding [example](http://members.home.nl/mag.knevel/nGen/mountain.ogg) for such use, the first ObjectBuilder Object is used (2 moves) that builds up the sonic tension with an opening lowpass filter, then closes again with a
+As a sounding [example](http://members.home.nl/mag.knevel/nGen/mountain.ogg) for such use, the first ObjectBuilder Object is used (2 moves) that builds up the sonic tension with an opening lowpass filter, then closes again with a second ObjectBuilder.
 ![crossing](http://members.home.nl/mag.knevel/nGen/crossing.png)
 This is done by crossing the 2 Objects.
 
