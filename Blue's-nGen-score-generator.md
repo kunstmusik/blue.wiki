@@ -6,14 +6,14 @@ _Author: Menno Knevel_
 
 ## Motivation
 
-Incorporated in Blue is JMask, a Java equivalent of CMask. It covers most of CMask's options and, as a GUI, provides a good overview. Great stuff - love it! nGen on the other hand has some characteristics that makes me want to have the choice between JMask and nGen, according to the results i'm looking for. Modeled after Score 11 from Aleck Brinkman, it's the same thing but different from JMask/CMask.
+Incorporated in Blue is JMask, a Java equivalent of CMask. It covers most of CMask's options and, as a GUI, provides a good overview. Great stuff - love it! nGen on the other hand has some other characteristics that makes me want to have the choice between JMask and nGen, according to the results i'm looking for. Modeled after Score 11 from Aleck Brinkman, it's the same thing but different from JMask/CMask.
 
 nGen strenghts:
 * nice rhythms structures can be produced
 * by nature, working with [chords](http://members.home.nl/mag.knevel/nGen/fused.ogg) are easy
 * p-fields can be made interdependent: one p-field can have an impact on another
-* working with note names is possible - not obligatory
-* has a seed option, so random events can be controlled random events
+* working with note names is an option
+* has a seed option, so random events can be 'controlled random events'
 
 
 In short - compared to JMask/CMask, it's a more musical system. The fact that nGen is also capable of creating Midi note events (where p4 = amplitude and p5 = pitch), prooves this. But it also able to easy generate hundreds of events for granulated sounds, using samples or other sources. In this regard, in my opinion, JMask would be the better choice; it gives a good overview of the granulations' movements in time due to it's GUI. And JMask provides for masks, or borders, so it is easy to model and control the generated events inside these borders.
