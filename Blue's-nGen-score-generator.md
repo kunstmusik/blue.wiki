@@ -47,7 +47,7 @@ The nGen score generator has 2 DDF windows, so it is possible to move from one s
 ![mountainB](http://members.home.nl/mag.knevel/nGen/MountainB1.png)
 As a sounding [example](http://members.home.nl/mag.knevel/nGen/mountain.ogg) for such use, the first ObjectBuilder Object is used (2 moves) that builds up the sonic tension with an opening lowpass filter, then closes again with a second ObjectBuilder.
 ![crossing](http://members.home.nl/mag.knevel/nGen/crossing.png)
-_This is done by crossing the 2 Objects._
+_This is done by overlapping the 2 Objects._
 
 The nGen ObjectBuilder and an example can be downloaded with this Blue file.
 
