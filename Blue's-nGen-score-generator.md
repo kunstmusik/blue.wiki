@@ -32,14 +32,14 @@ This is the original version of nGen:
 
 ![betatext](http://members.home.nl/mag.knevel/nGen/nGentext_beta.png)
 
-As you can see, it's not a GUI like JMask that guides you through the process in that, when you click on an option, only those screens associated with this chosen option pops up. The nGen score generator does however make transparent how the syntax of nGen is organized; Dynamic Data Functions, Commands, Input Filter, Output filter - the structure and idea behind nGen is exposed to the user in an organized way. p-fields are read from left to right, like the textual version. nGen calculates completely each p-field before going to the next one. Some tricks can be applied, for example blah blah
+As you can see, it's not a GUI like JMask that guides you through the process in that, when you click on an option, only those screens associated with this chosen option pops up. The nGen score generator does however make transparent how the syntax of nGen is organized; Dynamic Data Functions, Commands, Input Filter, Output filter - the structure and idea behind nGen is exposed to the user in an organized way. p-fields are read from left to right, like the textual version. nGen calculates completely each p-field before going to the next one. Some tricks can be applied, for example blah blah blah (scratch). Blue's Note Processors can be applied at a later stage as to provide nice variations on the musical gesture.
 
 ## What not?
 
-The nGen score generator is an ObjectBuilder Object. nGen is called by "ngen $infile $outfile" in the command line. Blue spits out the nGen code to nGen itself and receives the score data only! Everything else is stripped. This leads to some differences between using nGen as a standalone program or its use from within Blue.
+The nGen score generator is an ObjectBuilder Object; nGen is called by "ngen $infile $outfile" in the command line. Blue spits out the nGen code to nGen itself and receives the score data only! Everything else is stripped. This leads to some differences between using nGen as a standalone program or its use from within Blue.
 
 1. Comments, but also ftables are stripped (unlike the textual nGen). This means the ftables should be copied to the Tables Tab of Blue beforehand.
-2. use of macro's, expressions and the File Preprocessing of the textual nGen are not possible.
+2. use of macro's, expressions and the File Preprocessing of the textual nGen are not (yet?) possible.
 3. a few textual functions and commands cannot be included, like 'rd' (= global random dev). This is replaced by 'dv' (= p-field rand dev) command and the global 'rs' (= global random seed), which makes it sufficient for most needs.
 4. "only" 2 DDFs for one p-field are included in one ObjectBuilder Object, due to limited space on the computer screen.  
 ![mountainA](http://members.home.nl/mag.knevel/nGen/MountainA1.png)
