@@ -49,8 +49,9 @@ As a sounding [example](http://members.home.nl/mag.knevel/nGen/mountain.ogg) for
 ![crossing](http://members.home.nl/mag.knevel/nGen/crossing.png)
 _This is done by overlapping the 2 Objects._
 
-The nGen ObjectBuilder and an example can be downloaded with this Blue file.
 
-nGen - http://mikelkuehn.com/index.php/ng Author: Mikel Kuehn
+## Finally...
+
+The nGen score generator is an ObjectBulder Object from Blue and, as such, there is no way to get it in BlueShare. So, i'm providing it with this Blue file. Running the file should create [a cool sound.](http://members.home.nl/mag.knevel/nGen/nGenObjectBuilder.ogg) And you'll need to have installed the nGen program itself: http://mikelkuehn.com/index.php/ng Author: Mikel Kuehn.
 
 _Blue version 2.7.3, januari 2018_
