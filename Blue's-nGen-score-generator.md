@@ -52,6 +52,6 @@ _This is done by overlapping the 2 Objects._
 
 ## Finally...
 
-The nGen score generator is an ObjectBulder Object from Blue and, as such, there is no way to get it in BlueShare. So, i'm providing it with this Blue file. Running the file should create [a cool sound.](http://members.home.nl/mag.knevel/nGen/nGenObjectBuilder.ogg) And you'll need to have installed the nGen program itself: http://mikelkuehn.com/index.php/ng Author: Mikel Kuehn.
+The nGen score generator is an ObjectBulder Object from Blue and, as such, there is no way to get it in BlueShare. So, i'm providing it with this Blue file. Of course, you'll need to have installed the nGen program itself: http://mikelkuehn.com/index.php/ng Author: Mikel Kuehn. Running the Blue file should create [a cool sound.](http://members.home.nl/mag.knevel/nGen/nGenObjectBuilder.ogg) and provide a nice way to get you started. Please have a look at the Comments Tab of the ObjectBuilder which serves as a manual.
 
 _Blue version 2.7.3, januari 2018_
