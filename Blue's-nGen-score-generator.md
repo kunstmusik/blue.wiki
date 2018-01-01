@@ -22,7 +22,9 @@ So it's the same but different, depending on what you want to achieve.
 
 ## End result
 
-i have tried to push the BSB widgets of Blue to the max. It would have been nice to get an overview of all 12 p-fields from 1 to 12 going from top to bottom, but the values from the Vertical Slider goes from bottom to top :P . And you still have to already have mastered the textual nGen in order to be able to make the right choice from the DropDown Menu. What ís an improvement is that the idea and structure of nGen is far better now. It makes it less a _black box_ and makes me want to try out stuff on-the-fly. Don't expect to always get a nice screen filled with hundreds of events when you push the TEST button of the ObjectBuilder - probably a user error due to incorrect choices or data text format. So, don't close the manual of nGen yet...
+The nGen score generator is a wrapper for the textual nGen. I have tried to push the BSB widgets of Blue to the max. It would be nice to get an overview of some 15 p-fields from 1 to 15 going from top to bottom, but the values from the Vertical Slider goes from bottom to top :P . And you still have to already have mastered the textual nGen in order to be able to make the right choice from the DropDown Menu. 
+
+What ís an improvement is that the idea and structure of nGen is much clearer now. It is less a _black box_ and makes me want to try out stuff on-the-fly. Don't expect to always get a nice screen filled with hundreds of events when you push the TEST button of the ObjectBuilder - probably a user error due to incorrect choices or data text format. So, don't close the manual of nGen yet...
 
 Where the GUI of JMask has a different approach, the nGen score generator is based on 'choosing options and entering text'.
 
