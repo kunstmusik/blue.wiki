@@ -32,7 +32,7 @@ This is the original version of nGen:
 
 ![betatext](http://members.home.nl/mag.knevel/nGen/nGentext_beta.png)
 
-As you can see, it's not a GUI like JMask that guides you through the process in that, when you click on an option, only those screens associated with this chosen option pops up. The nGen score generator does however make transparent how the syntax of nGen is organized; Dynamic Data Functions, Commands, Input Filter, Output filter - the structure and idea behind nGen is exposed to the user in an organized way. p-fields are read from left to right, like the textual version. nGen calculates completely each p-field before going to the next one. Some tricks can be applied, for example blah blah blah (scratch). Blue's Note Processors can be applied at a later stage as to provide nice variations on the musical gesture.
+As you can see, it's not a GUI like JMask that guides you through the process in that, when you click on an option, only those screens associated with this chosen option pops up. The nGen score generator follows the syntax of the textual nGen and thus exposes this syntax of nGen and how it is organized; Dynamic Data Functions, Commands, Input Filter, Output filter - the structure and idea behind nGen is revealed to the user in an organized way. p-fields are read from left to right, like the textual version. nGen calculates completely each p-field before going to the next one. Some tricks can still be applied, for example appointing a higher number p-field before another, so that this higher numbered p-field can be 'used' as input on the next one. To top it off, Blue's Note Processors can be applied at a later stage as to provide nice variations on the musical gesture.
 
 ## What not?
 
