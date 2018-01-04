@@ -51,6 +51,10 @@ As a sounding [example](http://members.home.nl/mag.knevel/nGen/mountain.ogg) for
 ![crossing](http://members.home.nl/mag.knevel/nGen/crossing.png)
 _This is done by overlapping the 2 Objects._
 
+Some words on the syntax of nGen may be necessary, particularly on Dynamic Data Functions 'ra' (random) and 'mo,'ms' (move). It took me a while to figure out what the right code was to get the results i was looking for, so now i  summarize what i've found: 
+
+* ra(T .2 2 .8 1) versus ra(T  1. [2 8] ). The first one ra(T .2 2 .8 1) will produce for 2/10th of the time the number '2' and 8/10th of the time the number '1'. But ra(T  1. [2 8] ) will result over the total time (= 1.) in numbers between and including 2 and 8. ra(T  1. [2 8] ). Also, (T*.5 1. [2 8]) will produce numbers for half of the time (= T*5 1.) between and including 2 and 8 and then stick with the last chosen number for the remaing half of the time!
+* mo(T 1. 1 5) versus mo(T 1. 3  [1 5]). Here, mo(T 1. 1 5), over the total time (= 1.) numbers are from 1 to and including 5. Different is mo(T 1. 3 [1 5]), where the start point is 3 and then moves in 2 directions - towards 1 en 5 at the end. The story of (T 1. [20 100]  [1 5]) is: go from the range 20 and 100 to the range between 1 and 5. Again, using a time hook (T*.5 1.  100  [ 1 15]) will result in moving from the start value 100 to somewhere in the 1 - 15 range.
 
 ## Finally...
 
