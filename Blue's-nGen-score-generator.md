@@ -1,5 +1,3 @@
---------------under construction-----------
-
 _Author: Menno Knevel_
 
 # nGen in Blue
