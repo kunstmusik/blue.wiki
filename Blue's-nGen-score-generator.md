@@ -58,6 +58,6 @@ Some words on the syntax of nGen may be necessary, particularly on Dynamic Data 
 
 ## Finally...
 
-The nGen score generator is an ObjectBulder Object from Blue and, as such, there is no way to get it in BlueShare. Never mind, i'm providing it with this Blue file. Of course, you'll need to have installed the nGen program itself: http://mikelkuehn.com/index.php/ng ,author: Mikel Kuehn. Running the Blue file should create [a cool sound.](http://members.home.nl/mag.knevel/nGen/nGenObjectBuilder.ogg) and provide a nice way to get you started. Please have a look at the Comments Tab of the ObjectBuilder which serves as a mini manual.
+The nGen score generator is an ObjectBulder Object from Blue and, as such, there is no way to get it in BlueShare. Never mind, it can be downloaded with [this Blue file](http://members.home.nl/mag.knevel/nGen/nGenScoreGenerator.blue). Of course, you'll need to have installed the nGen program itself: http://mikelkuehn.com/index.php/ng ,author: Mikel Kuehn. Running the Blue file should create [a cool sound.](http://members.home.nl/mag.knevel/nGen/nGenObjectBuilder.ogg) and provide a nice way to get you started. Please have a look at the Comments Tab of the ObjectBuilder which serves as a mini manual.
 
 _Blue version 2.7.3, januari 2018_
