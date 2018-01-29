@@ -36,7 +36,7 @@ Ardour is [well suited](http://manual.ardour.org/using-control-surfaces/controll
 
 # Another Slave: Reaper...
 
-Also equipped with a nice and extensive set of OSC commands is the non-free but reasonably priced Reaper. I find that Reaper has a great and easy-to-use Midi section that reminds me of the old Cubase version of the Cubase version i ran on the AtariST. Since a few months there is a Linux native version that works well and can be downloaded from a somewhat [hidden Cockos](https://www.landoleet.org/) website.
+Also equipped with a nice and extensive set of OSC commands is the non-free but reasonably priced Reaper. I find that Reaper has a great and easy-to-use Midi section that reminds me of the old Cubase version i ran on the AtariST. Since a few months there is a Linux native version that works well and can be downloaded from a somewhat [hidden Cockos](https://www.landoleet.org/) website.
 
 ![Reaper](http://members.home.nl/mag.knevel/OSC/Reaper.png)
 
