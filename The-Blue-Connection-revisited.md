@@ -15,7 +15,7 @@ Where, with the Jack Transport system, one computer gets TOTAL control of the so
 
 A Sound SoundObject can be downloaded from BlueShare, called "OSC control", designed to move the playbackhead of the DAW on the Slave quickly. Only a handful of Ardours' OSC options has been used.
 
-![OSC Sound SoundObject](http://members.home.nl/mag.knevel/OSC/OSCobject.png)
+![Ardour OSC Sound SoundObject](http://members.home.nl/mag.knevel/OSC/ArdourOSC.png)
 
 * at the moment, there are 5 different ways to control the playbackhead of Ardour
 * the standard input port for Ardour = 3819
@@ -36,7 +36,16 @@ The OSC protocol works on a one-sample level resolution and one of the Clocks of
 
 Ardour is [well suited](http://manual.ardour.org/using-control-surfaces/controlling-ardour-with-osc/) for OSC use. Lucky for us, the new Midi system of Ardour works great, as can be seen in the Editor view of Ardour. MIdi notes can be created but also midi controllers - it looks like the Automation Lines in Blue -. The midi controller values can be drawn or recorded in a separate track under the notes track. This produces a good overview of midi notes and controllers.
 
+# Another Slave: Reaper...
+
+Also equipped with a nice and extensive set of OSC commands is the non-free but reasonably priced Reaper. I find that Reaper has a great and easy-to-use Midi section that reminds me of the old Cubase version of the Cubase version i ran on the AtariST. Since a few months there is a Linux native version that works well and can be downloaded from a somewhat [hidden Cockos](https://www.landoleet.org/) website.
+
+![Reaper](http://members.home.nl/mag.knevel/OSC/Reaper.png)
+
+The OSC syntax is different from the OSC commands of Ardour, so another OSC Sound SoundObject is created. Both the Ardour and the Reaper OSC Sound SoundObjects can be downloaded from BlueShare from within Blue.
+
+![Reaper OSC Sound SoundObject](http://members.home.nl/mag.knevel/OSC/ReaperOSC.png)
+
 _Addendum: Entering "localhost" as IP address allows you to run Blue and Ardour (as slave) on the same computer_
 
-
-Blue version 2.7.3dev, december 2017
+Blue version 2.7.3, djanuary 2018
