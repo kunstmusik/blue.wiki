@@ -15,7 +15,7 @@ Where, with the Jack Transport system, one computer gets TOTAL control of the so
 
 A Sound SoundObject can be downloaded from BlueShare, called "OSC control", designed to move the playbackhead of the DAW on the Slave quickly. Only a handful of Ardours' OSC options has been used.
 
-![Ardour OSC Sound SoundObject](http://members.home.nl/mag.knevel/OSC/ArdourOSC.png)
+![Ardour OSC Sound SoundObject](http://members.home.nl/mag.knevel/OSC/ardourOSC.png)
 
 * at the moment, there are 5 different ways to control the playbackhead of Ardour
 * the standard input port for Ardour = 3819
@@ -48,4 +48,4 @@ The OSC syntax is different from the OSC commands of Ardour, so another OSC Soun
 
 _Addendum: Entering "localhost" as IP address allows you to run Blue and Ardour (as slave) on the same computer_
 
-Blue version 2.7.3, djanuary 2018
+Blue version 2.7.3, january 2018
