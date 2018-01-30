@@ -47,7 +47,7 @@ The OSC syntax is different from the OSC commands of Ardour, so another OSC Soun
 * at the moment, there are 4 different ways to control the playbackhead of Reaper
 * the standard input port for Reaper = 8000
 
-Of course, the standerd OSC communication ports from both Ardour or Reaper can be changed at will - as long as they both match from Blue and the DAW.
+Of course, the standerd OSC communication ports from both Ardour or Reaper can be changed at will - as long as they are the same in Blue and in the DAW.
 
 _Addendum: Entering "localhost" as IP address allows you to run Blue and Ardour (as slave) on the same computer_
 
