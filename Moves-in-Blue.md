@@ -27,14 +27,14 @@ Copying SoundObjects goes with the usual Copy and Paste, but the Automation Line
 Single Line mode:
 * _LeftClick on AL_ - create AL point
 * _RightClick on AL_- delete that AL point OR Show submenu: select parameter, edit points, import/export BPF
-* _Ctr+LeftClick_   - Move AL point up and down on X-axis OR Move AL point to left of right on Y-axis
-* _Shift+drag_      - a white rectangle selects one or more adjacent AL points The rectangle and the AL points in it can be moved to left or right only
-* _Ctr+Shift+drag_  - Rectangle selection for one or more adjacent AL points. While Ctrl+Shift, selected AL points can be moved up and down only
+* _Ctr+LeftClick_   - Move AL point up and down on same X-axis position OR Move AL point to left of right on same Y-axis position
+* _Shift+drag_      - a white rectangle selects one or more adjacent AL points. This rectangle and the AL points in it can be moved to left or right only on same Y axis position
+* _Ctr+Shift+drag_  - Rectangle selection for one or more adjacent AL points. While Ctrl+Shift, selected AL points can be moved up and down only on same X axis position
 
 Multi Line mode:
 * _LeftClick+drag_  - Rectangle selects everything that is inside: AL points + Objects
 
-**Attention: an Undo History is not yet implemented so be sure of your movements! Older AL points will get lost once you dragged the rectangle over them!**
+**Attention: an Undo History is not yet implemented, so be sure of your movements with AL and AL points! Existing AL points will get lost once you dragged the Selection rectangle over them!**
 
 When in "Score" mode, drag the SoundObject to where you want it. If you have some Automation Lines that you want to follow the SoundObject, be sure to give them beginning points at the very beginning and end of the SoundObject. They are - as one could say - "captured, embedded" now and will follow the dragging of the Object. Personally I prefer to move Objects with these Automation Lines inside, because of the fact that now Automation Lines and Object have become as one. For example, an advantage is when stretching an Object, the Automation Lines and Points will stretch with it, keeping their relative position.
 
