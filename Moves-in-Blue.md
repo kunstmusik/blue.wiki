@@ -18,10 +18,6 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
 
 ![http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg](http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg)
 
-**How to CopyPaste in Single Mode**
-
-Copying SoundObjects goes with the usual Copy and Paste, but the Automation Lines on that Layer are _not_ copied. This feature is not implemented yet. You can also select an Object, press ctrl-c, and then Ctrl+mouseclick to paste that Object elsewhere.
-
 **How to move or copypaste in Single Mode**
 
  <table style="width:100%">
