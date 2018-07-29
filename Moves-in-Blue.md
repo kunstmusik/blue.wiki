@@ -2,9 +2,11 @@ _Author: Menno Knevel_
 
 In Blue, moving, copying, pasting and deleting is just a bit different from other DAWs, so I thought I might as well write it down and get a transparent and complete overview of the manipulation of the Objects in Blue, to see how the handling of Objects and Automation Lines work exactly.
 
+***
+
 **How to Zoom**
 
-With the DAWs I am used to, zooming in and out works relative to a Time Pointer. That makes sense, because that is the region you are working in. Not so in Blue; there is a Time Pointer in Blue, but it exists only when blue is rendering. So here, the zooming starts more or less relative to the time you see at the left side of the Score window.
+With the DAWs I am used to, zooming in and out works relative to a Time Pointer. That makes sense, because that is the region you are working in. But this works differently in Blue and there is a reason for it. There is a Time Pointer in Blue, but it exists only when Csound and thus Blue is rendering. So, here, the zooming starts more or less relative to the time you see at the left side of the Score window.
  
 There are 3 ways to zoom:
 
@@ -18,7 +20,11 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
 
 ![http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg](http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg)
 
-**How to move or copypaste in Single Mode**
+***
+
+**How to move OR copypaste OR delete in Single Mode**
+
+_AL = Automation Line, AL point = the point on the Automation Line_
 
  <table style="width:100%">
   <tr>
@@ -49,8 +55,16 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
     <td>Marquee selects one or more adjacent AL points. Inside marquee, using Ctrl AL points in it can be moved to left or right only on same Y axis position</td>
   </tr>
 </table> 
+![select SM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleMode.jpg)
+**Pasting**
+
+image
+
+***
 
 **How to move or copypaste in Multi Mode**
+
+_AL = Automation Line, AL point = the point on the Automation Line_
 
  <table style="width:100%">
   <tr>
@@ -70,5 +84,11 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
     <td>Ctrl+click to paste at mouse pointer</td>
   </tr>
 </table> 
+
+**Pasting**
+
+image
+
+***
 
 _date: July 2018, Blue version: 2.7.4dev_
