@@ -87,7 +87,7 @@ _AL = Automation Line, AL point = the point on the Automation Line_
   </tr>
 </table> 
 
-![MM][http://members.home.nl/mag.knevel/Moves%20in%20Blue/MultiLineMode.jpg)
+![MM][http://members.home.nl/mag.knevel/Moves%20in%20Blue/MultiLineMode.png)
 
 **Pasting**
 
