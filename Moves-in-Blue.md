@@ -55,14 +55,16 @@ _AL = Automation Line, AL point = the point on the Automation Line_
     <td>Marquee selects one or more adjacent AL points. Inside marquee, using Ctrl AL points in it can be moved to left or right only on same Y axis position</td>
   </tr>
 </table> 
-![select SM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleMode.jpg)
+![SM][http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleMode.jpg)
+![SMM][http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleLineModeMoreLines.png)
+
 **Pasting**
 
 image
 
 ***
 
-**How to move or copypaste in Multi Mode**
+**How to move OR copypaste OR delete in Multi Mode**
 
 _AL = Automation Line, AL point = the point on the Automation Line_
 
@@ -84,6 +86,8 @@ _AL = Automation Line, AL point = the point on the Automation Line_
     <td>Ctrl+click to paste at mouse pointer</td>
   </tr>
 </table> 
+
+![MM][http://members.home.nl/mag.knevel/Moves%20in%20Blue/MultiLineMode.jpg)
 
 **Pasting**
 
