@@ -30,7 +30,7 @@ The moving and copypasting of Objects can be done on the  different Layers.
 _AL = Automation Line, AL point = the point on the Automation Line_
  <table style="width:100%">
   <tr>
-    <th>first...</th>
+    <th>what first...</th>
     <th>...and then...</th>
   </tr>
   <tr>
@@ -57,7 +57,7 @@ _AL = Automation Line, AL point = the point on the Automation Line_
 
  <table style="width:100%">
   <tr>
-    <th>first...</th>
+    <th>what first...</th>
     <th>...and then...</th>
   </tr>
   <tr>
@@ -97,7 +97,9 @@ _AL = Automation Line, AL point = the point on the Automation Line_
 ![SM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleMode.jpg)
 
 _the marquee selects AL points of the active AL_
+
 The moving and copypasting  of AL points can only be done on the same Layer.
+
 **Pasting**
 
 Here an image of a nicely pasted skyline, made by pasting several times at several spots!
@@ -112,7 +114,7 @@ _AL = Automation Line, AL point = the point on the Automation Line_
 
  <table style="width:100%">
   <tr>
-    <th>first...</th>
+    <th>what first...</th>
     <th>and then...</th>
   </tr>
   <tr>
