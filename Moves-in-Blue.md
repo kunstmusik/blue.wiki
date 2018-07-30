@@ -23,6 +23,29 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
 
 ***
 
+## **How to move OR copypaste OR delete in Score Mode**
+
+
+ <table style="width:100%">
+  <tr>
+    <th>action</th>
+    <th>result</th>
+  </tr>
+  <tr>
+    <td>To copy: LeftClick on Object, then Ctrl+C</td>
+    <td>Ctrl+leftClick on spot where you want you Object to be pasted to</td>
+  </tr>
+  <tr>
+    <td>To delete Object</td>
+    <td>leftClick on Object and press delete button</td>
+  </tr>
+  <tr>
+    <td>To move Object</td>
+    <td>leftClick on Object and drag Object to the right spot</td>
+  </tr>
+</table> 
+
+***
 
 ## **How to move OR copypaste OR delete in Single Mode**
 
@@ -53,8 +76,12 @@ _AL = Automation Line, AL point = the point on the Automation Line_
     <td>Marquee selects one or more adjacent AL points. All AL points in it can be moved to left or right only on same Y axis position</td>
   </tr>
   <tr>
-    <td>To move AL points inside, Shift+drag with mouse</td>
-    <td>Marquee selects one or more adjacent AL points. Inside marquee, using Ctrl AL points in it can be moved to left or right only on same Y axis position</td>
+    <td>To move AL points inside marquee, Shift+drag with mouse</td>
+    <td>Marquee selects one or more adjacent AL points. Inside marquee, holding Ctrl, the AL points can be moved to left/right on same Y axis OR up/down on same X axis</td>
+  </tr>
+  <tr>
+    <td>To copy AL points inside marquee</td>
+    <td>Ctrl+C to copy, then click with mouse pointer somewhere to deselect, then with mouse pointer where you want to paste the marquee AL points and click on that spot</td>
   </tr>
 </table> 
 
