@@ -25,7 +25,9 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
 
 ## **How to move OR copypaste OR delete in Score Mode**
 
+The moving and copypasting of Objects can be done on the  different Layers.
 
+_AL = Automation Line, AL point = the point on the Automation Line_
  <table style="width:100%">
   <tr>
     <th>first...</th>
@@ -33,21 +35,23 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
   </tr>
   <tr>
     <td>To copy: LeftClick on Object, then Ctrl+C</td>
-    <td>Ctrl+leftClick on spot where you want you Object to be pasted to</td>
+    <td>Ctrl+leftClick on spot where you want you Object to be pasted to.</td>
   </tr>
   <tr>
     <td>To delete Object</td>
-    <td>leftClick on Object and press delete Delete key on keyboard</td>
+    <td>leftClick on Object and press Delete key on keyboard</td>
   </tr>
   <tr>
     <td>To move Object</td>
-    <td>leftClick on Object and drag Object to the right spot</td>
+    <td>leftClick on Object and drag Object to the right spot.</td>
   </tr>
 </table> 
 
 ***
 
 ## **How to move OR copypaste OR delete in Single Mode**
+
+The moving and copypasting  of AL points can only be done on the same Layer.
 
 _AL = Automation Line, AL point = the point on the Automation Line_
 
@@ -93,7 +97,7 @@ _AL = Automation Line, AL point = the point on the Automation Line_
 ![SM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleMode.jpg)
 
 _the marquee selects AL points of the active AL_
-
+The moving and copypasting  of AL points can only be done on the same Layer.
 **Pasting**
 
 Here an image of a nicely pasted skyline, made by pasting several times at several spots!
@@ -133,7 +137,7 @@ _AL = Automation Line, AL point = the point on the Automation Line_
 
 _everything in the marquee is selected: all ALs and their points as well as the SoundObject_
 
-Some remarks on the marquee selecting ALL on top of it: if you want **all** ALs to be copied or moved, but not the Object itself, you'd better drop the Object on a different Layer and keep the 2 (ALs and Object) seperated. From there on, you can move the ALs only and/or the Object independently.
+Some remarks on the marquee selecting ALL ALs on top of an Object: if you want **all** ALs to be copied or moved, but **not** the Object itself, you'd better drop the Object on a different Layer and keep the 2 (ALs and Object) seperated. From there on, you can move the ALs only and/or the Object independently.
 
 Another thing to note is that there is no Undo functionality!
 
