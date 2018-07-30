@@ -37,7 +37,7 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
   </tr>
   <tr>
     <td>To delete Object</td>
-    <td>leftClick on Object and press delete button</td>
+    <td>leftClick on Object and press delete Delete key on keyboard</td>
   </tr>
   <tr>
     <td>To move Object</td>
@@ -65,7 +65,7 @@ _AL = Automation Line, AL point = the point on the Automation Line_
     <td>Delete specific AL point</td>
   </tr>
   <tr>
-    <td>RightClick on Layer</td>
+    <td>RightClick in Layer</td>
     <td>Show submenu of active AL: Select Parameter, Edit Points, Import BPF, Export BPF</td>
   </tr>
   <tr>
@@ -73,31 +73,31 @@ _AL = Automation Line, AL point = the point on the Automation Line_
     <td>Move AL point up and down on same X-axis position OR Move AL point to left of right on same Y-axis position</td>
   </tr>
     <td>To move marquee, Shift+drag with mouse</td>
-    <td>Marquee selects one or more adjacent AL points. All AL points in it can be moved to left or right only on same Y axis position</td>
+    <td>Marquee selects one or more adjacent AL points. All AL points in it can be moved to left or right</td>
   </tr>
   <tr>
-    <td>To move AL points inside marquee, Shift+drag with mouse</td>
-    <td>Marquee selects one or more adjacent AL points. Inside marquee, holding Ctrl, the AL points can be moved to left/right on same Y axis OR up/down on same X axis</td>
+    <td>To change position of AL points inside marquee</td>
+    <td>Marquee selects one or more adjacent AL points. Inside marquee, pressing Ctrl, the AL points can be moved to left/right OR up/down</td>
   </tr>
   <tr>
-    <td>To copy AL points inside marquee</td>
-    <td>Ctrl+C to copy, then click with mouse pointer somewhere to deselect, then with mouse pointer where you want to paste the marquee AL points and click on that spot</td>
+    <td>To copy + paste AL points inside marquee</td>
+    <td>Ctrl+C to copy, then click with mouse pointer somewhere to deselect, then (on the same Layer!) use mouse pointer where you want to paste the marquee AL points and click on that spot to paste</td>
+  </tr>
+  <tr>
+    <td>To delete AL points inside marquee</td>
+    <td>press Delete key on keyboard</td>
   </tr>
 </table> 
 
 
 ![SM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleMode.jpg)
 
-_the marquee selects AL points on the active AL_
-
-![SMM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleLineModeMoreLines.png)
-
-_in another example, marquee and its AL points are moved to the right_
-
+_the marquee selects AL points of the active AL_
 
 **Pasting**
 
-image
+Here an image of a nicely pasted skyline, made by pasting several times at several spots!
+![pasting](http://members.home.nl/mag.knevel/Moves%20in%20Blue/pasting!!.png)
 
 ***
 
