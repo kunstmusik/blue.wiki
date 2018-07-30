@@ -1,6 +1,6 @@
 _Author: Menno Knevel_
 
-In Blue, moving, copying, pasting and deleting is just a bit different from other DAWs, so I thought I might as well write it down and get a transparent and complete overview of the manipulation of the Objects in Blue, to see how the handling of Objects and Automation Lines work exactly.
+In Blue, moving, copying, pasting and deleting is just a bit different from other DAWs, so I'll try to write down how to do these actions in order to get a transparent and complete overview of the manipulation of the Objects in Blue.
 
 ***
 
