@@ -28,8 +28,8 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
 
  <table style="width:100%">
   <tr>
-    <th>action</th>
-    <th>result</th>
+    <th>first...</th>
+    <th>...and then...</th>
   </tr>
   <tr>
     <td>To copy: LeftClick on Object, then Ctrl+C</td>
@@ -53,8 +53,8 @@ _AL = Automation Line, AL point = the point on the Automation Line_
 
  <table style="width:100%">
   <tr>
-    <th>action</th>
-    <th>result</th>
+    <th>first...</th>
+    <th>...and then...</th>
   </tr>
   <tr>
     <td>LeftClick on AL</td>
@@ -108,8 +108,8 @@ _AL = Automation Line, AL point = the point on the Automation Line_
 
  <table style="width:100%">
   <tr>
-    <th>action</th>
-    <th>result</th>
+    <th>first...</th>
+    <th>and then...</th>
   </tr>
   <tr>
     <td>LeftClick+drag with mouse</td>
