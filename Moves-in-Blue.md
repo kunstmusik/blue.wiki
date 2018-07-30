@@ -102,6 +102,8 @@ _AL = Automation Line, AL point = the point on the Automation Line_
 
 _everything in the marquee is selected: all ALs and their points as well as the SoundObject_
 
+Some remarks on the marquee selecting ALL on top of it: if you want **all** ALs to be copied or moved, but not the Object itself, you'd better drop the Object on a different Layer and keep the 2 (ALs and Object) seperated. From there on, you can move the ALs only and/or the Object independently.
+
 **Pasting**
 
 image
