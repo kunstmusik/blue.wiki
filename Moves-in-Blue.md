@@ -4,7 +4,8 @@ In Blue, moving, copying, pasting and deleting is just a bit different from othe
 
 ***
 
-**How to Zoom**
+
+## **How to Zoom**
 
 With the DAWs I am used to, zooming in and out works relative to a Time Pointer. That makes sense, because that is the region you are working in. But this works differently in Blue and there is a reason for it. There is a Time Pointer in Blue, but it exists only when Csound and thus Blue is rendering. So, here, the zooming starts more or less relative to the time you see at the left side of the Score window.
  
@@ -22,7 +23,8 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
 
 ***
 
-**How to move OR copypaste OR delete in Single Mode**
+
+## **How to move OR copypaste OR delete in Single Mode**
 
 _AL = Automation Line, AL point = the point on the Automation Line_
 
@@ -55,8 +57,16 @@ _AL = Automation Line, AL point = the point on the Automation Line_
     <td>Marquee selects one or more adjacent AL points. Inside marquee, using Ctrl AL points in it can be moved to left or right only on same Y axis position</td>
   </tr>
 </table> 
-![SM][http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleMode.jpg)
-![SMM][http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleLineModeMoreLines.png)
+
+
+![SM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleMode.jpg)
+
+_the marquee selects AL points on the active AL_
+
+![SMM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleLineModeMoreLines.png)
+
+_in another example, marquee and its AL points are moved to the right_
+
 
 **Pasting**
 
@@ -64,7 +74,8 @@ image
 
 ***
 
-**How to move OR copypaste OR delete in Multi Mode**
+
+## **How to move OR copypaste OR delete in Multi Mode**
 
 _AL = Automation Line, AL point = the point on the Automation Line_
 
@@ -87,7 +98,9 @@ _AL = Automation Line, AL point = the point on the Automation Line_
   </tr>
 </table> 
 
-![MM][http://members.home.nl/mag.knevel/Moves%20in%20Blue/MultiLineMode.png)
+![MM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/MultiLineMode.png)
+
+_everything in the marquee is selected: all ALs and their points as well as the SoundObject_
 
 **Pasting**
 
