@@ -120,8 +120,12 @@ _AL = Automation Line, AL point = the point on the Automation Line_
     <td>to the left or right on the same Layer</td>
   </tr>
   <tr>
-    <td>Copy marquee (Ctr+c)</td>
-    <td>Ctrl+click to paste at mouse pointer</td>
+    <td>Copy all inside marquee (Ctr+c)</td>
+    <td>To paste, deselect, then Ctrl+click to paste at mouse pointer</td>
+  </tr>
+  <tr>
+    <td>Delete everything inside marquee</td>
+    <td>press Delete key on keyboard</td>
   </tr>
 </table> 
 
@@ -131,10 +135,6 @@ _everything in the marquee is selected: all ALs and their points as well as the 
 
 Some remarks on the marquee selecting ALL on top of it: if you want **all** ALs to be copied or moved, but not the Object itself, you'd better drop the Object on a different Layer and keep the 2 (ALs and Object) seperated. From there on, you can move the ALs only and/or the Object independently.
 
-**Pasting**
-
-image
-
-***
+Another thing to note is that there is no Undo functionality!
 
 _date: July 2018, Blue version: 2.7.4dev_
