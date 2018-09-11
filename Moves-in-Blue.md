@@ -85,7 +85,7 @@ _AL = Automation Line, AL point = the point on the Automation Line_
   </tr>
   <tr>
     <td>To copy + paste AL points inside marquee</td>
-    <td>Ctrl+C to copy, then click with mouse pointer somewhere to deselect, then (on the same Layer!) use mouse pointer where you want to paste the marquee AL points and click on that spot to paste</td>
+    <td>Ctrl+C to copy, then click with mouse pointer somewhere to deselect, then Ctrl+ (on the same Layer!) use mouse pointer where you want to paste the marquee AL points and click on that spot to paste</td>
   </tr>
   <tr>
     <td>To delete AL points inside marquee</td>
