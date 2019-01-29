@@ -76,15 +76,15 @@ _AL = Automation Line, AL point = the point on the Automation Line_
     <td>Ctr+LeftClick on AL point</td>
     <td>Move AL point up and down on same X-axis position OR Move AL point to left of right on same Y-axis position</td>
   </tr>
-    <td>To move marquee, Shift+drag with mouse</td>
+    <td>To create marquee (= selection window), Shift+drag with mouse</td>
     <td>Marquee selects one or more adjacent AL points. All AL points in it can be moved to left or right</td>
   </tr>
   <tr>
     <td>To change position of AL points inside marquee</td>
-    <td>Marquee selects one or more adjacent AL points. Inside marquee, pressing Ctrl, the AL points can be moved to left/right OR up/down</td>
+    <td>Marquee selects one or more adjacent AL points. Inside marquee, by pressing Ctrl the selected AL points can be moved to left/right OR up/down</td>
   </tr>
   <tr>
-    <td>To copy + paste AL points inside marquee</td>
+    <td>To copy AL points inside marquee</td>
     <td>Ctrl+C to copy, then click with mouse pointer somewhere to deselect, then Ctrl+ (on the same Layer!) use mouse pointer where you want to paste the marquee AL points and click on that spot to paste</td>
   </tr>
   <tr>
@@ -141,6 +141,6 @@ _everything in the marquee is selected: all ALs and their points as well as the 
 
 Some remarks on the marquee selecting ALL ALs on top of an Object: if you want **all** ALs to be copied or moved, but **not** the Object itself, you'd better drop the Object on a different Layer and keep the 2 (ALs and Object) seperated. From there on, you can move the ALs only and/or the Object independently.
 
-Another thing to note is that there is no Undo functionality!
+A thing to note is that there is no Undo functionality!
 
 _date: July 2018, Blue version: 2.7.4dev_
