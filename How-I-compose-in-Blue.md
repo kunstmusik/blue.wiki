@@ -1,4 +1,4 @@
-Life is full of choices / How do I compose in Blue
+# Life is full of choices
 
 Several options are available in the Blue program for transforming the note events in the Objects of the Score. Note Processors can transform some parameters (Pfields) of an Object, Jmask and other score generators are at your fingertips.
 
@@ -10,7 +10,7 @@ I have found in my earlier composional work that it nice to be able to control t
 But always, after having gotten acquainted with the sound, after this phase of getting familiar with the sound, I just got back to editing by hand. 
 Exploring the sounds by manipulations is “just” the first phase. 
 
-Fractional instruments versus copied instruments.
+# Fractional instruments versus copied instruments.
 
 Back to Blue. And what it does to Csound.
 
@@ -19,7 +19,7 @@ This allows for the note events and parameters of the score to lead their own li
 
 But applying and changing an AL of instrument 1, modifies this parameter for all the fractional instruments 1.1, 1.2… Fractional instruments are not independent. In fact, other than the tied notes option there is no other advantage in using fractional instruments. The only way to have 2 of the same instruments but totally independent from each other is to copy it and give it a new instrument number. Also at the level of saving CPU cycles, there is no advantage.
 
-Set your priorities.
+# Set your priorities.
 
 The ALs drawn on the TimeLine precede over any settings as done in the BSB GUI of the instrument.
 The list of priority is:
@@ -50,7 +50,7 @@ Here you can find an example blue file. It shows how it switches between the AL 
 
 Note: an Automation Line that replaces the Pfield (switch to -1) influences all values for that Pfield. The AL allows for variations inside the Object, while the Pfield are constant values.
 
-When to use ALs and when pfields.
+# When to use ALs and when pfields.
 
 If you want to make use of the JmaskObject or the nGen score Generator, perhaps in combination with some Note Processors, it is wise to give these score generators some pfield material to work on. The ALs are a nice way to lay down a visual presentation of what will happen with some of the parameters of the instrument, it also limits the Score to 1 event. 
 All score events will follow the value of the AL, thus “forcing” to Object to obtain just one event.
@@ -59,7 +59,7 @@ The Sound SoundObject is an Object where this idea of “one-shot” is well pre
 analyzed sound but can only be in one way, in one event. If you want to hear more events simultaneously, you have to create/convert a “normal” ATS Player instrument.
 - AL works on all Objects of that instrument
  
-Presets.
+# Presets.
 
 Where do you start once you have created an instrument? What is the zero measurement?
 In Blue there is a way to save presets of the instrument. However, it is not possible to switch between these presets like the program change of of a midi instrument, nor is it likely that such a feature will be implemeted.
