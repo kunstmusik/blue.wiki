@@ -1,54 +1,62 @@
 ### Life is full of choices
 
-Several options are available in the Blue program for transforming the note events in the Objects of the Score. Note Processors can transform some parameters (Pfields) of an Object, Jmask and other score generators are at your fingertips.
+In the Blue program several options are present for transforming note events in the Objects of the Score. Note Processors can transform parameters (Pfields) of an Object, applying Jmask and other score generators are at your fingertips.
 
-The option to create and use Automation Lines (ALs) is a unique feature to Blue in that respect, it is not easy to copy this behavior using Csound alone, and it reminds me of the midi Controller lines of a sequencer like Cubase or Pro Tools. 
+The option to create and use Automation Lines (ALs) is a unique feature to Blue in that respect. It is not evident to copy this behavior using the Csound program alone. The ALs reminds me of the midi Controller lines of a sequencer like Cubase or Pro Tools. 
 
-The Blue Synth Builder (BSB) gives the Csound instrument a VST-like look, and every knob or slider produces an Automation Line (AL); an AL can be drawn, breakpoints can be set and copied/pasted or moved and deleted, just like the DAW I am used to.
-It must be said: the ALs can not be midified or controlled by OSC.
-I have found in my earlier composional work that it nice to be able to control the  midi Controller lines in realtime and record these changes. It was an easy and intuitive way to “play around” with the timbre of the sound. A nice way to get to know the sound and make it your friend.
-But always, after having gotten acquainted with the sound, after this phase of getting familiar with the sound, I just got back to editing by hand. 
-Exploring the sounds by manipulations is “just” the first phase. 
+The Blue Synth Builder (BSB) gives the Csound-coded instrument a VST-like look, and every knob or slider produces an Automation Line (AL); an AL can be drawn, breakpoints can be set and copied/pasted or moved and deleted, a process just like the one in the DAW I was used to.
+Mayor difference: the ALs can not be midified or controlled by OSC.
+I have found it in my earlier compositional work to be nice to be able to control the  midi Controller lines in realtime using a hardware MidiController: a big box with a lot of knobs. The DAW records the changes of the knobs. It was an easy and intuitive way to “play around” with the timbre of the sound. A nice way to get to know the sound and make it your friend.
+But always, after having gotten acquainted with the sound, I just got back to editing controller values by hand. 
+Exploring the sounds by manipulations turned out to be “just” the first phase of building a composition. 
 
 ### Fractional instruments versus copied instruments
 
-Back to Blue. And what it does to Csound.
+Back to Blue. And what it adds to Csound.
 
-With Csound it is possible to run the same instrument but as fractional instruments. Instrument 1 can have a lot of brothers and sisters in fractional numbers, like 1.1, 1.2, 1.3…..
-This allows for the note events and parameters of the score to lead their own life. This is often used to play the instrument with tied notes (http://csoundjournal.com/2005fall/tiedNotes.html). 
+With Csound it is possible to run the same instrument as fractional instruments. Instrument 1 can have a lot of brothers and sisters that exist in fractional numbers, like 1.1, 1.2, 1.3…..
+This allows for the note events and parameters of the score to, in a way, lead their own life. This feature is often used to run the instrument with tied notes (http://csoundjournal.com/2005fall/tiedNotes.html): instrument 1.1 is at one moment tied but the same sounding instrument 1.2 is not.
 
-But applying and changing an AL of instrument 1, modifies this parameter for all the fractional instruments 1.1, 1.2… Fractional instruments are not independent. In fact, other than the tied notes option there is no other advantage in using fractional instruments. The only way to have 2 of the same instruments but totally independent from each other is to copy it and give it a new instrument number. Also at the level of saving CPU cycles, there is no advantage.
+But applying and changing an AL of this instrument 1, modifies this parameter for all the fractional instruments 1.1, 1.2 etc. alike. Fractional instruments are not that independent from one another. In fact, other than the tied notes option there is no real advantage in using fractional instruments. Also at the level of saving CPU cycles, there is no advantage. 
+
+The only way to have 2 of the same instruments but _totally_ independent from each other is to copy it and give it a new instrument number. 
 
 ### Set your priorities
 
 The ALs drawn on the TimeLine precede over any settings as done in the BSB GUI of the instrument.
-The list of priority is:
+The list of priority is, from top to bottom:
 
-1. Automation Lines
-2. pfield??
-3. setting made in the GUI of the BSB
+1. an Automation Line
+2. a pfield
+3. a setting made in the GUI of the BSB
 
-It happens that I try something out but am puzzled why I do not hear any change in sound. Nearly always it has to do with the fact that I have activated or deactivated something in the BSB but this switch does NOT seem to do anything...no matter how many times I switch the switch. 
-5 minutes later I see in the Score that for this particular switch I have, at some point, created the according AL. And that AL in the score is responsible for overriding the switch in the BSB…
+Working in the BSB of an instrument, it happens that I try something out but am puzzled why I do not hear any change in sound. I have activated or deactivated something in the BSB but this switch does NOT seem to do anything...why??...no matter how many times I switch the switch - no audible difference! 
+5 minutes later I see in the Score that for this particular switch I have, at some point, created the according AL. This particular AL represents a value or values and this overrides the corresponding setting in the BSB.
+
+I was looking for yet another way to get some diversity inside Objects. An AL can be used to change a parameter of the instrument, but when the AL is drawn, it will influence this parameter for _all_ the note events at that moment. With some rework of the instrument however, it is possible to use the AL on a selection of these note events. The Object containing the note events gets -1 for a Pfield and that value can act as a switch between the AL (Pfield = -1) or the Pfield value in the Object. 
 
 If you want to be able to switch between ALs and the pfields from the score in Blue, here is a UDO (k_Pfield.udo) that should do the trick.
 
-ipfield, kvalue  xin
-if (p(ipfield) == -1) then
-    kfield    =   kvalue
-else
-    kfield =  p(ipfield)
-endif
-   xout    kfield
+`      opcode k_Pfield,k,ik`
+`ipfield, kvalue  xin                        ; choose pfield & value`
+`if (p(ipfield) == -1) then                  ; -1 is the switch number`
+    `kfield    =   kvalue                    ; if -1 then follow the values of the Automation Line`
+`else                            ``
+    `kfield =  p(ipfield)                    ; if any other value than -1, take the value from the pfield in the score`
+`endif`
+`xout    kfield`
+       `endop`
 
 What it does: 
-- with the first input you decide what Pfield from the score you want to assign to AL or score event value. This is, of course, in i-rate
-- the second input is variable (k-rate). Setting this in the score to -1 bypasses it. In that case it will follow the created AL
-- any other value bypasses the AL and uses the Pfield value instead
+- the first input 'i' decides to what Pfield number from the score you want to assign the AL or score event value. 
+- the second input is variable (k-rate). Setting this in the score to -1 bypasses it. In that case the created AL will be active
+- any other value bypasses the AL and uses thus the Pfield value will be used instead
 
-Here you can find an example blue file. It shows how it switches between the AL or the score, on a per note event basis. Here I have chosen the value -1 as a pfield value in the score to be the switch value, but if you prefer another number, please change that to what you need.
+Here you can find an example blue file. The example shows how it switches between the AL or the score, on a per note event basis. I have chosen the value -1 as a pfield value in the score to be the switch value because i do not use this value a lot as a Pfield value, so it is pretty safe to use. But if you prefer another number, please change accordingly.
 
-Note: an Automation Line that replaces the Pfield (switch to -1) influences all values for that Pfield. The AL allows for variations inside the Object, while the Pfield are constant values.
+As the AL works at k-rate, the Csound code should reflect this: `ipitch = p4` becomes `kpitch = p4` etc..
+
+Note: an Automation Line that replaces the Pfield (switch to -1) influences all values for what sound parameter that Pfield represents. The AL allows for variations inside the Object, while the Pfield are constant values.
 
 ### When to use ALs and when pfields
 
