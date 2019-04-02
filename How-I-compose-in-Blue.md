@@ -59,6 +59,9 @@ As the AL works at k-rate, the Csound code should reflect this: `ipitch = p4` be
 
 Note: an Automation Line that replaces the Pfield (switch to -1) influences all values for what sound parameter that Pfield represents. The AL allows for variations inside the Object, while the Pfield are constant values.
 
+![Pfields module](http://members.home.nl/mag.knevel/Compose/Pfields.png)
+_Optional Score Module_
+
 ### When to use ALs and when pfields
 
 If you want to make use of the JmaskObject or the nGen score Generator, perhaps in combination with some Note Processors, it is wise to give these score generators some pfield material to work on. The ALs are a nice way to lay down a visual presentation of what will happen with some of the parameters of the instrument, it also limits the Score to 1 event. 
