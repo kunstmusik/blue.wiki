@@ -23,8 +23,13 @@ The only way to have 2 of the same instruments but _totally_ independent from ea
 
 ### Set your priorities
 
-If you want to make use of the JmaskObject or the nGen score Generator, perhaps in combination with some Note Processors for variations on the theme, it is wise to give these score generators some pfield material to work on. ALs are a nice way to lay down a visual presentation of what will happen with some of the parameters of the instrument, alas it also limits the Score to 1 event: all score events will follow the value of the AL, thus “forcing” to Object to obtain just one event, or, if you like, the AL will do its thing for all of the same events for every note in the Object.
+The Sound SoundObject is an Object where the idea of “one-shot” - a one-note-event - is well presented. For example, making a Sound SoundObject that ATS analyzes (the ATS Creator) a sample with certain fixed parameters only needs to be a “one-shot” action. Another Sound SoundObject, the ATS Player, can play back this ATS 
+analyzed sound but can only be in one way, in one event. The manual says: 
+> The Sound SoundObject allows one to develop solitary sounds by using Csound Orchestra code and graphical user interfaces. 
 
+So if you want to hear more note events simultaneously, you have to build a “normal” ATS Player instrument and go from there.
+
+If you want to make use of the JmaskObject or the nGen score Generator, perhaps in combination with some Note Processors, allowing for variations on the theme. It is wise to give these score generators some pfield material to work on. ALs are a nice way to lay down a visual presentation of what will happen with some of the parameters of the instrument, but it also limits the Score to 1 parameter: all score events will follow the values of the AL. This means that you can put in only one note, or, if you like to have more notes in the Object, the AL will do its thing for all of these notes.
 
 Working in the BSB of an instrument, it happens that I try something out but am puzzled why I do not hear any change in sound. I have activated or deactivated something in the BSB but this switch does NOT seem to do anything...why??...no matter how many times I switch the switch - no audible difference! 
 5 minutes later I see in the Score that for this particular switch I have, at some point, created the according AL and have drawn some AL points on it. This particular AL represents a value or values and this overrides the corresponding setting in the BSB.
@@ -81,17 +86,18 @@ An Automation Line that replaces the Pfield (switch to -1) influences all values
 
 ![Pfields module](http://members.home.nl/mag.knevel/Compose/Pfields.png)
 _Optional Score Module_
+
+A blue file that explains it all can be found [here](http://members.home.nl/mag.knevel/Compose/Pfield.blue).
+
+### Zero
+
+Where do you start from once you have created an instrument? What are the start settings in the BSB? In other words,what is the zero measurement?
+
+In Blue there is a way to save presets of the instrument. However, it is not possible to switch between these presets like the program change of of a midi instrument, nor is it likely that such a feature will be implemented any time soon.
+
+My solution, after the instrument is more or less ready to be used in the composition, is to set values in the BSB of the instrument so that I like what I hear with just running one note. This is my starting point. This instrument state can be saved as a preset and be giving a name and/or number, like start1.
  
-### Presets
-
-The Sound SoundObject is an Object where the idea of “one-shot” - a one-note-event - is well presented. For example, making a Sound SoundObject that ATS analyzes (the ATS Creator) a sample with certain fixed parameters only needs to be a “one-shot” action. Another Sound SoundObject, the ATS Player, can play back this ATS 
-analyzed sound but can only be in one way, in one event.??? If you want to hear more events simultaneously, you have to create/convert a “normal” ATS Player instrument.
-
-Where do you start once you have created an instrument? What is the zero measurement?
-In Blue there is a way to save presets of the instrument. However, it is not possible to switch between these presets like the program change of of a midi instrument, nor is it likely that such a feature will be implemeted.
-
-What I do, after the instrument is (more or less) ready to be used in the composition, is  to set values in the BSB of the instrument so that I like what I hear with just running one note. This instrument state can be saved as a preset and be giving a name and/or number. 
-Then, with a few ALs it is possible to mold some parameters of the note, but not more than 4 or 5 ALs on the instrument. More ALs than and I loose control as there would be too many options. Also, with too many ALs the SoundLayer would become too colorful to distinguish the separate ALs thus loosing their information and overview. 
+Then - working from the Score - with a few ALs it is possible to mold those parameters of the note, but not more than 4 or 5 ALs per instrument. More ALs and I loose control! Too many options going on!! Also, with so many ALs the SoundLayer would become too colorful to distinguish AL from another. The Object looses information and overview. 
 
 Samples in Partikkulary play nicely – how to play several notes at different heights to create a full texture? How to create a zero measurement?
 
