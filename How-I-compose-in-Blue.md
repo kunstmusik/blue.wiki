@@ -99,6 +99,8 @@ My solution, after the instrument is more or less ready to be used in the compos
  
 Then - working from the Score - with a few ALs it is possible to mold those parameters of the note, but not more than 4 or 5 ALs per instrument. More ALs and I loose control! Too many options going on!! Also, with so many ALs the SoundLayer would become too colorful to distinguish AL from another. The Object looses information and overview. 
 
-Samples in Partikkulary play nicely – how to play several notes at different heights to create a full texture? How to create a zero measurement?
+![ALs](http://members.home.nl/mag.knevel/Compose/ALs.png)
+
+-sounding examples of Partikkulary  – how to play several notes at different heights to create a full texture?**
 
 
