@@ -15,25 +15,28 @@ Exploring the sounds by manipulations turned out to be “just” the first phas
 Back to Blue. And what it adds to Csound.
 
 With Csound it is possible to run the same instrument as fractional instruments. Instrument 1 can have a lot of brothers and sisters that exist in fractional numbers, like 1.1, 1.2, 1.3…..
-This allows for the note events and parameters of the score to, in a way, lead their own life. This feature is often used to run the instrument with tied notes (http://csoundjournal.com/2005fall/tiedNotes.html): instrument 1.1 is at one moment tied but the same sounding instrument 1.2 is not.
+This allows for the note events and parameters of the score to, in a way, lead their own life. This feature is often used to run an instrument with tied notes as you can read in [an article on the subject](http://csoundjournal.com/2005fall/tiedNotes.html) from Steven Yi.
 
-But applying and changing an AL of this instrument 1, modifies this parameter for all the fractional instruments 1.1, 1.2 etc. alike. Fractional instruments are not that independent from one another. In fact, other than the tied notes option there is no real advantage in using fractional instruments. Also at the level of saving CPU cycles, there is no advantage. 
+But applying and changing an AL of this instrument 1 modifies this parameter for _all_ the fractional instruments 1.1, 1.2 etc. alike. Fractional instruments are _not_ that independent from one another. In fact, other than the tied notes option there is no real advantage in using fractional instruments. Also at the level of saving CPU cycles, there is no advantage in using fractional instruments over multiple copied ones. 
 
 The only way to have 2 of the same instruments but _totally_ independent from each other is to copy it and give it a new instrument number. 
 
 ### Set your priorities
 
-The ALs drawn on the TimeLine precede over any settings as done in the BSB GUI of the instrument.
-The list of priority is, from top to bottom:
+If you want to make use of the JmaskObject or the nGen score Generator, perhaps in combination with some Note Processors for variations on the theme, it is wise to give these score generators some pfield material to work on. ALs are a nice way to lay down a visual presentation of what will happen with some of the parameters of the instrument, alas it also limits the Score to 1 event: all score events will follow the value of the AL, thus “forcing” to Object to obtain just one event, or, if you like, the AL will do its thing for all of the same events for every note in the Object.
 
-1. an Automation Line
-2. a pfield
-3. a setting made in the GUI of the BSB
 
 Working in the BSB of an instrument, it happens that I try something out but am puzzled why I do not hear any change in sound. I have activated or deactivated something in the BSB but this switch does NOT seem to do anything...why??...no matter how many times I switch the switch - no audible difference! 
-5 minutes later I see in the Score that for this particular switch I have, at some point, created the according AL. This particular AL represents a value or values and this overrides the corresponding setting in the BSB.
+5 minutes later I see in the Score that for this particular switch I have, at some point, created the according AL and have drawn some AL points on it. This particular AL represents a value or values and this overrides the corresponding setting in the BSB.
 
-I was looking for yet another way to get some diversity inside Objects. An AL can be used to change a parameter of the instrument, but when the AL is drawn, it will influence this parameter for _all_ the note events at that moment. With some rework of the instrument however, it is possible to use the AL on a selection of these note events. The Object containing the note events gets -1 for a Pfield and that value can act as a switch between the AL (Pfield = -1) or the Pfield value in the Object. 
+The ALs drawn on the TimeLine precede over any settings as done in the BSB GUI of the instrument. But the Pfield in the Score Object is boss.
+The list of priority is:
+
+1. the pfield
+2. the Automation Line
+3. the setting made in the GUI of the BSB
+
+I was looking for yet another way to get some diversity between the note events inside the Objects. An AL can be used to change a parameter of the instrument, but when the AL is drawn, it will influence this parameter for _all_ the note events at that point in time. With some rework of the instrument however, it is possible to use the AL on a selection of these note events. The Object containing the note events gets -1 for a Pfield and that value can act as a switch between the AL (Pfield = -1) or the Pfield value in the Object. 
 
 If you want to be able to switch between ALs and the pfields from the score in Blue, here is a UDO (k_Pfield.udo) that should do the trick.
 
@@ -55,23 +58,34 @@ What it does:
 
 Here you can find an example blue file. The example shows how it switches between the AL or the score, on a per note event basis. I have chosen the value -1 as a pfield value in the score to be the switch value because i do not use this value a lot as a Pfield value, so it is pretty safe to use. But if you prefer another number, please change accordingly.
 
-As the AL works at k-rate, the Csound code should reflect this: `ipitch = p4` becomes `kpitch = p4` etc..
+As the AL works at k-rate, the Csound code should reflect this: `ipitch = p4` becomes `kpitch = p4` etc..The top of my Csound code in my instrument looks like this:
 
-Note: an Automation Line that replaces the Pfield (switch to -1) influences all values for what sound parameter that Pfield represents. The AL allows for variations inside the Object, while the Pfield are constant values.
+    kpitch      =   p4
+    kamplitude  =   p5
+    ienvelope   =   p6
+    ;============frequency input P4====================
+    kpitch k_Pfield  <Pfield_a>, <pitch>                               ; p4 = frequency
+    ;===============volume input P5=====================
+    kamplitude k_Pfield   <Pfield_b>, <amplitude>                      ; p5 = amplitude setting
+    ;====================================================
+
+And the Generic Score Object for this instrument:
+
+    ;        pitch amp env
+    i3  0  2  .6   .6   2
+    i3 0 1.5  2.5   -1   3
+    i3 0 1.5  -1   .5   3
+    i3 .1 1  1.4   .6   4 
+
+An Automation Line that replaces the Pfield (switch to -1) influences all values for what sound parameter that Pfield represents. The AL <amplitude> and the AL <pitch> in my example allows for variations inside the Object, while the Pfield are constant values.
 
 ![Pfields module](http://members.home.nl/mag.knevel/Compose/Pfields.png)
 _Optional Score Module_
-
-### When to use ALs and when pfields
-
-If you want to make use of the JmaskObject or the nGen score Generator, perhaps in combination with some Note Processors, it is wise to give these score generators some pfield material to work on. The ALs are a nice way to lay down a visual presentation of what will happen with some of the parameters of the instrument, it also limits the Score to 1 event. 
-All score events will follow the value of the AL, thus “forcing” to Object to obtain just one event.
-
-The Sound SoundObject is an Object where this idea of “one-shot” is well presented. Making a Sound SoundObject that ATS analyzes (the ATS Creator) with certain fixed parameters only has to be a “one-shot” action. Another Sound SoundObject, the ATS Player, can play back the ATS 
-analyzed sound but can only be in one way, in one event. If you want to hear more events simultaneously, you have to create/convert a “normal” ATS Player instrument.
-- AL works on all Objects of that instrument
  
 ### Presets
+
+The Sound SoundObject is an Object where the idea of “one-shot” - a one-note-event - is well presented. For example, making a Sound SoundObject that ATS analyzes (the ATS Creator) a sample with certain fixed parameters only needs to be a “one-shot” action. Another Sound SoundObject, the ATS Player, can play back this ATS 
+analyzed sound but can only be in one way, in one event.??? If you want to hear more events simultaneously, you have to create/convert a “normal” ATS Player instrument.
 
 Where do you start once you have created an instrument? What is the zero measurement?
 In Blue there is a way to save presets of the instrument. However, it is not possible to switch between these presets like the program change of of a midi instrument, nor is it likely that such a feature will be implemeted.
