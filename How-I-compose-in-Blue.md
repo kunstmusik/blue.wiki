@@ -37,15 +37,16 @@ I was looking for yet another way to get some diversity inside Objects. An AL ca
 
 If you want to be able to switch between ALs and the pfields from the score in Blue, here is a UDO (k_Pfield.udo) that should do the trick.
 
-`      opcode k_Pfield,k,ik`
-`ipfield, kvalue  xin                        ; choose pfield & value`
-`if (p(ipfield) == -1) then                  ; -1 is the switch number`
-    `kfield    =   kvalue                    ; if -1 then follow the values of the Automation Line`
-`else                            ``
-    `kfield =  p(ipfield)                    ; if any other value than -1, take the value from the pfield in the score`
-`endif`
-`xout    kfield`
-       `endop`
+          opcode k_Pfield,k,ik
+    
+    ipfield, kvalue  xin                        ; choose pfield & value
+    if (p(ipfield) == -1) then                  ; -1 is the switch number
+        kfield    =   kvalue                    ; if -1 then follow the values of the Automation Line
+    else                            
+        kfield =  p(ipfield)                    ; if any other value than -1, take value pfield in the score
+    endif
+    xout    kfield
+           endop
 
 What it does: 
 - the first input 'i' decides to what Pfield number from the score you want to assign the AL or score event value. 
