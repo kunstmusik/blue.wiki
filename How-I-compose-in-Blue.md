@@ -1,3 +1,8 @@
+- csound/blue is NOT like playing a guitar
+- what does make blue/csound unique? Why my choice for blue/csound? Why not a regular DAW?
+- my limits with regular DAWs
+
+
 ### Life is full of choices
 
 In the Blue program several options are present for transforming note events in the Objects of the Score. Note Processors can transform parameters (Pfields) of an Object, applying Jmask and other score generators are at your fingertips.
@@ -5,7 +10,8 @@ In the Blue program several options are present for transforming note events in 
 The option to create and use Automation Lines (ALs) is a unique feature to Blue in that respect. It is not evident to copy this behavior using the Csound program alone. The ALs reminds me of the midi Controller lines of a sequencer like Cubase or Pro Tools. 
 
 The Blue Synth Builder (BSB) gives the Csound-coded instrument a VST-like look, and every knob or slider produces an Automation Line (AL); an AL can be drawn, breakpoints can be set and copied/pasted or moved and deleted, a process just like the one in the DAW I was used to.
-Mayor difference: the ALs can not be midified or controlled by OSC.
+But there is a difference: the ALs in Blue can not be midified or controlled by OSC.
+
 I have found it in my earlier compositional work to be nice to be able to control the  midi Controller lines in realtime using a hardware MidiController: a big box with a lot of knobs. The DAW records the changes of the knobs. It was an easy and intuitive way to “play around” with the timbre of the sound. A nice way to get to know the sound and make it your friend.
 But always, after having gotten acquainted with the sound, I just got back to editing controller values by hand. 
 Exploring the sounds by manipulations turned out to be “just” the first phase of building a composition. 
