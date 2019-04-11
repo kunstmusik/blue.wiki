@@ -1,7 +1,17 @@
-- csound/blue is NOT like playing a guitar
-- what does make blue/csound unique? Why my choice for blue/csound? Why not a regular DAW? Why not create VST with Cabbage?
-- my limits with regular DAWs and the limits of Blue
+For years I’ve made music using tape recorders, in particular using tape loops. A tape loop is a piece of recording tape of about 20 cm, glued and attached to itself so it becomes an “endless” loop. Short sounds could be recorded on this tape loop, and in different tape speeds. We played this tape for about 10 minutes – not longer because of the wear and the sound degradation and then planned our musical strategy.
 
+Concentrating and hallucinating on this short collection of sounds we often found that, in fact, the _total_ composition was already “hidden” in those repeating few seconds. Now it was a matter of extracting the complete composition from this dense structure and creating a composition of, let’s say, 3 or 10 minutes. We found that there were 2 main possibilities: either it would become a Dance (rythmic piece) or an Atmosphere (allowing for longer, evolving structures). 
+
+Later, using the AtariST and midi, we missed the exploration adventure of the sound, as all midi sounds were ready-mades. And the midi controller data were not able to mold the sound in a satisfactory way: midi has its limits and made for musicians who want to make songs! We, on the other hand, were looking for a sound structure, with a Start and an End and a Middle section; the composition that takes you by the hand and takes you places!
+
+Later some more, the computer allowed treatment of samples and own recorded material. If you were lucky and after defragmenting the harddrive several times we could actually run 4 recorded sounds at the same time in parallel!! Running realtime effects with them were too much for the CPU.
+
+Also, in Cubase, we found ourselves copying and pasting the same sample of sounds, just like we did on the tape recorder! It was difficult to NOT put in a drum line and get it over with...how to get back to the creative process? So, here, again, we found new limits...it felt like we ourselves were the limits.
+
+Looking for freedom I found Csound. Instrument and effect, the score - they are all influencing each other all the time. When I thought I had a decent Csound instrument, it was the effect that made it necessary to re-modelled this instrument all over again. So I had to rework the instrument again and then the effect. Also the note events; a higher sounding note can have an entire different impact than the same sound in the mid region or lower region. A second instrument that is interesting in conjunction with the first requires re-modelling once again this first instrument and effect. One sound is great, but like in human relations, the composition (= soundsstructures in time) needs a partner or a rival sound in order to get alive, evolving and interesting.
+
+This is where Blue comes in, as it is an integrated program; I can go back and forth between Instrument and Effects and Score. I use the Jmask Object to quickly find out what kind of timbres are hidden in the instrument/effects. Still possible to quickly tweak or rewrite instruments etc.!
+The PianoRoll Object is mostly set to a scale division of 48 notes per octave, so small changing timbres can be made by just moving up or down the note a 1/48st step.
 
 ### Life is full of choices
 
