@@ -1,6 +1,6 @@
 - csound/blue is NOT like playing a guitar
-- what does make blue/csound unique? Why my choice for blue/csound? Why not a regular DAW?
-- my limits with regular DAWs
+- what does make blue/csound unique? Why my choice for blue/csound? Why not a regular DAW? Why not create VST with Cabbage?
+- my limits with regular DAWs and the limits of Blue
 
 
 ### Life is full of choices
