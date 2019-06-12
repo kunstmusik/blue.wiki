@@ -1,8 +1,8 @@
 _Author: Menno Knevel_
 
-Blue has some excellent ways to generate scores by the incorporation of scripts (python, Clojure, Lisp) and Jmask, nGen, NoteProcessors and AthenaCL. More information on this subject can be found [here](https://github.com/kunstmusik/blue/wiki/CAACs-in-Blue). Using some of these scripts permit to give it a seed value, so that the user can give some direction in his/her choice as to the score pattern generated; setting the seed to a certain number assures that every time the events are generated, the pattern will sound the same way. The seed gives the user the Power Of Choice – it is not dependent on the moods of the machine...
+Blue has some excellent ways to generate scores by using of scripts (python, Clojure, Lisp) as well as Score Generators like Jmask, nGen, NoteProcessors and AthenaCL. More information on this subject can be found [here](https://github.com/kunstmusik/blue/wiki/CAACs-in-Blue). Using some of these scripts permit to give it a seed value, so that the user can give some direction in his/her choice as to the score pattern generated; setting the seed to a certain number assures that every time the events are generated, the pattern will sound the same. The seed gives the user the Power Of Choice – it is not dependent on the moods of the machine...
 
-There is yet another way to generate scores, that seems random, but in fact is not: scan an image and convert it to sound. The sounding result will depend on the image. In fact it is a stable entity, but the user still has ways to influence the final outcome by changing some of the parameters of the resulting sound. You could in fact see the image as a seed: you don't know yet how an image is going to sound, but it will sound that way every time unless you change something in the image or tweak the parameters of the sound generators. 
+There is yet another way to generate scores, that seems random, but in fact is not: scan an image and convert it to sound. The sounding result will depend on the image. In fact it is a stable entity, but the user still has ways to influence the final outcome by changing the many parameters of the sounding result. Clearly the this image scanning instrument 'follows' the patterns and colors as can be seen in the image, but frequency range, at what starting/ending point it will scan, turned upside down or rotated, and several more parameters can be tweaked.
  
 I have uploaded in BlueShare an instrument called ImagePlayer. It uses the image opcodes created by Cesare Marilungo. In the manual, have a look at http://csound.github.io/docs/manual/ImageopcodesTop.html.
 
@@ -10,32 +10,41 @@ I have uploaded in BlueShare an instrument called ImagePlayer. It uses the image
 
 Good questions. I'll tell you:
 * it scans an image – PNG format only
-* scans the image from left to right (X- axis) and from top to bottom (Y- axis). But can be changed to move in the opposite direction.
-* the higher part of the image corresponds to the lower frequencies, the bottom to the higher frequencies. Or the other way around. 
+* scans the image from left to right (X- axis) and from top to bottom (Y- axis). But can be changed to move in the opposite direction. Or rotated.
+* the lower part of the image corresponds to the lower frequencies, the higher part to the higher frequencies. Or the other way around if you want to scan it upside down. 
 * it looks for the RGB information in the image. That means Red, Green, Blue. White, for example, contains all the 3 basic colors.
 * the intensity of the red, green or blue pixel is converted to a value between 0 and 1
 * the color white (all the 3 basic colors summed), will produce 1 + 1 + 1 respectively
 * the sound generator uses 'adsynt2', which, according to the manual, 'performs additive synthesis with an arbitrary number of partials -not necessarily harmonic- with interpolation.'
-* basic frequency can be set on the fly
+* basic frequency can be set.
 * X axis is the time scale. Begin and end of the image to scan can be set
 * Y axis is for limiting the screening of the Y axis of the image, so in a way controls the higher frequencies of the image
 * very high frequencies may be produced. This will create [aliasing](https://en.wikipedia.org/wiki/Aliasing) and may be desirable. If not, there is a switch for turning on the anti-aliasing filter and adjust the higher part of the frequencies to your liking.
 
-![imageplayer3](http://members.home.nl/mag.knevel/ImagePlayer/ImagePlayer3.png)
+![imageplayer3.1](http://members.home.nl/mag.knevel/ImagePlayer/ImagePlayer31.png)
 
 
 The ImagePlayer has sliders that can narrow down the width of the image so that it plays only a part of it. Or, when the start and end time is reversed, it will screen the image from right to left instead of from left to right. The XY controllers have influence on the range of frequencies as well as the part of the image to scan. Further, the amount of each of the 3 colors of the RGB's amplitude can be regulated at k-time. The 'range depth' slider widens or shrinks the range of the lower and higher frequencies, while you can set 'base frequency' to position the lowest frequency.
 
-Unlike more familiar instruments that have VCO, VCF and VCA etc., this is an instrument to experiment with in order to understand what is happening.
+Unlike more familiar instruments that have Oscillator, Filter and Amplifier etc., this surely is an instrument to experiment with.
+
+There is also a Sound SoundObject version available from BlueShare, as i can image that this instrument is a typical one-shot instrument. The advantage of the SSO is that several SSOs can be put on the Timeline, each with its own image. The picture below shows this SSO and the image it scans.
+![SSO](http://members.home.nl/mag.knevel/ImagePlayer/SSO_ImagePlayer.png)
+
+The Sound SoundObject , like all Sound SoundObjects, passes the mixer through the SubChannel. This means:
+1. a name entry must be given  in the box SubChannel:
+2. create a subchannel 
+3. rename this Subchannel to name given in the box SubChannel:
+4. apply effects (if needed) 
 
 # Paint!
 
-Instead of using existing images you can design your future sound with a third party program. GIMP is well-known and took me some time to get acqainted with. Something lighter and easier to use for drawing and painting is (on Linux!) XPaint, Pinta or Gnome Paint. I started my experiments with Xpaint; it has a cool tool called 'spray' that allows to spray clouds of colors that will later, when scanned by the ImagePlayer, become clusters of tiny sounds. The paintbrush of XPaint has features like Radius and Density and it is fun to experiment with these settings. Xpaint is an old program – some 20 years old – and it looks and feels antique, but the features of the program largely compensate for this :)
+Instead of using existing images you can design your future sound with a third party program. GIMP is well-known and took me some time to get acquainted with. Something lighter and easier to use for drawing and painting is (on Linux!) XPaint, Pinta or Gnome Paint. I started my experiments with Xpaint; it has a cool tool called 'spray' that allows to spray clouds of colors that will later, when scanned by the ImagePlayer, become clusters of tiny sounds. The paintbrush of XPaint has features like Radius and Density and it is fun to experiment with these settings. Xpaint is an old program – some 20 years old – and it looks and feels antique, but the features of the program largely compensate for this :)
 
 ![Xpaint](http://members.home.nl/mag.knevel/ImagePlayer/XPaint.png)
 
 The painted PNG above can sound like this:
-[imagesound_mono.ogg](http://members.home.nl/mag.knevel/ImagePlayer/imagesound_mono.ogg) and in stereo that would be [imagesound_stereo.ogg](http://members.home.nl/mag.knevel/ImagePlayer/imagesound_stereo.ogg), depending on some settings and adsynt's base frequency.Perhaps not the prettiest sound you have ever heard, but it shows the sounds of different paint brushes.
+[imagesound_mono.ogg](http://members.home.nl/mag.knevel/ImagePlayer/imagesound_mono.ogg) and in stereo that would be [imagesound_stereo.ogg](http://members.home.nl/mag.knevel/ImagePlayer/imagesound_stereo.ogg), depending on some settings and adsynt's base frequency. Perhaps not the prettiest sound you have ever heard, but it shows the sounds of different paint brushes.
 
 If you want to start from scratch and need an empty canvas it is good to know that you must start on a BLACK canvas.  Black is the color that produces only silence, so this is your “white paper”. 
 Here is how to create a black canvas in GIMP. 
@@ -80,4 +89,4 @@ To end this chapter of the article, some words from Bob Ross: “Happy painting!
 1. it seems feasible that, at some point, jpeg and tiff images can be imported and scanned. On most computers these libraries are already there but it takes an enthusiast developer to implement the code.
 2. the image that is being scanned could be shown in the ImagePlayer instrument once all the JavaFX are implemented in Blue.
 
-_Blue version 2.7.3, updated decembre 2017_
+_Blue version 2.7.4, updated Juin 2019_
