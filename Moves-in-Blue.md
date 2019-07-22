@@ -76,7 +76,7 @@ _AL = Automation Line, AL point = the point on the Automation Line_
     <td>Ctr+LeftClick on AL point</td>
     <td>Move AL point up and down on same X-axis position OR Move AL point to left of right on same Y-axis position</td>
   </tr>
-    <td>To create marquee (= selection window), Shift+drag with mouse</td>
+    <td>To create marquee (= selection window), SHIFT+drag with mouse</td>
     <td>Marquee selects one or more adjacent AL points. All AL points in it can be moved to left or right</td>
   </tr>
   <tr>
@@ -119,6 +119,10 @@ _AL = Automation Line, AL point = the point on the Automation Line_
   </tr>
   <tr>
     <td>LeftClick+drag with mouse</td>
+    <td>The marquee selects AL points inside marquee</td>
+  </tr>
+  <tr>
+    <td>LeftClick+SHIFT+drag with mouse</td>
     <td>The marquee selects everything that is inside: AL points + Objects</td>
   </tr>
   <tr>
@@ -143,4 +147,4 @@ Some remarks on the marquee selecting ALL ALs on top of an Object: if you want *
 
 A thing to note is that there is no Undo functionality!
 
-_date: July 2018, Blue version: 2.7.4dev_
+_date: July 2019, Blue version: 2.7.4_
