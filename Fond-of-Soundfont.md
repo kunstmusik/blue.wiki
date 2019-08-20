@@ -13,7 +13,7 @@ A brief explanaition of the SF system is in order. Simply said, there are 3 part
 
 Programs like Polyphone, Swami, SynthFont or Viena are freely available and show what samples are stacked in what key and show their velocity ranges. Blue has a SoundFont Viewer built-in, but sometimes you need more detailed information when working with Soundfonts in Blue.
 
-![SF](http://members.home.nl/mag.knevel/SoundFont/SoundFontViewer.png)
+![SFsmall](http://members.home.nl/mag.knevel/SoundFont/SoundFontViewer_small.png)
 _The Soundfont Viewer in Blue shows the name, bank and preset number_ 
 
 In Csound, there are opcodes like sfinstr that use level 2), but the 3 SF players I present all use level 3), so the last and most complete stage. Personnaly i do not see any advantage in a special Sfinstrument player.
