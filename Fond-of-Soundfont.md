@@ -26,16 +26,18 @@ In Csound, there are opcodes like sfinstr that use level 2), but the 3 SF player
 Fluidly is based on the Fluid opcodes, that in turn are based on Fluidsynth (http://www.fluidsynth.org/) from Peter Hanappé. It’s a wrapper for Fluidsynth, and the Csound approach was to cut it up into a dozen opcodes.  Making the Fluid opcodes available for Csound is done by Michael Gogins and Steven Yi.
 
 + plays SFs as the creator of this particular SF intended; the loop points, reverb and chorus and all modulators as they are set by the creator of the SF
-+ some of the modulators can be accessed by controllers. These controllers have the structure of the official Midi Controllers (https://github.com/FluidSynth/fluidsynth/wiki/UserManual) as found in hardware and software synthsizers. But the Fluidsynth list of available controllers is limited; for example, controllers for the cutoff filter and its resonance (CC74 and CC71) are not implemented.  In Fluidly, these options have been added ‘the Csound way’...
++ some of the modulators can be accessed by controllers. These controllers have the structure of the official Midi Controllers system (https://github.com/FluidSynth/fluidsynth/wiki/UserManual) as found in all hardware and software synthesizers. But the Fluidsynth list of available controllers is somewhat limited; for example, controllers for the cutoff filter and its resonance (CC74 and CC71) are not implemented.  In Fluidly, these options have been added ‘the Csound way’...
 + artistcal intention of the Fluid opcodes is a musical approach is the Western chromatic scale (12TET). So Fluidly expects midi note numbers and velocity values (0 - 127)
 + so using the PianoRoll with scale 12TET seems logical. Choose the MIDI option in Properties → Pch Generation.
 + other Score Objects like Jmask or Generic Score can of course be used instead; a generated note with midi key number 60.386451 will automatically be rounded to the whole note. Same goes for the velocity.
-+ Fluidly has expression and filter options on a per note basis. This allows for Tremolo and rapid filter movements inside each note
++ Fluidly has filter options on a per note basis. This allows for rapid filter movements inside each note
 + Vibrato, Pitch Bend and other paramaters can be set
++ the expression can be used but is global
 + an optional ADSR, can be used for setting Attack, Decay, Sustain and Release with Automation Lines
 
 ![SFtest1](http://members.home.nl/mag.knevel/SoundFont/FluidlyTEST.png)
 
+A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
 
 ***
 
@@ -54,12 +56,11 @@ Sfplayer is also based on de presets van de SF systeem, but there is no access t
 ***
 **Sflooper**
 
-Sflooper is a cross between the opcodes sfplay and flooper2. The loop system is like one of flooper2. Loop start and loop end can be adjusted freely, as can be the crossfade of the two. This Blue instrument is the abstract one, based on SF. The loop points can be changed at k rate, and suddenly the piano does not sound like a piano anymore….
-
-_Sounding example_
+Sflooper is a cross between the opcodes sfplay and flooper2. The loop system is like that of the flooper2 opcode. Loop start and loop end can be adjusted and changed freely, as can be the crossfade time. This Blue instrument is the abstract one based on SF. The loop points can be changed at k rate, and suddenly the piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
 
 + Sflooper uses nothing of the options as layed down in the SF preset.  Looping points must be set manually. Reverb, AM or whatever effect can be added in the Mixer of Blue 
 + the user can and must set the looping points and the crossfade time. A good crossfade is one where it is impossible to hear a click when the end of the loop jumps bak to the start of the loop. But, if you happen to think of the click as a nice artistic addition, go ahead…
++ pitch bend envelope, amplitude envelope and filter envelope are on a per note basis
 
 ![SFtest3](http://members.home.nl/mag.knevel/SoundFont/SF_XlooperTEST.png)
 
