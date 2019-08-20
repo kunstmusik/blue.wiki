@@ -37,8 +37,6 @@ Fluidly is based on the Fluid opcodes, that in turn are based on Fluidsynth (htt
 
 ![SFtest1](http://members.home.nl/mag.knevel/SoundFont/FluidlyTEST.png)
 
-A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
-
 ***
 
 **Sfplayer**
@@ -52,6 +50,7 @@ Sfplayer is also based on de presets van de SF systeem, but there is no access t
 
 ![SFtest2](http://members.home.nl/mag.knevel/SoundFont/SFplayerTEST.png)
 
+A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
 
 ***
 **Sflooper**
