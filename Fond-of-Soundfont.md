@@ -80,4 +80,4 @@ A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.k
 
 + It is the Preset level that is normally the level exposed to the user. The SF Instrument goes one level deeper than the Preset level, ie. the Instrument level.
   
-![SFinstrTEST](http://members.home.nl/mag.knevel/SoundFont/SFinstrTEST.png)
+![SFinstrTEST](http://members.home.nl/mag.knevel/SoundFont/SFinstrTEST2.png)
