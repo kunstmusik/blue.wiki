@@ -1,8 +1,11 @@
 _Author: Menno Knevel_
 
-At first, I wasn’t very impressed with the idea of using Soundfonts. Why Soundfonts that were just a poor imitation for the real instruments – they sound clumsy, just not good enough. But I have changed my mind; now i see the Soundfont as raw material, timbres that can be extended with effects like Amplitude Modulation, Distortion etc.. The 2 Blue instruments Sfplayer and Sflooper for example allow the usage of microtuning scales; not only different kinds of musical scales can be set in Blue, but microtuning sparks ideas like clouds of sounds around a center frequency. And, when using the bigger Soundfonts, bigger than 10 Mb, there is enough variation in the sound to always provide this acoustic feeling. Just the feeling you get with sounds created by Physical Modelling. And there are so many free and big Soundfonts to be found on the internet...
+At first, I wasn’t very impressed with the idea of using Soundfonts. Why should i bother with Soundfonts? They are just a poor imitation for the real instruments – they sound clumsy, they are just not good enough. But I have changed my mind; now i see the Soundfont as raw material, as timbres that can be extended with effects like Amplitude Modulation, Distortion etc.. The Blue instruments Sfplayer and Sflooper for example allow the usage of microtuned scales. All kinds of musical scales can be set in Blue using the Scala library. Microtuning sparks new ideas like clouds of sounds. Or having 48 notes in an octave. And, when using the bigger Soundfonts, the ones bigger than 10 Mb, there is enough variation in the sound to always provide this acoustic feeling. It reminds me of the sounds you get with sounds created by Physical Modelling. And there are so many free and big Soundfonts to be found on the internet...
 
-For Blue, I have created 3 Soundfont players, each with their own purpose- each one has its own strength and limitations.
+![48](http://members.home.nl/mag.knevel/SoundFont/48notes.png)
+_48 notes in an octave_
+
+BlueShare now contains 4 Soundfont players, each with their own purpose- each one has its own strength and limitations.
 
 A brief explanaition of the SF system is in order. Simply said, there are 3 parts that are stacked upon each other. From first fase to the last fase:
 1. collection of samples – the very basis
@@ -20,9 +23,15 @@ In Csound, there are opcodes like sfinstr that use level 2), but the 3 SF player
 1. Fluidly is a wrapper for [Fluidsynth](http://www.fluidsynth.org/) from Peter Hanappé, and the Csound approach was to cut it up into a dozen opcodes. Artistcal intention of Fluidsynth/the Fluid opcodes is a musical approach is the Western chromatic scale (12TET). It's there for playing the piano and cello, and 'imitate' the real instruments. Fluidsynth loads instruments for playing using a sequencer (DAW). 
 2. SFplayer has a more creative approach. Microtuning is its strenght, allowing the user to think in terms of 'timbre' instead of 'real instruments'. 
 3. Sflooper is a cross between the opcodes sfplay and flooper2. The loop points can be changed at k rate. This instrument is the most abstact one of the Blue Soundfont Club; it uses the samples of the Soundfont, but the rest is up to the user
+4. SFinstr does not use the preset, but goes one level down in the SF system: the Instrument. Listing the contents shows the difference between the Preset and the Instrument:
+* Instrument list of "AltoSax (3 Layers) .SF2"
+  0) Alto Sax - ff       
+  1) Alto Sax - mf       
+  2) Alto Sax - pp  
+* Preset list of "AltoSax (3 Layers) .SF2"
+  0) Alto sax - 3 Layers 	prog:0   bank:0
 
-Personnaly i do not see any advantage in a special Sfinstrument player.
-
+This means that the Preset produces the sound of one of the Layers, depending on how fast you push the midi keyboard. Velocity 0-60 = Alto Sax - ff, 61-95 = Alto Sax - mf, 96-127 = Alto Sax - pp. SFinstr lets you choose for example, 0) Alto Sax - ff, with the full velocity range of 0-127.
 
 ***
 
@@ -65,3 +74,10 @@ A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.k
 
 ![SFtest3](http://members.home.nl/mag.knevel/SoundFont/SF_XlooperTEST.png)
 
+***
+
+**SFinstr**
+
++ It is the Preset level that is normally the level exposed to the user. The SF Instrument goes one level deeper than the Preset level, ie. the Instrument level.
+  
+![SFinstrTEST](http://members.home.nl/mag.knevel/SoundFont/SFinstrTEST.png)
