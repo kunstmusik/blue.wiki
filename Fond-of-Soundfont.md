@@ -23,28 +23,22 @@ In Csound, there are opcodes like sfinstr that use level 2), but the 3 SF player
 1. Fluidly is a wrapper for [Fluidsynth](http://www.fluidsynth.org/) from Peter Hanappé, and the Csound approach was to cut it up into a dozen opcodes. Artistcal intention of Fluidsynth/the Fluid opcodes is a musical approach is the Western chromatic scale (12TET). It's there for playing the piano and cello, and 'imitate' the real instruments. Fluidsynth loads instruments for playing using a sequencer (DAW). 
 2. SFplayer has a more creative approach. Microtuning is its strenght, allowing the user to think in terms of 'timbre' instead of 'real instruments'. 
 3. Sflooper is a cross between the opcodes sfplay and flooper2. The loop points can be changed at k rate. This instrument is the most abstact one of the Blue Soundfont Club; it uses the samples of the Soundfont, but the rest is up to the user
-4. SFinstr does not use the preset, but goes one level down in the SF system: the Instrument. Listing the contents shows the difference between the Preset and the Instrument:
-* Instrument list of "AltoSax (3 Layers) .SF2"
-  0) Alto Sax - ff       
-  1) Alto Sax - mf       
-  2) Alto Sax - pp  
-* Preset list of "AltoSax (3 Layers) .SF2"
-  0) Alto sax - 3 Layers 	prog:0   bank:0
-
-This means that the Preset produces the sound of one of the Layers, depending on how fast you push the midi keyboard. Velocity 0-60 = Alto Sax - ff, 61-95 = Alto Sax - mf, 96-127 = Alto Sax - pp. SFinstr lets you choose for example, 0) Alto Sax - ff, with the full velocity range of 0-127.
+4. SFinstr does not use the preset, but goes one level down in the SF system
 
 ***
 
 **Fluidly**
 
++ supports sf2 and sf3 soundfonts. Note: it takes a while for the sf3 file to unpack and start playing
 + Fluidly expects midi note numbers and velocity values (0 - 127)
-+ plays SFs as the creator of this particular SF intended; the loop points, reverb and chorus and all modulators  are as set by the creator of the SF
++ renders only one Preset per Fluidly
++ plays SFs as the creator of this particular SF intended to; loop points, reverb and chorus and all modulators  are as already set by the creator of the SF
 + **All modulators are global**. Some of the modulators can be accessed by controllers. These controllers have the structure of the official Midi Controllers system (https://github.com/FluidSynth/fluidsynth/wiki/UserManual) as found in all hardware and software synthesizers. Moving a controller influences ALL notes playing at that point in time
 + the Fluidsynth list of available controllers is somewhat limited; for example, controllers for the cutoff filter and its resonance (CC74 and CC71) are not implemented.  In Fluidly, these options have been added ‘the Csound way’...
 + artistcal intention of the Fluid opcodes is a musical approach is the Western chromatic scale (12TET).
-+ so using the PianoRoll with scale 12TET seems logical. Choose the MIDI option in Properties → Pch Generation.
++ so using the PianoRoll with scale 12TET seems logical. Choose in Properties → Pch Generation → MIDI.
 + other Score Objects like Jmask or Generic Score can of course be used instead; a generated note with midi key number 60.386451 will automatically be rounded to the whole note. Same goes for the velocity.
-+ Expression, Vibrato, Pitch Bend and other parameters can be set
++ Expression, Vibrato, Pitch Bend and other parameters can be set globally
 
 ![SFtest1](http://members.home.nl/mag.knevel/SoundFont/FluidlyTEST.png)
 
@@ -52,9 +46,10 @@ This means that the Preset produces the sound of one of the Layers, depending on
 
 **Sfplayer**
 
++ sf2 SF only
 + no access to the reverb, chorus or any other of the modulators (like expression, portamento etc.) 
 + microtuning, using the scales that can be set in the PianoRoll. The Pitch Generation in Properties must be set to Frequency. Making clusters or clouds can be generated with JMask
-+ the whole note is the basis of the sample that is played. Frequncies generated that are not part of the ‘normal’ 12 notes in an octave system (12TET) are derived from this whole note + pitching by multiplication. An example is the Scala scale for a 24 notes in an octave and anohter for 48 notes in an octave, but you can use or design your own Scala scales (http://www.huygens-fokker.org/scala/)
++ the whole note is the basis of the sample being played. Generated frequencies that are not part of the ‘normal’ 12 notes in an octave system (12TET) are derived from this whole note. Then the pitches are modified by multiplication. An example is the Scala scale for a 24 notes in an octave and another for 48 notes in an octave, but you can design your own Scala scales (http://www.huygens-fokker.org/scala/)
 + Sfplayer uses the looping points as programmed by the creator of the SF, but reverb or whatever effect must be added in the Mixer of Blue
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis. 
 
@@ -65,11 +60,11 @@ A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.k
 ***
 **Sflooper**
 
-
-+ Sflooper is a cross between the opcodes sfplay and flooper2. Loop start and loop end can be adjusted and changed freely, as can be the crossfade time. The loop points can be changed at k rate, and suddenly the piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
-+ Sflooper uses nothing of the modulation options as layed down in the SF preset. Looping points must be set manually. Reverb, AM or whatever effect can be added in the Mixer of Blue 
++ sf2 SF only
++ Sflooper is a cross between the opcodes sfplay and flooper2. Loop start and loop end can be adjusted and changed freely, as can the crossfade time. The loop points are adjustable at k rate, and suddenly a piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
++ Sflooper uses nothing of the modulation options as layed down in the SF Preset. Looping points must be set manually. Reverb, AM or whatever effect can be added in the Mixer of Blue 
 + microtuning, using the scales that can be set in the PianoRoll. The Pitch Generation in Properties must be set to Frequency.
-+ the user can and must set the looping points and the crossfade time. A good crossfade is one where it is impossible to hear a click when the end of the loop jumps bak to the start of the loop. But, if you happen to think of the click as a nice artistic addition, go ahead…
++ the user can and must set the looping points and crossfade time. A good crossfade is one where it is impossible to hear a click when the end of the loop jumps bak to the start of the loop. But, if you happen to think of the click as a nice artistic addition, go ahead…
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis
 
 ![SFtest3](http://members.home.nl/mag.knevel/SoundFont/SF_XlooperTEST.png)
@@ -78,6 +73,22 @@ A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.k
 
 **SFinstr**
 
-+ It is the Preset level that is normally the level exposed to the user. The SF Instrument goes one level deeper than the Preset level, ie. the Instrument level.
++ sf2 SF only
++ It is the Preset level (= top level) that is exposed to the user. With the SF Instrument this is different: it goes one level deeper than the Preset level, ie. the Instrument level.
+
+ Listing the contents shows the differences between the Preset and the Instrument. An example:
+> Instrument list of "AltoSax (3 Layers) .SF2"
+>
+>   0) Alto Sax - ff       
+>   1) Alto Sax - mf       
+>   2) Alto Sax - pp  
+
+While the Preset shows the 3 Layers as one instrument:
+>  Preset list of "AltoSax (3 Layers) .SF2"
+>
+>   0) Alto sax - 3 Layers 	prog:0   bank:0
+
+This means that the Preset produces the sound of one of these Layers depending on how fast you push the midi keyboard, what the value of the velocity is. Velocity value range 0-60 = Alto Sax - ff, range 61-95 = Alto Sax - mf, and range 96-127 = Alto Sax - pp. SFinstr lets you choose for example, 0) Alto Sax - ff, giving you the full velocity range of 0-127 instead of only 0-60.
++ pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis
   
 ![SFinstrTEST](http://members.home.nl/mag.knevel/SoundFont/SFinstrTEST2.png)
