@@ -2,9 +2,6 @@ _Author: Menno Knevel_
 
 At first, I wasn’t very impressed with the idea of using Soundfonts. Why should i bother with Soundfonts? They are just a poor imitation for the real instruments – they sound clumsy, they are just not good enough. But I have changed my mind; now i see the Soundfont as raw material, as timbres that can be extended with effects like Amplitude Modulation, Distortion etc.. The Blue instruments Sfplayer and Sflooper for example allow the usage of microtuned scales. All kinds of musical scales can be set in Blue using the Scala library. Microtuning sparks new ideas like clouds of sounds. Or having 48 notes in an octave. And, when using the bigger Soundfonts, the ones bigger than 10 Mb, there is enough variation in the sound to always provide this acoustic feeling. It reminds me of the sounds you get with sounds created by Physical Modelling. And there are so many free and big Soundfonts to be found on the internet...
 
-![48](http://members.home.nl/mag.knevel/SoundFont/48notes.png)
-_48 notes in an octave_
-
 BlueShare now contains 4 Soundfont players, each with their own purpose- each one has its own strength and limitations.
 
 A brief explanaition of the SF system is in order. Simply said, there are 3 parts that are stacked upon each other. From first fase to the last fase:
@@ -50,6 +47,9 @@ In Csound, there are opcodes like sfinstr that use level 2), but the 3 SF player
 + no access to the reverb, chorus or any other of the modulators (like expression, portamento etc.) 
 + microtuning, using the scales that can be set in the PianoRoll. The Pitch Generation in Properties must be set to Frequency. Making clusters or clouds can be generated with JMask
 + the whole note is the basis of the sample being played. Generated frequencies that are not part of the ‘normal’ 12 notes in an octave system (12TET) are derived from this whole note. Then the pitches are modified by multiplication. An example is the Scala scale for a 24 notes in an octave and another for 48 notes in an octave, but you can design your own Scala scales (http://www.huygens-fokker.org/scala/)
+
+![48](http://members.home.nl/mag.knevel/SoundFont/48notes.png)
+_48 notes in an octave_
 + Sfplayer uses the looping points as programmed by the creator of the SF, but reverb or whatever effect must be added in the Mixer of Blue
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis. 
 
