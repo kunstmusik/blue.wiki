@@ -74,9 +74,9 @@ A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.k
 **SFinstr**
 
 + sf2 SF only
-+ It is the Preset level (= top level) that is exposed to the user. With the SF Instrument this is different: it goes one level deeper than the Preset level, ie. the Instrument level.
++ Normally only the Preset level (= top level) is exposed to the user. With the SF Instrument this is different: it goes one level deeper than the Preset level, it uses the Instrument level.
 
- Listing the contents shows the differences between the Preset and the Instrument. An example:
+ Listing the contents of the Preset and the Instrument shows the differences. An example:
 > Instrument list of "AltoSax (3 Layers) .SF2"
 >
 >   0) Alto Sax - ff       
@@ -88,7 +88,7 @@ While the Preset shows the 3 Layers as one instrument:
 >
 >   0) Alto sax - 3 Layers 	prog:0   bank:0
 
-This means that the Preset produces the sound of one of these Layers depending on how fast you push the midi keyboard, what the value of the velocity is. Velocity value range 0-60 = Alto Sax - ff, range 61-95 = Alto Sax - mf, and range 96-127 = Alto Sax - pp. SFinstr lets you choose for example, 0) Alto Sax - ff, giving you the full velocity range of 0-127 instead of only 0-60.
+This means that the Preset produces the sound of one of these Layers depending on how fast you push the midi keyboard,ie. what the value of the velocity is. Velocity value range 0-60 = Alto Sax - pp, range 61-95 = Alto Sax - mf, and range 96-127 = Alto Sax - ff. SFinstr lets you choose for example, 0) Alto Sax - ff, giving you the full velocity range of 0-127 instead of only 0-60.
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis
   
 ![SFinstrTEST](http://members.home.nl/mag.knevel/SoundFont/SFinstrTEST2.png)
