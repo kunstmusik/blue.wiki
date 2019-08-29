@@ -69,6 +69,8 @@ A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.k
 
 ![SFtest3](http://members.home.nl/mag.knevel/SoundFont/SF_XlooperTEST.png)
 
+Here is some [crazy blues](http://members.home.nl/mag.knevel/SoundFont/SFloop.ogg) that shows SFloop in action.
+
 ***
 
 **SFinstr**
