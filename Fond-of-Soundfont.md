@@ -64,7 +64,7 @@ A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.k
 ## SFXloop
 
 + sf2 SF only
-+ SFXloop is a cross between the opcodes sfplay and flooper2. Loop start and loop end can be adjusted and changed freely, as can the crossfade time. The loop points are adjustable at k rate, and suddenly a piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
++ SFXloop is a cross between the opcodes sfplay and flooper2. Loop start and loop end can be adjusted and changed freely, as can the crossfade time. The loop points are adjustable at k rate
 + SFXloop uses nothing of the modulation options as layed down in the SF Preset. Looping points must be set manually. Reverb, AM or whatever effect can be added in the Mixer of Blue 
 + microtuning, using the scales that can be set in the PianoRoll. The Pitch Generation in Properties must be set to Frequency.
 + the user can and must set the looping points and crossfade time. A good crossfade is one where it is impossible to hear a click when the end of the loop jumps back to the start of the loop. But, if you happen to think of the click as a nice artistic addition, go ahead…
