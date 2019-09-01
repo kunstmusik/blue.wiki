@@ -24,7 +24,7 @@ In Csound, there are opcodes like sfinstr that use level 2), but the 3 SF player
 
 ***
 
-**Fluidly**
+## Fluidly
 
 + supports sf2 and sf3 soundfonts. Note: it takes a while for the sf3 file to unpack and start playing
 + Fluidly expects midi note numbers and velocity values (0 - 127)
@@ -41,7 +41,7 @@ In Csound, there are opcodes like sfinstr that use level 2), but the 3 SF player
 
 ***
 
-**Sfplayer**
+## Sfplayer
 
 + sf2 SF only
 + no access to the reverb, chorus or any other of the modulators (like expression, portamento etc.) 
@@ -55,27 +55,28 @@ For example, the [quarter-note.scl](http://members.home.nl/mag.knevel/SoundFont/
 + SFplayer uses the looping points as programmed by the creator of the SF, but reverb or whatever effect must be added in the Mixer of Blue
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis. 
 
-![SFtest2](http://members.home.nl/mag.knevel/SoundFont/SFplayerTEST.png)
+![SFplayer](http://members.home.nl/mag.knevel/SoundFont/SFplayer.png)
 
 A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
 
 ***
-**SFloop**
+
+## SFXloop
 
 + sf2 SF only
-+ SFloop is a cross between the opcodes sfplay and flooper2. Loop start and loop end can be adjusted and changed freely, as can the crossfade time. The loop points are adjustable at k rate, and suddenly a piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
-+ SFloop uses nothing of the modulation options as layed down in the SF Preset. Looping points must be set manually. Reverb, AM or whatever effect can be added in the Mixer of Blue 
++ SFXloop is a cross between the opcodes sfplay and flooper2. Loop start and loop end can be adjusted and changed freely, as can the crossfade time. The loop points are adjustable at k rate, and suddenly a piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
++ SFXloop uses nothing of the modulation options as layed down in the SF Preset. Looping points must be set manually. Reverb, AM or whatever effect can be added in the Mixer of Blue 
 + microtuning, using the scales that can be set in the PianoRoll. The Pitch Generation in Properties must be set to Frequency.
 + the user can and must set the looping points and crossfade time. A good crossfade is one where it is impossible to hear a click when the end of the loop jumps back to the start of the loop. But, if you happen to think of the click as a nice artistic addition, go ahead…
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis
 
-![SFloop](http://members.home.nl/mag.knevel/SoundFont/SFloop.png)
+![SFXloop](http://members.home.nl/mag.knevel/SoundFont/SFloop.png)
 
 Here is some [crazy blues](http://members.home.nl/mag.knevel/SoundFont/SFloop.ogg) that shows SFloop in action.
 
 ***
 
-**SFinst**
+## SFinst
 
 + sf2 SF only
 + Normally only the Preset level (= top level) is exposed to the user. With the SF Instrument this is different: it goes one level deeper than the Preset level, it uses the Instrument level.
