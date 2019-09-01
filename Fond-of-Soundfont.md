@@ -96,4 +96,6 @@ While the Preset shows the 3 Layers as one instrument:
 This means that the Preset produces the sound of one of these Layers depending on how fast you push the midi keyboard,ie. what the value of the velocity is. Velocity value range 0-60 = Alto Sax - pp, range 61-95 = Alto Sax - mf, and range 96-127 = Alto Sax - ff. SFinst lets you choose for example, 0) Alto Sax - ff, giving you the full velocity range of 0-127 instead of only 0-60.
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis
   
-![SFinstrTEST](http://members.home.nl/mag.knevel/SoundFont/SFinstrTEST2.png)
+![SFinst](http://members.home.nl/mag.knevel/SoundFont/SFinst.png)
+
+Some [lovely sounds](http://members.home.nl/mag.knevel/SoundFont/SFinst.ogg) made with SFinst...
