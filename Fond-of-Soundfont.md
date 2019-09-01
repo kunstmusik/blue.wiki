@@ -50,7 +50,9 @@ In Csound, there are opcodes like sfinstr that use level 2), but the 3 SF player
 
 ![48](http://members.home.nl/mag.knevel/SoundFont/48notes.png)
 _48 notes in an octave_
-+ Sfplayer uses the looping points as programmed by the creator of the SF, but reverb or whatever effect must be added in the Mixer of Blue
+
+For example, the [quarter-note.scl](http://members.home.nl/mag.knevel/SoundFont/quarter-note.scl) and [eight-note.scl](http://members.home.nl/mag.knevel/SoundFont/eight-note.scl) divides the octave in 24 and 48 slices
++ SFplayer uses the looping points as programmed by the creator of the SF, but reverb or whatever effect must be added in the Mixer of Blue
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis. 
 
 ![SFtest2](http://members.home.nl/mag.knevel/SoundFont/SFplayerTEST.png)
@@ -58,22 +60,22 @@ _48 notes in an octave_
 A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
 
 ***
-**Sflooper**
+**SFloop**
 
 + sf2 SF only
-+ Sflooper is a cross between the opcodes sfplay and flooper2. Loop start and loop end can be adjusted and changed freely, as can the crossfade time. The loop points are adjustable at k rate, and suddenly a piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
-+ Sflooper uses nothing of the modulation options as layed down in the SF Preset. Looping points must be set manually. Reverb, AM or whatever effect can be added in the Mixer of Blue 
++ SFloop is a cross between the opcodes sfplay and flooper2. Loop start and loop end can be adjusted and changed freely, as can the crossfade time. The loop points are adjustable at k rate, and suddenly a piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
++ SFloop uses nothing of the modulation options as layed down in the SF Preset. Looping points must be set manually. Reverb, AM or whatever effect can be added in the Mixer of Blue 
 + microtuning, using the scales that can be set in the PianoRoll. The Pitch Generation in Properties must be set to Frequency.
-+ the user can and must set the looping points and crossfade time. A good crossfade is one where it is impossible to hear a click when the end of the loop jumps bak to the start of the loop. But, if you happen to think of the click as a nice artistic addition, go ahead…
++ the user can and must set the looping points and crossfade time. A good crossfade is one where it is impossible to hear a click when the end of the loop jumps back to the start of the loop. But, if you happen to think of the click as a nice artistic addition, go ahead…
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis
 
-![SFtest3](http://members.home.nl/mag.knevel/SoundFont/SF_XlooperTEST.png)
+![SFloop](http://members.home.nl/mag.knevel/SoundFont/SFloop.png)
 
 Here is some [crazy blues](http://members.home.nl/mag.knevel/SoundFont/SFloop.ogg) that shows SFloop in action.
 
 ***
 
-**SFinstr**
+**SFinst**
 
 + sf2 SF only
 + Normally only the Preset level (= top level) is exposed to the user. With the SF Instrument this is different: it goes one level deeper than the Preset level, it uses the Instrument level.
@@ -90,7 +92,7 @@ While the Preset shows the 3 Layers as one instrument:
 >
 >   0) Alto sax - 3 Layers 	prog:0   bank:0
 
-This means that the Preset produces the sound of one of these Layers depending on how fast you push the midi keyboard,ie. what the value of the velocity is. Velocity value range 0-60 = Alto Sax - pp, range 61-95 = Alto Sax - mf, and range 96-127 = Alto Sax - ff. SFinstr lets you choose for example, 0) Alto Sax - ff, giving you the full velocity range of 0-127 instead of only 0-60.
+This means that the Preset produces the sound of one of these Layers depending on how fast you push the midi keyboard,ie. what the value of the velocity is. Velocity value range 0-60 = Alto Sax - pp, range 61-95 = Alto Sax - mf, and range 96-127 = Alto Sax - ff. SFinst lets you choose for example, 0) Alto Sax - ff, giving you the full velocity range of 0-127 instead of only 0-60.
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis
   
 ![SFinstrTEST](http://members.home.nl/mag.knevel/SoundFont/SFinstrTEST2.png)
