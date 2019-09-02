@@ -24,21 +24,21 @@ In Csound, there are opcodes like sfinstr that use level 2), but the 3 SF player
 
 ***
 
-## Fluidly
+## SFluidly
 
-+ supports sf2 and sf3 soundfonts. Note: it takes a while for the sf3 file to unpack and start playing
-+ Fluidly expects midi note numbers and velocity values (0 - 127)
-+ renders only one Preset per Fluidly
++ supports sf2 and sf3 soundfonts. Note: it takes a while for the sf3 file to unpack when loading
++ SFluidly expects midi note numbers and velocity values (0 - 127)
++ renders only one Preset per SFluidly
 + plays SFs as the creator of this particular SF intended to; loop points, reverb and chorus and all modulators  are as already set by the creator of the SF
-+ **All modulators are global**. Some of the modulators can be accessed by controllers. These controllers have the structure of the official Midi Controllers system (https://github.com/FluidSynth/fluidsynth/wiki/UserManual) as found in all hardware and software synthesizers. Moving a controller influences ALL notes playing at that point in time
-+ the Fluidsynth list of available controllers is somewhat limited; for example, controllers for the cutoff filter and its resonance (CC74 and CC71) are not implemented.  In Fluidly, these options have been added ‘the Csound way’...
++ **All modulators are global**. Some of the modulators can be accessed by controllers. These controllers have the structure of the Midi Controllers system (https://github.com/FluidSynth/fluidsynth/wiki/UserManual) as found in all hardware and software synthesizers. Moving a controller influences ALL notes playing at that point in time (= global)
++ the Fluidsynth list of available controllers is somewhat limited; for example, controllers for the cutoff filter and its resonance (CC74 and CC71) are not implemented.  In SFluidly, these options have been added ‘the Csound way’...
 + artistcal intention of the Fluid opcodes is a musical approach is the Western chromatic scale (12TET).
-+ so using the PianoRoll with scale 12TET seems logical. Choose in Properties → Pch Generation → MIDI.
-+ other Score Objects like Jmask or Generic Score can of course be used instead; a generated note with midi key number 60.386451 will automatically be rounded to the whole note. Same goes for the velocity.
-+ Expression, Vibrato, Pitch Bend and other parameters can be set globally
++ so using the PianoRoll Object with only scale 12TET seems logical. No microtuning. In PianoRoll Object, choose in Properties → Pch Generation → MIDI.
++ all the other Score Objects like Jmask or Generic Score can (of course) be used; a generated note with midi key number 60.386451 will automatically be rounded to the whole note. Same goes for the velocity.
 
-![SFtest1](http://members.home.nl/mag.knevel/SoundFont/FluidlyTEST.png)
+![SFluidly](http://members.home.nl/mag.knevel/SoundFont/SFluidly.png)
 
+Listen to [an example](http://members.home.nl/mag.knevel/SoundFont/SFluidly.ogg) of Equal Temperament.
 ***
 
 ## Sfplayer
