@@ -38,7 +38,7 @@ In Csound, there are opcodes like sfinstr that use level 2), but the 3 SF player
 
 ![SFluidly](http://members.home.nl/mag.knevel/SoundFont/SFluidly.png)
 
-Listen to [an example](http://members.home.nl/mag.knevel/SoundFont/SFluidly.ogg) of Equal Temperament.
+Listen to [an example](http://members.home.nl/mag.knevel/SoundFont/SFluidly.ogg) of the Equal Temperament scale of SFluidly.
 ***
 
 ## Sfplayer
