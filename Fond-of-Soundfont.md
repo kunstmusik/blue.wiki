@@ -16,7 +16,7 @@ Programs like Polyphone, Swami, SynthFont or Viena are freely available and show
 ![SFsmall](http://members.home.nl/mag.knevel/SoundFont/SoundFontViewer_small.png)
 _The Soundfont Viewer in Blue shows the name, bank and preset number_ 
 
-In Csound, there are opcodes like sfinstr that use level 2), but the 3 SF players I present all use level 3), so the last and most complete stage. A brief introduction:
+In Csound, there are opcodes like sfinstr that use level 2), but the 4 SF players I present all use level 3) with the exception of 4), so the last and most complete stage. A brief introduction:
 1. Fluidly is a wrapper for [Fluidsynth](http://www.fluidsynth.org/) from Peter Hanappé, and the Csound approach was to cut it up into a dozen opcodes. Artistcal intention of Fluidsynth/the Fluid opcodes is a musical approach is the Western chromatic scale (12TET). It's there for playing the piano and cello, and 'imitate' the real instruments. Fluidsynth loads instruments for playing using a sequencer (DAW). 
 2. SFplayer has a more creative approach. Microtuning is its strenght, allowing the user to think in terms of 'timbre' instead of 'real instruments'. 
 3. Sflooper is a cross between the opcodes sfplay and flooper2. The loop points can be changed at k rate. This instrument, togetehr with SFinst, are the more abstact ones of the Blue Soundfont Club; it uses the presets of the Soundfont, but the rest is up to the user
