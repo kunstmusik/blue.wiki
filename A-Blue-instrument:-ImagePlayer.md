@@ -82,7 +82,7 @@ Back to the image; it is not easy to draw exactly one frequency. The pencil or b
 
 I find it interesting that one can draw thick lines, so that the produced sound will be a package of neighbouring frequencies around a centre frequency. And using the jitter function is fun….
 
-Here you see an example of a PNG file and the spectrogram of the rendered sounding result. As you can see, it follows the movements and structure of the painting quite well...
+Here you see an example of a PNG file and the spectrogram of the rendered sounding result. As you can see in the spectrogram of Audacity, it follows the movements and structure of the painting quite well...
 
 ![image](http://members.home.nl/mag.knevel/ImagePlayer/14.png)![rendered](http://members.home.nl/mag.knevel/ImagePlayer/spectrogram14.png)
 
