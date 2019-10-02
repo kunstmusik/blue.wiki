@@ -115,7 +115,7 @@ Some remarks on JMask:
 * from version 2.6.0 on, there is an option to give the "random" produced values a seed - CMask does not provide this fantastic feature.
 * something else to keep in mind when working with the Tendency Masks in JMask: the upper and lower limits of the Mask are represented with 2 different Table GUIs: one is High Value, the other is Low Value. In Blue it does not matter if your upper limit was (accidentally) lower than your lower limit, it will still produce correct values.
 * by pushing a p-field up or down, you change the p-field number without loosing the information.
-* there is no precision factor in JMask (in CMask there is), but we get a precision factor using the "round" opcode in the instrument itself. Imagine, a frequency (440.6396386) was produced by JMask. Now in the instrument:
+* there is no precision factor in JMask (in CMask there is), but we get a precision factor using the "round" opcode in the instrument itself OR use the Quantizer option. Imagine, a frequency (440.6396386) was produced by JMask. Now in the instrument:
 
 ![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/round.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/round.jpg)
 
