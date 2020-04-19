@@ -33,20 +33,20 @@ Activating the Score mode can also be done with a shortcut: 1. The movements of 
     <th>...and then...</th>
   </tr>
   <tr>
-    <td>Copy: LeftClick on Object, then Ctrl+C</td>
-    <td>Ctrl+leftClick on spot where you want to paste Object</td>
+    <td>Copy&Paste: LeftClick on Object, then Ctrl+C</td>
+    <td>Ctrl+leftClick on spot where you want to paste the Object</td>
   </tr>
   <tr>
     <td>Delete Object</td>
-    <td>leftClick on Object and press Delete key on keyboard</td>
+    <td>leftClick on an Object and press Delete key on keyboard</td>
   </tr>
   <tr>
     <td>Move Object</td>
-    <td>leftClick on Object and drag Object to the right spot</td>
+    <td>leftClick on an Object and drag Object to the right spot</td>
   </tr>
   <tr>
     <td>Resize Object</td>
-    <td>leftClick to select Object and mouse point on left or right side of Object, then drag to re-scale</td>
+    <td>leftClick to select the Object and mouse point over left or right side of Object, then drag to re-scale</td>
   </tr>
 </table> 
 
@@ -56,7 +56,7 @@ Activating the Score mode can also be done with a shortcut: 1. The movements of 
 
 Activating the Single Line mode can also be done with a shortcut: 2. The movements of AL points can only be done on the same Layer.
 
-_AL = Automation Line, AL point = the point on the Automation Line_
+_AL = Automation Line, AL Point = the point on the Automation Line_
 
  <table style="width:100%">
   <tr>
@@ -76,7 +76,7 @@ _AL = Automation Line, AL point = the point on the Automation Line_
     <td>Show submenu of active AL: Select Parameter, Edit Points, Import BPF, Export BPF</td>
   </tr>
   <tr>
-    <td>Ctr+LeftClick on AL point</td>
+    <td>Ctr+LeftClick on AL Point</td>
     <td>Move AL point up and down on same X-axis position OR Move AL point to left of right on same Y-axis position</td>
   </tr>
     <td>To create marquee (= selection window), SHIFT+drag with mouse</td>
@@ -84,7 +84,7 @@ _AL = Automation Line, AL point = the point on the Automation Line_
   </tr>
   <tr>
     <td>To change position of AL points inside marquee</td>
-    <td>Marquee selects one or more adjacent AL points. Inside marquee, by pressing Ctrl the selected AL points can be moved to left/right OR up/down</td>
+    <td>Marquee selects one or more adjacent AL points. Inside marquee, by pressing Ctrl the selected AL points can be moved to up/down (y values)</td>
   </tr>
   <tr>
     <td>To copy AL points inside marquee</td>
