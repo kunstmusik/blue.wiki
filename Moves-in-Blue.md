@@ -5,23 +5,6 @@ With blue version 2.8.0, several important features concerning moving, copying, 
 ***
 
 
-## **How to Zoom**
-
-With the DAWs I am used to, zooming in and out works relative to a Time Pointer. That makes sense, because that is the region you are working in. But this works differently in Blue and there is a reason for it. There is a Time Pointer in Blue, but it exists only when Csound and thus Blue is rendering. So, here, the zooming starts more or less relative to the time you see at the left side of the Score window.
- 
-There are 3 ways to zoom:
-
-1. In the Score window below, on the right, you find + and - for zooming in and out
- 
-2. Faster method: together with the mouse, do ALT+scroll
-
-3. Press ctrl-left/ctrl-minus or ctrl-right/ctrl-equals (or use cmd- when on OSX)
-
-Combined with the Navigation Window that you get when pushing the magnifying glass next to + and - ( below + right in the Score window), you'll scroll quickly and efficiently through your composition. 
-
-![http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg](http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg)
-
-***
 
 ## **Moving the Objects in Sore Mode**
 
@@ -54,7 +37,7 @@ Activating the Score mode can also be done with a shortcut: 1. The movements of 
 
 ## **Moving the Automation Line Points in Single Mode**
 
-Activating the Single Line mode can also be done with a shortcut: 2. The movements of AL points can only be done on the same Layer.
+Activating the Single Line mode can also be done with a shortcut: 2. The movements of AL Points can only be done on the same Layer.
 
 _AL = Automation Line, AL Point = the point on the Automation Line_
 
@@ -101,6 +84,7 @@ _AL = Automation Line, AL Point = the point on the Automation Line_
 </table> 
 
 
+
 ![SM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleMode.jpg)
 
 _the marquee selects AL Points of the active AL_
@@ -118,7 +102,7 @@ Here an image of a nicely pasted skyline, made by pasting several times at sever
 
 Activating the Multi Line mode can also be done with a shortcut: 3. The movements of AL points and Objects can only be done on the same Layer.
 
-_AL = Automation Line, AL point = the point on the Automation Line_
+_AL = Automation Line, AL Point = the point on the Automation Line_
 
  <table style="width:100%">
   <tr>
@@ -142,11 +126,11 @@ _AL = Automation Line, AL point = the point on the Automation Line_
     <td>LeftClick and move to the left or right</td>
   </tr>
   <tr>
-    <td>Copy all inside marquee (Ctr+c)</td>
+    <td>Copy all inside Marquee (Ctr+c)</td>
     <td>To paste, deselect, then Ctrl+click to paste at mouse pointer</td>
   </tr>
   <tr>
-    <td>Delete everything inside marquee</td>
+    <td>Delete everything inside Marquee</td>
     <td>press Delete key on keyboard</td>
   </tr>
 </table> 
@@ -154,6 +138,25 @@ _AL = Automation Line, AL point = the point on the Automation Line_
 ![MM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/MultiLineMode.png)
 
 _everything in the marquee is selected: all ALs and their points as well as the SoundObject_
+
+## **How to Zoom**
+
+With the DAWs I am used to, zooming in and out works relative to a Time Pointer. That makes sense, because that is the region you are working on. But it works a bit differently in Blue and there is a reason for it. There is a Time Pointer in Blue, but that Time Pointer (the moving yellow line) exists **only** when Csound and thus Blue is rendering. So, here, the zooming starts more or less relative to the time you see at the left side of the Score window. You can jump to the Start Render line by pressing G.
+ 
+There are 3 ways to zoom:
+
+1. In the Score window below, on the right, you find + and - for zooming in and out
+ 
+2. Faster method: together with the mouse, do ALT+scroll
+
+3. Press ctrl-left/ctrl-minus or ctrl-right/ctrl-equals (or use cmd- when on OSX)
+
+Combined with the Navigation Window that you get when pushing the magnifying glass next to + and - ( below + right in the Score window), you'll scroll quickly and efficiently through your composition. 
+
+![http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg](http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg)
+
+***
+
 
 
 _date: April 2020, Blue version: 2.8.0_
