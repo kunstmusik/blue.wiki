@@ -94,6 +94,10 @@ _AL = Automation Line, AL Point = the point on the Automation Line_
     <td>To delete AL points inside marquee</td>
     <td>press Delete key on keyboard</td>
   </tr>
+  <tr>
+    <td>Resize AL</td>
+    <td>leftClick and drag to select the AL Points. Hovermouse point over left or right side of Marquee, the cursor changes to |<-, then drag to re-scale</td>
+  </tr>
 </table> 
 
 
