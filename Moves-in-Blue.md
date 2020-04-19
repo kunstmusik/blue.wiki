@@ -1,6 +1,6 @@
 _Author: Menno Knevel_
 
-In Blue, moving, copying, pasting and deleting is just a bit different from other DAWs, so I'll try to write down how to do these actions in order to get a transparent and complete overview of the manipulation of the Objects in Blue.
+With blue version 2.8.0, several important features concerning moving, copying, pasting and deleting the Automation Lines (ALs) have been implemented. Also a Undo (Ctrl+Z) and a Redo (Shift+Ctrl+Z) system for Objects and/or ALs is in place- important features for the composition side of things!
 
 ***
 
@@ -23,27 +23,30 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
 
 ***
 
-## **How to move OR copypaste OR delete in Score Mode**
+## **Moving the Objects in Sore Mode (= shortcut 1)**
 
-The moving and copypasting of Objects can be done on the  different Layers.
+The moving, copypasting and deleting of Objects can be done on the different Layers.
 
-_AL = Automation Line, AL point = the point on the Automation Line_
  <table style="width:100%">
   <tr>
     <th>what first...</th>
     <th>...and then...</th>
   </tr>
   <tr>
-    <td>To copy: LeftClick on Object, then Ctrl+C</td>
-    <td>Ctrl+leftClick on spot where you want you Object to be pasted to.</td>
+    <td>Copy: LeftClick on Object, then Ctrl+C</td>
+    <td>Ctrl+leftClick on spot where you want to paste Object</td>
   </tr>
   <tr>
-    <td>To delete Object</td>
+    <td>Delete Object</td>
     <td>leftClick on Object and press Delete key on keyboard</td>
   </tr>
   <tr>
-    <td>To move Object</td>
-    <td>leftClick on Object and drag Object to the right spot.</td>
+    <td>Move Object</td>
+    <td>leftClick on Object and drag Object to the right spot</td>
+  </tr>
+  <tr>
+    <td>Resize Object</td>
+    <td>leftClick to select Object and mouse point on left or right side of Object, then drag to re-scale</td>
   </tr>
 </table> 
 
@@ -145,4 +148,4 @@ _everything in the marquee is selected: all ALs and their points as well as the 
 
 A thing to note is that there is no Undo functionality!
 
-_date: July 2019, Blue version: 2.7.4_
+_date: April 2020, Blue version: 2.8.0 dev_
