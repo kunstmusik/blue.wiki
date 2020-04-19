@@ -96,14 +96,14 @@ _AL = Automation Line, AL Point = the point on the Automation Line_
   </tr>
   <tr>
     <td>Resize AL</td>
-    <td>leftClick and drag to select the AL Points. Hovermouse point over left or right side of Marquee, the cursor changes to |<-, then drag to re-scale</td>
+    <td>leftClick and drag to select the AL Points. Hover mouse pointer over left or right side of Marquee, the cursor changes, then drag to re-scale</td>
   </tr>
 </table> 
 
 
 ![SM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleMode.jpg)
 
-_the marquee selects AL points of the active AL_
+_the marquee selects AL Points of the active AL_
 
 
 **Pasting**
@@ -114,7 +114,7 @@ Here an image of a nicely pasted skyline, made by pasting several times at sever
 ***
 
 
-## **Moving Automation Lines and Objects in Multi Mode**
+## **Moving Automation Lines (and Objects) in Multi Mode**
 
 Activating the Multi Line mode can also be done with a shortcut: 3. The movements of AL points and Objects can only be done on the same Layer.
 
@@ -127,15 +127,19 @@ _AL = Automation Line, AL point = the point on the Automation Line_
   </tr>
   <tr>
     <td>LeftClick+drag with mouse</td>
-    <td>The marquee selects AL points inside marquee</td>
+    <td>The marquee selects all the ALs and AL points inside Marquee</td>
+  </tr>
+  <tr>
+    <td>LeftClick+drag with mouse</td>
+    <td>The marquee selects everything that is inside: all ALs and AL Points</td>
   </tr>
   <tr>
     <td>LeftClick+SHIFT+drag with mouse</td>
     <td>The marquee selects everything that is inside: AL points + Objects</td>
   </tr>
   <tr>
-    <td>Move marquee</td>
-    <td>to the left or right on the same Layer</td>
+    <td>Move Marquee</td>
+    <td>LeftClick and move to the left or right</td>
   </tr>
   <tr>
     <td>Copy all inside marquee (Ctr+c)</td>
@@ -152,4 +156,4 @@ _AL = Automation Line, AL point = the point on the Automation Line_
 _everything in the marquee is selected: all ALs and their points as well as the SoundObject_
 
 
-_date: April 2020, Blue version: 2.8.0 dev_
+_date: April 2020, Blue version: 2.8.0_
