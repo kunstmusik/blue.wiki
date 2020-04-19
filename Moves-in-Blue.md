@@ -1,6 +1,6 @@
 _Author: Menno Knevel_
 
-With blue version 2.8.0, several important features concerning moving, copying, pasting and deleting the Automation Lines (ALs) have been implemented. **Also a Undo (Ctrl+Z) and a Redo (Shift+Ctrl+Z) system for Objects and/or ALs is in place**- both important features for the composition side of things!
+With blue version 2.8.0, several important features concerning moving, copying, pasting and deleting the Automation Lines (ALs) have been implemented. **Also a Undo (Ctrl+Z) and a Redo (Shift+Ctrl+Z) system for Objects and/or ALs is now in place**- both important features for the composition side of things!
 
 ***
 
