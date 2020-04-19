@@ -1,6 +1,6 @@
 _Author: Menno Knevel_
 
-With blue version 2.8.0, several important features concerning moving, copying, pasting and deleting the Automation Lines (ALs) have been implemented. Also a Undo (Ctrl+Z) and a Redo (Shift+Ctrl+Z) system for Objects and/or ALs is in place- important features for the composition side of things!
+With blue version 2.8.0, several important features concerning moving, copying, pasting and deleting the Automation Lines (ALs) have been implemented. **Also a Undo (Ctrl+Z) and a Redo (Shift+Ctrl+Z) system for Objects and/or ALs is in place**- both important features for the composition side of things!
 
 ***
 
@@ -23,9 +23,9 @@ Combined with the Navigation Window that you get when pushing the magnifying gla
 
 ***
 
-## **Moving the Objects in Sore Mode (= shortcut 1)**
+## **Moving the Objects in Sore Mode**
 
-The moving, copypasting and deleting of Objects can be done on the different Layers.
+Activating the Score mode can also be done with a shortcut: 1. The movements of Objects can be done on the same AND different Layers.
 
  <table style="width:100%">
   <tr>
@@ -52,9 +52,9 @@ The moving, copypasting and deleting of Objects can be done on the different Lay
 
 ***
 
-## **How to move OR copypaste OR delete in Single Mode**
+## **Moving the Automation Line Points in Single Mode**
 
-The moving and copypasting  of AL points can only be done on the same Layer.
+Activating the Single Line mode can also be done with a shortcut: 2. The movements of AL points can only be done on the same Layer.
 
 _AL = Automation Line, AL point = the point on the Automation Line_
 
@@ -101,7 +101,6 @@ _AL = Automation Line, AL point = the point on the Automation Line_
 
 _the marquee selects AL points of the active AL_
 
-The moving and copypasting  of AL points can only be done on the same Layer.
 
 **Pasting**
 
@@ -111,7 +110,9 @@ Here an image of a nicely pasted skyline, made by pasting several times at sever
 ***
 
 
-## **How to move OR copypaste OR delete in Multi Mode**
+## **Moving Automation Lines and Objects in Multi Mode**
+
+Activating the Multi Line mode can also be done with a shortcut: 3. The movements of AL points and Objects can only be done on the same Layer.
 
 _AL = Automation Line, AL point = the point on the Automation Line_
 
@@ -146,6 +147,5 @@ _AL = Automation Line, AL point = the point on the Automation Line_
 
 _everything in the marquee is selected: all ALs and their points as well as the SoundObject_
 
-A thing to note is that there is no Undo functionality!
 
 _date: April 2020, Blue version: 2.8.0 dev_
