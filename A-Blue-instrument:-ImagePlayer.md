@@ -86,7 +86,7 @@ Here you see an example of a PNG file and the spectrogram of the rendered soundi
 
 ![image](http://members.home.nl/mag.knevel/ImagePlayer/14.png)![rendered](http://members.home.nl/mag.knevel/ImagePlayer/spectrogram14.png)
 
-To end this chapter of the article, some words from Bob Ross: “Happy painting!”
+To end this chapter of the article, a quote from Bob Ross: “Happy painting!”
 
 **Future plans for ImagePlayer**
 
