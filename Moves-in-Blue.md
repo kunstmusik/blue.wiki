@@ -141,7 +141,7 @@ _everything in the marquee is selected: all ALs and their points as well as the 
 
 ## **How to Zoom**
 
-With the DAWs I am used to, zooming in and out works relative to a Time Pointer. That makes sense, because that is the region you are working on. But it works a bit differently in Blue and there is a reason for it. There is a Time Pointer in Blue, but that Time Pointer (the moving yellow line) exists **only** when Csound and thus Blue is rendering. So, here, the zooming starts more or less relative to the time you see at the left side of the Score window. You can jump to the Start Render line by pressing G.
+With the DAWs I am used to, zooming in and out works relative to a Time Pointer. That makes sense, because that is the region you are working on. But it works a bit differently in Blue and there is a reason for it. There is a Time Pointer in Blue, but that Time Pointer (the moving orange line) exists **only** when Csound and thus Blue is rendering. So, here, the zooming starts more or less relative to the time you see at the left side of the Score window. You can jump to the Start Render line by pressing G.
  
 There are 3 ways to zoom:
 
