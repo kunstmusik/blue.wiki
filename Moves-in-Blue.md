@@ -1,5 +1,8 @@
 _Author: Menno Knevel_
 
+_**There is also a tutorial video on the subject, called [Movements in Blue](https://www.youtube.com/watch?v=ODaL3N24_Dk&feature=youtu.be).**_
+
+
 With blue version 2.8.0, several important features concerning moving, copying, pasting and deleting the Automation Lines (ALs) have been implemented. **Also a Undo (Ctrl+Z) and a Redo (Shift+Ctrl+Z) system for Objects and/or ALs is now in place**- both important features for the composition side of things!
 
 ***
