@@ -1,5 +1,7 @@
 _Author: Menno Knevel_
 
+_**This page is no longer updated, because athenaCL is dependent on Python2.7 and no longer part of modern Linux distributions**_
+
 # AthenaCL in Blue
 
 AthenaCL, a program by Christopher Ariza, generates values by using (musical) algorithms. Okay, athenaCL can do other things, like pitch analyses, but for our purpose, only the score generator part is used. In Blue i chose the ObjectBuilder to hold athenaCL, as i think it is best suited for the task.
