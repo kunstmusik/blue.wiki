@@ -1,35 +1,35 @@
 _Author: Menno Knevel_
 
-At first, I wasn’t very impressed with the idea of using Soundfonts. Why should i bother with Soundfonts? They are just a poor imitation for the real instruments – they sound clumsy, they are just not good enough. But I have changed my mind; now i see the Soundfont as raw material, as timbres that can be extended with effects like Amplitude Modulation, Distortion etc.. The Blue instruments Sfplayer and Sflooper for example allow the usage of microtuned scales. All kinds of musical scales can be set in Blue using the Scala library. Microtuning sparks new ideas like clouds of sounds. Or having 48 notes in an octave. And, when using the bigger Soundfonts, the ones bigger than 10 Mb, there is enough variation in the sound to always provide this acoustic feeling. It reminds me of the sounds you get with sounds created by Physical Modelling. And there are so many free and big Soundfonts to be found on the internet...
+At first, I wasn’t very impressed with the idea of using Soundfonts. Why should i bother with Soundfonts? They are just a poor imitation for the real instruments – they sound clumsy, they are just not good enough. But I have changed my mind; now i see the Soundfont as raw material, as timbres that can be extended with effects like Amplitude Modulation, Distortion etc.. The Blue instruments Sfplayer and Sflooper for example allow the usage of microtuned scales. All kinds of musical scales can be set in Blue using the Scala library. Microtuning sparks new ideas like creating clouds of sounds. Or having 48 notes in an octave. And, when using the bigger Soundfonts, the ones bigger than 10 Mb, there is enough variation in the sound to always provide this acoustic feeling. It reminds me a bit of the sounds one gets with sounds created by Physical Modelling. And there are so many free and big Soundfonts to be found on the internet...
 
-BlueShare now contains 4 Soundfont players, each with their own purpose- each one has its own strength and limitations.
+BlueShare now contains 4 Soundfont players, each with their own purpose- each one has its own strengths and limitations.
 
-A brief explanaition of the SF system is in order. Simply said, there are 3 parts that are stacked upon each other. From first fase to the last fase:
+A brief explanation of the SF system is in order. Simply said, there are 3 parts that are stacked upon each other. From first phase to the last phase:
 1. collection of samples – the very basis
-2. tune those samples, stack them in Layers for velocity, and together they make an Instrument
-3. 1 or more Instruments together  make a Preset. The Preset is the Bank number + Program number
+2. tune those samples, stack them in Layers for velocity, and together they make an Instrument (instrument numbers, can be hundreds)
+3. pan the instrument, and 1 or more Instruments together can make a Preset. The Preset = the Bank number (max 128) + Program number (max 128)
 
 ![SF](http://members.home.nl/mag.knevel/SoundFont/SFstructure.png)
 
-Programs like Polyphone, Swami, SynthFont or Viena are freely available and show what samples are stacked in what key and show their velocity ranges. Blue has a SoundFont Viewer built-in, but sometimes you need more detailed information when working with Soundfonts in Blue; keys from the keyboard layout can be "empty", there is no sample assigned to it. The Blue SFviewer does not show this kind of detailed information. 
+Programs like Polyphone, Swami, SynthFont or Viena are freely available. They show what samples are stacked in what key and show their velocity ranges. Blue has a SoundFont Viewer built-in that is based on 2 Csound opcodes, but sometimes you need more detailed information when working with Soundfonts; keys from the keyboard layout can be "empty", there is just no sample assigned to it. The Blue SFviewer does **not** show this kind of detailed information. 
 
 ![SFsmall](http://members.home.nl/mag.knevel/SoundFont/SoundFontViewer_small.png)
 _The Soundfont Viewer in Blue shows the name, bank and preset number_ 
 
 In Csound, there are opcodes like sfinstr that use level 2), but the 4 SF players I present all use level 3) with the exception of 4), so the last and most complete stage. A brief introduction:
-1. Fluidly is a wrapper for [Fluidsynth](http://www.fluidsynth.org/) from Peter Hanappé, and the Csound approach was to cut it up into a dozen opcodes. Artistcal intention of Fluidsynth/the Fluid opcodes is a musical approach is the Western chromatic scale (12TET). It's there for playing the piano and cello, and 'imitate' the real instruments. Fluidsynth loads instruments for playing using a sequencer (DAW). 
+1. Fluidly is a wrapper for [Fluidsynth](http://www.fluidsynth.org/) from Peter Hanappé, and the Csound approach was to cut it up into a dozen opcodes. Artistic intention of Fluidsynth/the Fluid opcodes is the Western chromatic scale (12TET). It's there for playing the piano and cello, and 'imitate' the real instruments. Fluidsynth loads instruments for playing using a sequencer (DAW). 
 2. SFplayer has a more creative approach. Microtuning is its strenght, allowing the user to think in terms of 'timbre' instead of 'real instruments'. 
-3. Sflooper is a cross between the opcodes sfplay and flooper2. The loop points can be changed at k rate. This instrument, togetehr with SFinst, are the more abstact ones of the Blue Soundfont Club; it uses the presets of the Soundfont, but the rest is up to the user
-4. SFinst does not use the preset of the SF, but goes one level deeper in the SF system and looks at the Instrument level. 
+3. Sflooper is a cross between the opcodes sfplay and flooper2. The loop points can be changed at k rate. This instrument, together with SFinst, are the more abstract ones of the Blue Soundfont Club; it uses the presets of the Soundfont, but the rest is up to the user
+4. SFinst does not use the preset of the SF at all, but goes one level deeper into the SF system and uses the Instrument layer. 
 
 ***
 
 ## SFluidly
 
-+ supports sf2 and sf3 soundfonts. Note: it takes a while for the sf3 file to unpack after loading. Perhaps it is better to convert the sf3 to a sf2- that one loads significant faster.
++ supports sf2 and sf3 soundfonts. Note: it takes a while for the sf3 file to unpack after loading. This is because they are ogg files and need to expand first. Perhaps it is better to convert the sf3 to a sf2 beforehand- sf2 loads significant faster.
 + SFluidly expects midi note numbers and velocity values (0 - 127)
 + renders only one Preset per SFluidly
-+ plays SFs as the creator of this particular SF intended to; loop points, reverb and chorus and all modulators  are as already set by the creator of the SF
++ plays SFs as the creator of this particular SF intended to; loop points, reverb and chorus and all modulators are as already set by the creator of the SF
 + **All modulators are global**. Some of the modulators can be accessed by controllers. These controllers have the structure of the Midi Controllers system (https://github.com/FluidSynth/fluidsynth/wiki/UserManual) as found in hardware and software synthesizers. Moving a controller influences ALL notes playing at that point in time (= global)
 + the Fluidsynth list of available controllers is somewhat limited; for example, controllers for the cutoff filter and its resonance (CC74 and CC71) are not implemented as a standard.  In SFluidly, these options have been added ‘the Csound way’...
 + artistic intention of the Fluid opcodes is a musical approach based on the Western chromatic scale (12TET).
@@ -64,7 +64,7 @@ A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.k
 ## SFXloop
 
 + sf2 SF only
-+ SFXloop is a cross between the opcodes sfplay and flooper2. Loop start and loop end can be adjusted and changed freely, as can the crossfade time. The loop points are adjustable at k-rate
++ SFXloop is a cross between the opcodes sfplay and flooper2. Loop start and loop end can be adjusted and changed freely at k-rate, as can the crossfade time.
 + SFXloop uses nothing of the modulation options as layed down in the SF Preset. Looping points must be set manually. Reverb, AM or whatever effect can be added in the Mixer of Blue 
 + microtuning option, using the scales that can be set in the PianoRoll Object. The Pitch Generation in Properties must be set to Frequency.
 + the user can and must set the looping points and crossfade time. A good crossfade is one where it is impossible to hear a click when the end of the loop jumps back to the start of the loop. But, if you happen to think of the click as a nice artistic addition, go ahead…
@@ -100,4 +100,4 @@ This means that the Preset produces the sound of one of these Layers depending o
 
 Some [lovely sounds](http://members.home.nl/mag.knevel/SoundFont/SFinst.ogg) made with SFinst...
 
-_Blue version 2.7.4, Spetember 2019_
+_Blue version 2.7.4, October 2020_
