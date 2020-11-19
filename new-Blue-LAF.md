@@ -1,1 +1,16 @@
 *  Layer handling needs a rework; the current layer height system isn’t very good at this point.  Dragging to resize layers seems ideal. There used to be selection of layers but when I introduced LayerGroups of different types, I had disabled the layer selection as there were some issues to figure out.  Selection, Dragging to reorder, resizing, all seem appropriate.  (Reaper-esque interactions).
+
+* toggle system for Automation Lines #540
+* score object color reset to default button #513
+* "icon" letters for identifying each object type? #512
+* color picker cleanup #511
+* Render locator is not refreshed when moving workspace #484
+* color of Objects #461
+* better naming of Mixer volume ALs #460
+* Solo and Mute for each Layer Group #429
+* Rename Add New Sound #393
+* freely adjustable Layer Height #391
+* show "layer group" name in score view #276
+* type in "start render from" box [sf#51] #51
+* zooming sliders [sf#8] #8
+* show actual time [sf#52] #52
