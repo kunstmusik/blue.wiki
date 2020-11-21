@@ -18,3 +18,10 @@
 * type in "start render from" box [sf#51] [#51](https://github.com/kunstmusik/blue/issues/51)
 * zooming sliders [sf#8] [#8](https://github.com/kunstmusik/blue/issues/8)
 * show actual time [sf#52] [#52](https://github.com/kunstmusik/blue/issues/52)
+
+
+***
+
+personal wishes on BSB
+* doubleclicking on knob or slider sets it to user-definable setting
+* BSB for showing Soundwave, with zoom and select option
