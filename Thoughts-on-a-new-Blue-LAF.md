@@ -28,5 +28,5 @@
 ***
 
 ## personal wishes on BSB
-* doubleclicking on knob or slider sets it to user-definable setting
-* BSB for showing Soundwave, with zoom and select option
+* (Menno) doubleclicking on knob or slider sets it to user-definable setting
+* (Menno) BSB for showing Soundwave, with zoom and select option
