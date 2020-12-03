@@ -22,7 +22,11 @@
 
 
 ***
+## Not filed as an issue, but worth mentioning 
+* option to make Layer(s) active, so rightclick menu actions will apply to this (or these) Layer(s) only
 
-personal wishes on BSB
+***
+
+## personal wishes on BSB
 * doubleclicking on knob or slider sets it to user-definable setting
 * BSB for showing Soundwave, with zoom and select option
