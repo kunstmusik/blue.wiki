@@ -19,7 +19,7 @@
 * zooming sliders [sf#8] [#8](https://github.com/kunstmusik/blue/issues/8)
 * show actual time [sf#52] [#52](https://github.com/kunstmusik/blue/issues/52)
 * Dropdown Menu: push selection #550
-
+* activate Layer(s) #552
 
 ***
 ## Not filed as an issue, but worth mentioning 
