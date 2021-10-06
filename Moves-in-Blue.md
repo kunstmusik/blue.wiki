@@ -62,9 +62,18 @@ _AL = Automation Line, AL Point = the point on the Automation Line_
     <td>Show submenu of active AL: Select Parameter, Edit Points, Import BPF, Export BPF</td>
   </tr>
   <tr>
+    <td>LeftClick on AL</td>
+    <td>Create new AL point</td>
+  </tr>
+  <tr>
     <td>Alt+LeftClick on AL Point</td>
+    <td>Create new AL point but without disturbing the Y axis. AL does not move</td>
+  </tr>
+  <tr>
+    <td>Ctrl+LeftClick on AL Point</td>
     <td>Move AL point up and down on same X-axis position OR Move AL point to left of right on same Y-axis position</td>
   </tr>
+  <tr>
     <td>To create marquee (= selection window), SHIFT+drag with mouse</td>
     <td>Marquee selects one or more adjacent AL points. All AL points in it can be moved to left or right</td>
   </tr>
