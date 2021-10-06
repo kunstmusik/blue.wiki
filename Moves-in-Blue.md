@@ -62,10 +62,6 @@ _AL = Automation Line, AL Point = the point on the Automation Line_
     <td>Show submenu of active AL: Select Parameter, Edit Points, Import BPF, Export BPF</td>
   </tr>
   <tr>
-    <td>LeftClick on AL</td>
-    <td>Create new AL point</td>
-  </tr>
-  <tr>
     <td>Alt+LeftClick on AL Point</td>
     <td>Create new AL point but without disturbing the Y axis. AL does not move</td>
   </tr>
