@@ -9,7 +9,7 @@ With blue version 2.8.0, several important features concerning moving, copying, 
 
 
 
-## **Moving the Objects in Sore Mode**
+## **Moving the Objects in Score Mode**
 
 Activating the Score mode can also be done with a shortcut: 1. The movements of Objects can be done on the same AND different Layers.
 
