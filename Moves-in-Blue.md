@@ -62,7 +62,7 @@ _AL = Automation Line, AL Point = the point on the Automation Line_
     <td>Show submenu of active AL: Select Parameter, Edit Points, Import BPF, Export BPF</td>
   </tr>
   <tr>
-    <td>Ctr+LeftClick on AL Point</td>
+    <td>Alt+LeftClick on AL Point</td>
     <td>Move AL point up and down on same X-axis position OR Move AL point to left of right on same Y-axis position</td>
   </tr>
     <td>To create marquee (= selection window), SHIFT+drag with mouse</td>
