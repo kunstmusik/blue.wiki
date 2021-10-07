@@ -8,7 +8,7 @@ Incorporated in Blue is JMask, a Java equivalent of CMask. It covers most of CMa
 
 nGen strenghts:
 * nice rhythms structures can be produced
-* working with [chords](http://members.home.nl/mag.knevel/nGen/fused.ogg) is easy
+* working with [chords](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/nGen/fused.ogg) is easy
 * p-fields can be made interdependent: one p-field can have an impact on another
 * working with note names is an option
 * has a seed option, so random events can be 'controlled random events'
