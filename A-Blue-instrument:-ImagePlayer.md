@@ -93,4 +93,4 @@ To end this chapter of the article, a quote from Bob Ross: “Happy painting!”
 1. it seems feasible that, at some point, jpeg and tiff images can be imported and scanned. On most computers these libraries are already there but it takes an enthusiast developer to implement the code.
 2. the image that is being scanned could be shown in the ImagePlayer instrument once all the JavaFX are implemented in Blue.
 
-_Blue version 2.7.4, updated Juin 2019_
+_Blue version 2.7.4, updated October 2021_
