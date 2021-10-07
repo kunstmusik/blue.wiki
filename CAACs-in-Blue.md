@@ -181,7 +181,7 @@ Here is an example of the Note Processor, applied to the JMask example above (se
 
 ![JMask_Note_Processor.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/JMask_Note_Processor.jpg)
 
-p4 is multiplied by 0.2 - p4 stands for the grain pointer in the Instrument. It produces a nice variation on the [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg) from above. It follows the movements of all the p-fields, but the grain pointer time is 5 x shorter: [JMask_Note_Processor.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor.ogg)
+p4 is multiplied by 0.2 - p4 stands for the grain pointer in the Instrument. It produces a nice variation on the [JMask.ogg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/JMask.ogg) from above. It follows the movements of all the p-fields, but the grain pointer time is 5 x shorter: [JMask_Note_Processor.ogg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/JMask_Note_Processor.ogg)
 
 Pro:
 * they are a fundamental part of Blue, so easy to apply 
@@ -194,8 +194,8 @@ Con:
 
 ***
 
-_date: december 2014_, _updated January 2016_
-_blue version: 2.6.0 test3_
+_date: december 2014_, _updated october 2021_
+_blue version: 2.7.1_
 
 Downloads:
 
