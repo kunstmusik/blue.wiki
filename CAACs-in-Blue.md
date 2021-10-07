@@ -32,19 +32,19 @@ In a recent piece of mine I was using AthenaCL in an External SoundObject. Athen
 In the piece I transformed and manipulated the name of a species of a fish, a “[sprot](https://nl.wikipedia.org/wiki/Sprot)” in Dutch, is being transformed and manipulated. I liked that word being very "stacatto" - so I used it several times in this composition.
 
 The way to implement AthenaCL in blue:
-![InterpolationFill](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_if2.jpg)
+![InterpolationFill](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/AthenaCL_if2.jpg)
 
-One possible sounding result of this ExternalObject can be [AthenaCL_IF01.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF01.ogg).
+One possible sounding result of this ExternalObject can be [AthenaCL_IF01.ogg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/AthenaCL_IF01.ogg).
 
-and on a second run: [AthenaCL_IF02.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_IF02.ogg)
+and on a second run: [AthenaCL_IF02.ogg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/AthenaCL_IF02.ogg)
 
 You clearly hear that the results differ but have the same musical mood. One characteristic of AthenaCL is that it is not possible to set a global seed, so every time you run it, the result will be slightly different. The Texture (as it is called in AthenaCL) however is the same.
 The only way to keep a sequence is to freeze the External SoundObject (right-click the SoundObject, choose the Freeze/UnFreeze SoundObject option) – and hope you like it when auditioning. If not, unfreeze and try again - until you are satisfied and just keep that one.
 
 A quite different musical Texture, or mood, will emerge when you change the second line: “tmo if” to "tmo lg”:
-![LineGroove](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_lg.jpg)
+![LineGroove](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/AthenaCL_lg.jpg)
 
-and the result:[AthenaCL_LG.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/AthenaCL_LG.ogg)
+and the result:[AthenaCL_LG.ogg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/AthenaCL_LG.ogg)
 
 In AthenaCL there are a dozen [TextureModules](http://www.flexatone.org/static/docs/athenacl/www/tmref.htm) (like InterpolationFill and LineGroove) and they all have a big impact on the result.
 
@@ -71,9 +71,9 @@ The JMask Object is pretty straightforward, mostly because CMask itself is prett
 
 Choosing from a lot of options in a GUI like the one of JMask, but after having chosen an option new options for that option appear...in my opinion such a CAAC program would have a much better readability as text and _not_ as a GUI. In JMask, the GUI works very intuitive for quickly modeling events, but I find that the text-based CMask forces you to think more clearly on how you want to coordinate your event streams **exactly**. Of course, this would mean that you have to install CMask on your machine as well. It's great to have both JMask and CMask available inside Blue.
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask2.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor2.jpg)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/JMask2.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/JMask_Note_Processor2.jpg)
 
-and the result on a sample that consists of several beeps: [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg)
+and the result on a sample that consists of several beeps: [JMask.ogg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/JMask.ogg)
 
 It is easy and fun tweaking the lines and trying out the different parameters in CMask in the JMask GUI.
 What You See Is What You Get, but you have to understand that the window presentation of JMask covers the whole length of the JMask Object, whether you have rescaled it or not. Break-points you enter are relative in timing to that rescaled Object. In the occasion you need real precision in timing for your break points, you'd better use the text-based environment of CMask and address it as an External SoundObject, as it is not possible to give exact values in JMask.
@@ -84,27 +84,27 @@ Regarding the CMask grammar I do sometimes tend to forget the difference in the 
 
 1st example with, using "xxx mask [.2 5] [.4 5.5] xxx" in p3
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5b%5d33.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5b%5d33.jpg)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/%5b%5d33.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/%5b%5d33.jpg)
 
 produces these values:
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%5B%5D.jpg)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/%5B%5D.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/%5B%5D.jpg)
 
 Translation to JMask for this first example is:
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex1.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_translation_ex1.jpg)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/JMask_translation_ex1.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/JMask_translation_ex1.jpg)
 
 and the second CMask file, using "xxx mask (0 10 10 0 15 8) 10 xxx" in p3: 
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294.jpg)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/%28%294.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/%28%294.jpg)
 
 produces this:
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294_data.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294_data.jpg)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/%28%294_data.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/%28%294_data.jpg)
 
 Translation to JMask for the second example would be:
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294_JMask.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/%28%294_JMask.jpg)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/%28%294_JMask.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/%28%294_JMask.jpg)
 
 This shows the difference in use of [ ] and ( ) and their translation to JMask. The second example allows break points to be set in seconds, while [ ] just sets the lower and higher boundaries.
 
@@ -117,11 +117,11 @@ Some remarks on JMask:
 * by pushing a p-field up or down, you change the p-field number without loosing the information.
 * there is no precision factor in JMask (in CMask there is), but we get a precision factor using the "round" opcode in the instrument itself OR use the Quantizer option. Imagine, a frequency (440.6396386) was produced by JMask. Now in the instrument:
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/round.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/round.jpg)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/round.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/round.jpg)
 
 OR you could use the quantization option and force a precision factor, for example as shown here for p2:
 
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/quant.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/quant.jpg)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/quant.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/quant.jpg)
 
 On the left you see the settings of the quantization, on the right the result.
 
@@ -130,7 +130,7 @@ Pro:
   * available as a GUI in Blue (Jmask)
   * is pretty fast
   * you can give a seed value in JMask, so you can keep the values you like
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/seed.png](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/seed.png)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/seed.png](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/seed.png)
   * took me a rainy afternoon to understand the program
 
 Con:	
@@ -145,7 +145,7 @@ According to the creator of the program, Mikel Kuehn: "nGen is similar to Alexan
 nGen is copyrighted by Mikel Kuehn, and is available for Intel machines running Linux 32bit, Linux 64bit and OSX and Windows7+ - untested on XP. But it can be used for free.
 Since nGen is _not_ open source, it is not possible to create a nGenObject in Blue like the JMask Object, and have it distributed with blue.
 
-![http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen2.jpg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen2.jpg)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/nGen2.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki//CAACs%20in%20Blue/nGen2.jpg)
 
 The $outfile will be the name of a temporary file that nGen will write score data into. After the program is finished, Blue will open up that temp file, read in the score data, and then remove the temp file.
 In nGen, as a standalone program, ftables are read back in, but in Blue it does not work that way. You have to manually copy the ftables to the Tables section, and there remove the '>'. In Blue, the design for the External SoundObject is that it expects to parse only i-statements and ignores other statements.
@@ -153,8 +153,8 @@ In nGen, as a standalone program, ftables are read back in, but in Blue it does 
 Please keep in mind, working with Blue and nGen, it doesn't matter if you choose 'beats' or 'events' - the quantity of the generated lines are the same. as the SoundObject forces the strating times to be scaled.
 
 A big advantage of nGen is the seed - in the example rs(113). You can give a seed between 0 and 65536 and on every run you get the same random value sequence. This gives you full control over your sequences. It is even possible to re-seed for every p-field.
-Here is the result of the example that uses seed 113: [nGen_seed113.ogg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen_seed113.ogg)
-and here is another example using the same material but now with seed 10: [nGen_seed10.ogg](http://members.home.nl/mag.knevel//CAACs%20in%20Blue/nGen_seed10.ogg)
+Here is the result of the example that uses seed 113: [nGen_seed113.ogg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/nGen_seed113.ogg)
+and here is another example using the same material but now with seed 10: [nGen_seed10.ogg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/nGen_seed10.ogg)
 
 It is easy to specify progression in time: p2 in the example shows a rhythmic pattern that goes from a whole beat to a random choice between the 8th and 16th beat.
 The possibility to use note notation in p5 allows you to create chords. It creates values with the same start and end time when you write ":" between the notes.
@@ -179,7 +179,7 @@ Objects in Blue can been seen as basic material. It is great to be able to make 
 
 Here is an example of the Note Processor, applied to the JMask example above (see JMask/CMask section). 
 
-![JMask_Note_Processor.jpg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor.jpg)
+![JMask_Note_Processor.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/JMask_Note_Processor.jpg)
 
 p4 is multiplied by 0.2 - p4 stands for the grain pointer in the Instrument. It produces a nice variation on the [JMask.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask.ogg) from above. It follows the movements of all the p-fields, but the grain pointer time is 5 x shorter: [JMask_Note_Processor.ogg](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/JMask_Note_Processor.ogg)
 
@@ -187,7 +187,7 @@ Pro:
 * they are a fundamental part of Blue, so easy to apply 
 * well documented.
 * the random sections of the Note Processors have a seed option
-![http://members.home.nl/mag.knevel/CAACs%20in%20Blue/note_seed.png](http://members.home.nl/mag.knevel/CAACs%20in%20Blue/note_seed.png)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/note_seed.png](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/note_seed.png)
 
 Con:
 * none that I can think of, so this is in fact a pro and not a con...
