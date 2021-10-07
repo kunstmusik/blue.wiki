@@ -15,7 +15,7 @@ Where, with the Jack Transport system, one computer gets TOTAL control of the so
 
 Sound SoundObjects can be downloaded from BlueShare, called "xxxx OSC control", where "xxxx" stand for Ardour or Reaper. They are designed to move the playbackhead of the DAW on the Slave quickly. Only a handful of Ardours' or Reapers' OSC options has been used for this purpose.
 
-![Ardour OSC Sound SoundObject](http://members.home.nl/mag.knevel/OSC/ardourOSC.png)
+![Ardour OSC Sound SoundObject](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/OSC/ardourOSC.png)
 _the OSC control Sound SoundObject_
 
 * at the moment, there are 5 different ways to control the playbackhead of Ardour
@@ -26,11 +26,11 @@ _the OSC control Sound SoundObject_
 
 Playing, recording and editing sounds in a non-destructive way has always been the foundation of Ardour, and recently Ardour has been upgraded with a good Midi system.
 
-![Ardour](http://members.home.nl/mag.knevel/OSC/Ardour.png)
+![Ardour](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/OSC/Ardour.png)
 
 The OSC protocol works on a one-sample level resolution and one of the Clocks of Ardour can be set to "samples". This is a handy, because entering a certain sample position in the OSC control Object of Blue and, running Blue,  forces the playbackhead of Ardour to move to this exact sample. Very precise at almost no network cost!
 
-![samples](http://members.home.nl/mag.knevel/OSC/samples.png)
+![samples](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/OSC/samples.png)
 
 Ardour is [well suited](http://manual.ardour.org/using-control-surfaces/controlling-ardour-with-osc/) for OSC use. Lucky for us, the new Midi system of Ardour works great, as can be seen in the Editor view of Ardour. MIdi notes can be created but also midi controllers - it looks like the Automation Lines in Blue -. The midi controller values can be drawn or recorded in a separate track under the notes track. This produces a good overview of midi notes and controllers.
 
@@ -38,11 +38,11 @@ Ardour is [well suited](http://manual.ardour.org/using-control-surfaces/controll
 
 Also equipped with a nice and extensive set of OSC commands is the non-free but reasonably priced Reaper. I find that Reaper has a great and easy-to-use Midi section that reminds me of the old Cubase version i ran on the AtariST. Since a few months there is a Linux native version that works well and can be downloaded from a somewhat [hidden Cockos](https://www.landoleet.org/) website.
 
-![Reaper](http://members.home.nl/mag.knevel/OSC/Reaper.png)
+![Reaper](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/OSC/Reaper.png)
 
 The OSC syntax is different from the OSC commands of Ardour, so another OSC Sound SoundObject has to be created. Both the Ardour and the Reaper OSC Sound SoundObjects can be downloaded from BlueShare in Blue.
 
-![Reaper OSC Sound SoundObject](http://members.home.nl/mag.knevel/OSC/ReaperOSC.png)
+![Reaper OSC Sound SoundObject](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/OSC/ReaperOSC.png)
 
 * at the moment, there are 4 different ways to control the playbackhead of Reaper
 * the standard input port for Reaper = 8000
@@ -51,4 +51,4 @@ Of course, the standerd OSC communication ports from both Ardour or Reaper can b
 
 _Addendum: Entering "localhost" as IP address allows you to run Blue and Ardour (as slave) on the same computer_
 
-Blue version 2.7.3, january 2018
+Blue version 2.7.3, october 2021
