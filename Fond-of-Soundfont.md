@@ -9,11 +9,11 @@ A brief explanation of the SF system is in order. Simply said, there are 3 parts
 2. tune those samples, stack them in Layers for velocity, and together they make an Instrument (instrument numbers, can be hundreds)
 3. pan the instrument, and 1 or more Instruments together can make a Preset. The Preset = the Bank number (max 128) + Program number (max 128)
 
-![SF](http://members.home.nl/mag.knevel/SoundFont/SFstructure.png)
+![SF](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/SFstructure.png)
 
 Programs like Polyphone, Swami, SynthFont or Viena are freely available. They show what samples are stacked in what key and show their velocity ranges. Blue has a SoundFont Viewer built-in that is based on 2 Csound opcodes, but sometimes you need more detailed information when working with Soundfonts; keys from the keyboard layout can be "empty", there is just no sample assigned to it. The Blue SFviewer does **not** show this kind of detailed information. 
 
-![SFsmall](http://members.home.nl/mag.knevel/SoundFont/SoundFontViewer_small.png)
+![SFsmall](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/SoundFontViewer_small.png)
 _The Soundfont Viewer in Blue shows the name, bank and preset number_ 
 
 In Csound, there are opcodes like sfinstr that use level 2), but the 4 SF players I present all use level 3) with the exception of 4), so the last and most complete stage. A brief introduction:
@@ -36,9 +36,9 @@ In Csound, there are opcodes like sfinstr that use level 2), but the 4 SF player
 + so using the PianoRoll Object with only scale 12TET seems logical and first choice. In the PianoRoll Object, choose in Properties → Pch Generation → MIDI.
 + all the other Score Objects like Jmask or Generic Score can, of course, be used; a generated note with midi key number 60.386451 will automatically be rounded to the whole note- in this case 60. Same goes for the velocity values.
 
-![SFluidly](http://members.home.nl/mag.knevel/SoundFont/SFluidly.png)
+![SFluidly](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/SFluidly.png)
 
-Listen to [an example](http://members.home.nl/mag.knevel/SoundFont/SFluidly.ogg) of the Equal Temperament scale of SFluidly.
+Listen to [an example](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/SFluidly.ogg) of the Equal Temperament scale of SFluidly.
 ***
 
 ## Sfplayer
@@ -48,16 +48,16 @@ Listen to [an example](http://members.home.nl/mag.knevel/SoundFont/SFluidly.ogg)
 + capable of  microtuning, using scales that can be set in the PianoRoll Object. The Pitch Generation in Properties must be set to Frequency. Making clusters or clouds can be generated with JMask
 + the whole note is the basis of the sample being played. Generated frequencies that are not part of the ‘normal’ 12 notes in an octave system (12TET) are derived from this whole note. Then the pitches are modified by multiplication. An example is the Scala scale for a 24 notes in an octave and another for 48 notes in an octave. But you can free to design your own Scala scales or use existing ones (http://www.huygens-fokker.org/scala/)
 
-![48](http://members.home.nl/mag.knevel/SoundFont/48notes.png)
+![48](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/48notes.png)
 _48 notes in an octave_
 
-For example, [quarter-note.scl](http://members.home.nl/mag.knevel/SoundFont/quarter-note.scl) and [eight-note.scl](http://members.home.nl/mag.knevel/SoundFont/eight-note.scl) divide the octave in 24 and 48 slices
+For example, [quarter-note.scl](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/quarter-note.scl) and [eight-note.scl](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/eight-note.scl) divide the octave in 24 and 48 slices
 + SFplayer uses the looping points as programmed by the creator of the SF, but reverb or whatever effect must be added in the Mixer of Blue
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis (= not global). 
 
-![SFplayer](http://members.home.nl/mag.knevel/SoundFont/SFplayer.png)
+![SFplayer](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/SFplayer.png)
 
-A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.knevel/SoundFont/SFplayer.mp3) anymore….
+A (low quality) piano does not sound like a [piano](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/SFplayer.mp3) anymore….
 
 ***
 
@@ -70,9 +70,9 @@ A (low quality) piano does not sound like a [piano](http://members.home.nl/mag.k
 + the user can and must set the looping points and crossfade time. A good crossfade is one where it is impossible to hear a click when the end of the loop jumps back to the start of the loop. But, if you happen to think of the click as a nice artistic addition, go ahead…
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis (= not global)
 
-![SFXloop](http://members.home.nl/mag.knevel/SoundFont/SFloop.png)
+![SFXloop](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/SFloop.png)
 
-Here is some [crazy blues](http://members.home.nl/mag.knevel/SoundFont/SFloop.ogg) that shows SFXloop in action.
+Here is some [crazy blues](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/SFloop.ogg) that shows SFXloop in action.
 
 ***
 
@@ -96,8 +96,8 @@ While the Preset shows the 3 Layers as one instrument:
 This means that the Preset produces the sound of one of these Layers depending on how fast you push the midi keyboard,ie. what the value of the velocity is. Velocity value range 0-60 = Alto Sax - pp, range 61-95 = Alto Sax - mf, and range 96-127 = Alto Sax - ff. SFinst lets you choose for example, 0) Alto Sax - ff, giving you the full velocity range of 0-127 instead of only 0-60.
 + pitch bend envelope, amplitude envelope and filter envelope are on a **per note** basis (= not global)
   
-![SFinst](http://members.home.nl/mag.knevel/SoundFont/SFinst.png)
+![SFinst](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/SFinst.png)
 
-Some [lovely sounds](http://members.home.nl/mag.knevel/SoundFont/SFinst.ogg) made with SFinst...
+Some [lovely sounds](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/SFinst.ogg) made with SFinst...
 
-_Blue version 2.7.4, October 2020_
+_Blue version 2.7.4, October 2021_
