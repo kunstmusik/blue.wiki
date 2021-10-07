@@ -93,7 +93,7 @@ _AL = Automation Line, AL Point = the point on the Automation Line_
 
 
 
-![SM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/SingleMode.jpg)
+![SM](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Moves%20in%20Blue/SingleMode.jpg)
 
 _the marquee selects AL Points of the active AL_
 
@@ -101,7 +101,7 @@ _the marquee selects AL Points of the active AL_
 **Pasting**
 
 Here an image of a nicely pasted skyline, made by pasting several times at several spots!
-![pasting](http://members.home.nl/mag.knevel/Moves%20in%20Blue/pasting!!.png)
+![pasting](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Moves%20in%20Blue/pasting!!.png)
 
 ***
 
@@ -161,10 +161,10 @@ There are 3 ways to zoom:
 
 Combined with the Navigation Window that you get when pushing the magnifying glass next to + and - ( below + right in the Score window), you'll scroll quickly and efficiently through your composition. 
 
-![http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg](http://members.home.nl/mag.knevel/Moves%20in%20Blue/navigation%20window.jpg)
+![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Moves%20in%20Blue/navigation%20window.jpg](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Moves%20in%20Blue/navigation%20window.jpg)
 
 ***
 
 
 
-_date: April 2020, Blue version: 2.8.0_
+_date: october 2021, Blue version: 2.8.0_
