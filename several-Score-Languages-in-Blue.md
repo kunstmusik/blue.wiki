@@ -13,7 +13,7 @@ Using the External Object from Blue, and using the right command, SLs work well 
 The program and documentation can be found here: http://untwelve.org/static/microcsound/microcsound_docs.html
 
 _this section shows some of the microcsound language._
-![microcsound](http://members.home.nl/mag.knevel/Score%20languages/microcsound.png)
+![microcsound](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Score%20languages/microcsound.png)
 
 
 
@@ -22,21 +22,21 @@ _this section shows some of the microcsound language._
 csbeats is included in Csound. Information on csbeats can be found in the [Csound manual](http://csound.github.io/docs/manual/CsBeats.html). 
 
 _part of the csbeats language._
-![csbeats](http://members.home.nl/mag.knevel/Score%20languages/csbeats.png)
+![csbeats](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Score%20languages/csbeats.png)
 
 
 
 **scot**
 
-scot is included in Csound. An [old PDF manual](http://members.home.nl/mag.knevel/Score%20languages/csdmn197.pdf) of the Csound Manual (1996) has great documentation on scot.
+scot is included in Csound. An [old PDF manual](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Score%20languages/csdmn197.pdf) of the Csound Manual (1996) has great documentation on scot.
 
-![scot](http://members.home.nl/mag.knevel/Score%20languages/scot.png)
+![scot](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Score%20languages/scot.png)
 
 In the traditional musical score this translates to:
 
-![scotscore](http://members.home.nl/mag.knevel/Score%20languages/scot_score.png)
+![scotscore](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Score%20languages/scot_score.png)
 
 Caveat:
 - some SLs contain ftables. These must be copied and pasted in the Tables Tab, as ftables put in the ScoreObject Editor of Blue are not recognized and are omitted.  
 
-_Blue version 2.7.1_test, updated september 2017_
+_Blue version 2.7.1_test, updated october 2021_
