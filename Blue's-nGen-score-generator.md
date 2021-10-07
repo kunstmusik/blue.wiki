@@ -26,11 +26,11 @@ What ís an improvement is that the idea and structure of nGen is much clearer n
 
 Where the GUI of JMask has a different approach, the nGen score generator is based on 'choosing options and entering text'.
 
-![nGenObjectBuilder](http://members.home.nl/mag.knevel/nGen/nGenObjectBuilder.png)
+![nGenObjectBuilder](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/nGen/nGenObjectBuilder.png)
 
 This is the original version of nGen:
 
-![nGenObjectBuildertext](http://members.home.nl/mag.knevel/nGen/nGenObjectBuildertext.png)
+![nGenObjectBuildertext](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/nGen/nGenObjectBuildertext.png)
 
 As you can see, it's not a GUI like JMask that guides you through the process in that, when you click on an option, only those screens associated with this chosen option pops up. The nGen score generator follows the syntax of the textual nGen and thus exposes this syntax and how it is organized; Dynamic Data Functions, Commands, Input Filter, Output filter - the structure and idea behind nGen is revealed to the user in an organized way. p-fields are read from left to right, like the textual version. nGen calculates completely each p-field before going to the next one; Some tricks can be applied, for example appointing a higher number p-field before another, so that this higher numbered p-field can be 'used' as input on the next one. To top it off, Blue's Note Processors can be applied at a later stage as to provide nice variations on the musical gesture.
 
@@ -44,9 +44,9 @@ The nGen score generator is an ObjectBuilder Object; nGen is called by "ngen $in
 4. "only" 2 DDFs for one p-field are included in one ObjectBuilder Object, due to limited space on the computer screen.  
 ![mountainA](http://members.home.nl/mag.knevel/nGen/MountainA1.png)
 The nGen score generator has 2 DDF windows, so it is possible to move from one set of values to a second set of values (DDF A --> DDF B). When you need to be able to make more "moves" just copy the ObjectBuilder, put it to the previous one and you can go on "moving" another 2 times...
-![mountainB](http://members.home.nl/mag.knevel/nGen/MountainB1.png)
-As a sounding [example](http://members.home.nl/mag.knevel/nGen/mountain.ogg) for such use, the first ObjectBuilder Object is used (2 moves) that builds up the sonic tension with an opening lowpass filter, then closes again with a second ObjectBuilder.
-![crossing](http://members.home.nl/mag.knevel/nGen/crossing.png)
+![mountainB](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/nGen/MountainB1.png)
+As a sounding [example](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/nGen/mountain.ogg) for such use, the first ObjectBuilder Object is used (2 moves) that builds up the sonic tension with an opening lowpass filter, then closes again with a second ObjectBuilder.
+![crossing](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/nGen/crossing.png)
 _This is done by overlapping the 2 Objects._
 
 Some words on the syntax of nGen may be necessary, particularly on Dynamic Data Functions 'ra' (random) and 'mo,'ms' (move). It took me a while to figure out what the right code was to get the results i was looking for, so now to  summarize what i've found: 
@@ -56,6 +56,6 @@ Some words on the syntax of nGen may be necessary, particularly on Dynamic Data 
 
 ## Finally...
 
-The nGen score generator is an ObjectBulder Object from Blue and you can get it from [BlueShare](https://blue.kunstmusik.com/sound_objects/show_sound_object/27).  Of course, you'll need to have installed the nGen program itself: http://mikelkuehn.com/index.php/ng ,author: Mikel Kuehn. Running the Blue file should create [a cool sound.](http://members.home.nl/mag.knevel/nGen/nGenObjectBuilder.ogg) and provide a nice way to get you started. Please have a look at the Comments Tab of the ObjectBuilder which serves as a mini manual.
+The nGen score generator is an ObjectBulder Object from Blue and you can get it from [BlueShare](https://blue.kunstmusik.com/sound_objects/show_sound_object/27).  Of course, you'll need to have installed the nGen program itself: http://mikelkuehn.com/index.php/ng ,author: Mikel Kuehn. Running the Blue file should create [a cool sound.](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/nGen/nGenObjectBuilder.ogg) and provide a nice way to get you started. Please have a look at the Comments Tab of the ObjectBuilder which serves as a mini manual.
 
-_Blue version 2.7.3, januari 2018_
+_Blue version 2.7.3, october 2021_
