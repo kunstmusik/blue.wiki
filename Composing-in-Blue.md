@@ -100,10 +100,10 @@ And the Generic Score Object for this instrument:
 
 An Automation Line that replaces the Pfield (switch to -1) influences all values for what sound parameter that Pfield represents. The AL <amplitude> and the AL <pitch> in my example allows for variations inside the Object, while the Pfield are constant values.
 
-![Pfields module](http://members.home.nl/mag.knevel/Compose/Pfields.png)
+![Pfields module](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Compose/Pfields.png)
 _Optional Score Module_
 
-A blue file that explains it all can be found [here](http://members.home.nl/mag.knevel/Compose/Pfield.blue).
+A blue file that explains it all can be found [here](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Compose/Pfield.blue).
 
 ### Zero
 
@@ -115,7 +115,7 @@ My solution, after the instrument is more or less ready to be used in the compos
  
 Then - working from the Score - with a few ALs it is possible to mold those parameters of the note, but not more than 4 or 5 ALs per instrument. More ALs and I loose control! Too many options going on!! Also, with so many ALs the SoundLayer would become too colorful to distinguish AL from another. The Object looses information and overview. 
 
-![ALs](http://members.home.nl/mag.knevel/Compose/ALs.png)
+![ALs](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Compose/ALs.png)
 
 -sounding examples of Partikkulary  – how to play several notes at different heights to create a full texture?**
 
