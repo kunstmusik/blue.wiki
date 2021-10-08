@@ -1,5 +1,4 @@
-Your First Project
-by Andrés Cabrera
+_Author: Andrés Cabrera_
 
 (This tutorial was last modified in 2005 and is planned to be revised.)
 
@@ -9,14 +8,16 @@ Run blue using the appropriate script provided in the blue/bin directory. Use th
 
 We will first create an instrument. Go to the orchestra tab, and click on the [+] button under the 'Orchestra' title. From the pop-menu select Add Instrument>GenericInstrument.
 
-Instrument Library
+_Instrument Library:_
+
 ![imageplayer3.1](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/YourFirstProject/tutA_1.jpg)
 
 You will want to choose GenericInstrument when you want to create an ordinary csound instrument. An empty 'untitled' instrument iFs created. To rename an instrument, select it, press F2 and type the new name (e.g. 'Oscillator').
 
 The instrument library on the left panel is where instruments are saved for use in any blue project. To place an instrument in the library so it is always available, drag it to the Instrument Library folder.
 
-Assigning Instrument to Arrangement
+_Assigning Instrument to Arrangement:_
+
 ![imageplayer3.1](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/YourFirstProject/tutA_2.jpg)
 
 The '>' button brings an instrument from the library to the project. To remove an instrument from the project, select it and press '-'.
@@ -27,15 +28,14 @@ Now that the instrument is there, we need to define how it will sound. We use or
 
 We will create a simple oscillator with an amplitude envelope like this:
 
-`kenv linen 10000,1,p3,1`
+    kenv linen 10000,1,p3,1
+    asig oscil kenv, 440, gitab
+    outs asig,asig
 
-`asig oscil kenv, 440, gitab`
-
-`outs asig,asig`
-
-Editing Instrument
+_Editing Instrument:_
 
 ![imageplayer3.1](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/YourFirstProject/tutA_3.jpg)
+
 Try using blue's autocompletion feature like this: type 'line' and press ctrl-Space Bar. A pop-up window will display all known opcodes that begin with line. Once you select 'linen' you will have a template to fill in the apropriate values.
 
 If you need to remember the syntax for an opcode, place the cursor over it and press Shift-F1. If you have set correctly the Csound Documentation Directory, the html help for the opcode will be displayed if available. See the section 'Installing blue' on the main blue documentation (F1) for details on setting up the C.D.R.
@@ -44,7 +44,7 @@ To define the oscillator table we will use ftgen, and place the following code i
 
 `gitab ftgen 1,0,1024,10,1`
 
-Adding an FTable for the Instrument
+_Adding an FTable for the Instrument:_
 
 ![imageplayer3.1](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/YourFirstProject/tutA_4.jpg)
 
@@ -60,7 +60,7 @@ First we will give a name to our sound layer. Simply click on the black area bel
 
 To create a note, go to the timeline on the right, and in line with the sound layer, right-click, and select 'Add New GenericScore'.
 
-Adding a Generic Score
+_Adding a Generic Score:_
 
 ![imageplayer3.1](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/YourFirstProject/tutA_5.jpg)
 
@@ -68,19 +68,22 @@ GenericScore allows ordinary csound code to be used, in this case things like 'i
 
 `i 1 0 1`
 
-Editing a Generic Score
+_Editing a Generic Score:_
+
 ![imageplayer3.1](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/YourFirstProject/tutA_6.jpg)
 
 You can preview how the object will generate the csound score by pressing the [ t e s t ] button on the right side of the panel. Notice that the start time is the place where the object was placed on the timeline, but the duration of the note is 2 seconds instead of the 1 second we typed. By default blue creates genericScore objects set to 'scale' the notes inside it. Try dragging the right corner of the object to make it longer, and try the [test] button again. The duration of the note now scales to the size of the object. Don't forget that when multiple notes are inside an object, it is the note with the longest duration that scales to the size of the object and the rest of the notes are scaled proportionally.
 
 Now let's create a second note a few seconds later. First zoom out by pressing the '-' button on the right endof the horizontal scroll bar. Now select the genericScore we have created and press ctrl-C (or command-C on Mac), and right click where you want to paste the copy and select 'Paste'. You should now have two objects like in figure 7.
 
-Copying SoundObjects
+_Copying SoundObjects:_
+
 ![imageplayer3.1](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/YourFirstProject/tutA_7.jpg)
 
 You can use the snap feature to move the objects by fixed values. press the [...] button on the upper right corner of the timeline to open the snap properties. Enable snap to 1 second (Fig. 8). You can also configure the timeline time display to show numbers instead of time. This is useful if you set the tempo using a 't' statement, and want blue to display numbers instead of time values.
 
-Setting Timeline Options
+_Setting Timeline Options:_
+
 ![imageplayer3.1](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/YourFirstProject/tutA_8.jpg)
 
 Now move and shape the objects so the first starts at 0, with a duration of 5 seconds, and the second starts at 10, again with a duration of 5. It's always good to check using [test] to make sure things are how you want them to be.
