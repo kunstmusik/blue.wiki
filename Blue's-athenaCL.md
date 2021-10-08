@@ -1,6 +1,7 @@
 _Author: Menno Knevel_
 
-_**This page is no longer updated, because athenaCL is dependent on Python2.7 and no longer part of modern Linux distributions**_
+_**This article is outdated as the original athenaCL was dependent on Python2.7, which is no longer part of modern (Linux?) distributions.
+A new fork of AthenaCL can be found here: https://github.com/ales-tsurko/athenaCL. Ales Tsurko ported the program to Python3, and recently, a seed option has been added by Michael Gogins and Menno Knevel.**_
 
 # AthenaCL in Blue
 
@@ -97,5 +98,5 @@ Here is a [sounding example](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Blue
 Wanting to use the AthenaCL system with Blue forced me to make some decisions. I needed to organize the remaining options into groups. It made me aware that building a score generator in Blue is different from building an instrument. There is still a lot of data to put in manually - on the other hand, the Dropdown Menu containing the ParameterObject's Names or Texture Modules gives a far better overview then i have ever had when compared to the terminal/Python/AthenaCL program. The ObjectBuilder has a better overview of what the athenaCL settings will likely do when pushing the TEST button. Generating score has become easier and it is more fun to try out things quickly, although the [manual](http://www.flexatone.org/static/docs/athenacl/www/index.htm) of AthenaCl is never far away...
 
 
-_Blue version 2.7dev, october 2021_
+_october 2021_
                                                
