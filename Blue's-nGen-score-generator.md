@@ -60,4 +60,4 @@ Some words on the syntax of nGen may be necessary, particularly on Dynamic Data 
 
 The nGen score generator is an ObjectBulder Object from Blue and you can get it from [BlueShare](https://blue.kunstmusik.com/sound_objects/show_sound_object/27).  Of course, you'll need to have installed the nGen program itself: http://mikelkuehn.com/index.php/ng ,author: Mikel Kuehn. Running the Blue file should create [a cool sound.](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/nGen/nGenObjectBuilder.ogg) and provide a nice way to get you started. Please have a look at the Comments Tab of the ObjectBuilder which serves as a mini manual.
 
-_Blue version 2.7.3, october 2021_
+_october 2021_
