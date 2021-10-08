@@ -130,6 +130,7 @@ Pro:
   * available as a GUI in Blue (Jmask)
   * is pretty fast
   * you can give a seed value in JMask, so you can keep the values you like
+
 ![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/seed.png](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/seed.png)
   * took me a rainy afternoon to understand the program
 
@@ -187,6 +188,7 @@ Pro:
 * they are a fundamental part of Blue, so easy to apply 
 * well documented.
 * the random sections of the Note Processors have a seed option
+
 ![http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/note_seed.png](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/CAACs%20in%20Blue/note_seed.png)
 
 Con:
