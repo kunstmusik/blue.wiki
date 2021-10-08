@@ -42,11 +42,13 @@ The nGen score generator is an ObjectBuilder Object; nGen is called by "ngen $in
 2. use of macro's, expressions and the File Preprocessing of the textual nGen are not (yet?) possible.
 3. a few textual functions and commands cannot be included, like 'rd' (= global random dev). This is replaced by 'dv' (= p-field rand dev) command and the global 'rs' (= global random seed), which makes it sufficient for most needs.
 4. "only" 2 DDFs for one p-field are included in one ObjectBuilder Object, due to limited space on the computer screen.  
-![mountainA](http://members.home.nl/mag.knevel/nGen/MountainA1.png)
+![mountainA](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/nGen/MountainA1.png)
 The nGen score generator has 2 DDF windows, so it is possible to move from one set of values to a second set of values (DDF A --> DDF B). When you need to be able to make more "moves" just copy the ObjectBuilder, put it to the previous one and you can go on "moving" another 2 times...
 ![mountainB](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/nGen/MountainB1.png)
+
 As a sounding [example](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/nGen/mountain.ogg) for such use, the first ObjectBuilder Object is used (2 moves) that builds up the sonic tension with an opening lowpass filter, then closes again with a second ObjectBuilder.
 ![crossing](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/nGen/crossing.png)
+
 _This is done by overlapping the 2 Objects._
 
 Some words on the syntax of nGen may be necessary, particularly on Dynamic Data Functions 'ra' (random) and 'mo,'ms' (move). It took me a while to figure out what the right code was to get the results i was looking for, so now to  summarize what i've found: 
