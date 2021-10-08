@@ -1,6 +1,6 @@
 _Author: Menno Knevel_
 
-_**This article is outdated as the original athenaCL was dependent on Python2.7, which is no longer part of modern (Linux?) distributions.
+_**This article is outdated as the original athenaCL was depending on Python2.7, which is no longer part of modern (Linux?) distributions.
 A new fork of AthenaCL can be found here: https://github.com/ales-tsurko/athenaCL. Ales Tsurko ported the program to Python3, and recently, a seed option has been added by Michael Gogins and Menno Knevel.**_
 
 # AthenaCL in Blue
