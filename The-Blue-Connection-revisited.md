@@ -3,7 +3,7 @@ _author: Menno Knevel_
 
 # Lighter and Faster
 
-Connecting two computers, running Blue on one computer and a DAW on another, and let Blue do the controlling of that DAW. This can be done by the Jack Transport mechanism, as described here: https://github.com/kunstmusik/blue/wiki/The-Blue-Connection
+Connecting two computers, running Blue on one computer and a DAW on another, and let Blue do the controlling of that DAW. This can be done by the Jack Transport mechanism.
 
 But there is a even better way to achieve this goal, using the OSC protocol. This protocol proves to be better, because
 * it is very fast
@@ -51,4 +51,4 @@ Of course, the standerd OSC communication ports from both Ardour or Reaper can b
 
 _Addendum: Entering "localhost" as IP address allows you to run Blue and Ardour (as slave) on the same computer_
 
-Blue version 2.7.3, october 2021
+_october 2021_
