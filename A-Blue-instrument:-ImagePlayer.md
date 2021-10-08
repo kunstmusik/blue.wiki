@@ -4,7 +4,7 @@ Blue has some excellent ways to generate scores by using of scripts (python, Clo
 
 There is yet another way to generate scores, that seems random, but in fact is not: scan an image and convert it to sound. The sounding result will depend on the image. In fact it is a stable entity, but the user still has ways to influence the final outcome by changing the many parameters of the sounding result. Clearly scanning the image with this instrument 'follows' the patterns and colors as can be seen in the image, but frequency range, at what starting/ending point it will scan, turned upside down or rotated, and several more parameters can be tweaked.
  
-I have uploaded in BlueShare an instrument called ImagePlayer. It uses the image opcodes created by Cesare Marilungo. In the manual, have a look at http://csound.github.io/docs/manual/ImageopcodesTop.html.
+I have uploaded in BlueShare an instrument called ImagePlayer. It uses the image opcodes created by Cesare Marilungo. In the manual, have a look at https://csound.com/manual/ImageopcodesTop.html.
 
 # What can it do? And...how?
 
