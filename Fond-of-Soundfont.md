@@ -14,6 +14,7 @@ A brief explanation of the SF system is in order. Simply said, there are 3 parts
 Programs like Polyphone, Swami, SynthFont or Viena are freely available. They show what samples are stacked in what key and show their velocity ranges. Blue has a SoundFont Viewer built-in that is based on 2 Csound opcodes, but sometimes you need more detailed information when working with Soundfonts; keys from the keyboard layout can be "empty", there is just no sample assigned to it. The Blue SFviewer does **not** show this kind of detailed information. 
 
 ![SFsmall](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/SoundFontViewer_small.png)
+
 _The Soundfont Viewer in Blue shows the name, bank and preset number_ 
 
 In Csound, there are opcodes like sfinstr that use level 2), but the 4 SF players I present all use level 3) with the exception of 4), so the last and most complete stage. A brief introduction:
@@ -100,4 +101,4 @@ This means that the Preset produces the sound of one of these Layers depending o
 
 Some [lovely sounds](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/SoundFont/SFinst.ogg) made with SFinst...
 
-_Blue version 2.7.4, October 2021_
+_Blue version 2.8.1, October 2021_
