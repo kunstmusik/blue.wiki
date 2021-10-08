@@ -1,3 +1,6 @@
+**_under construction_**
+
+
 For years I’ve made music using tape recorders, in particular using tape loops. A tape loop is a piece of recording tape of about 20 cm, glued and attached to itself so it becomes an “endless” loop. Short sounds could be recorded on this tape loop, and in different tape speeds. We played this tape for about 10 minutes – not longer because of the wear and the sound degradation and then planned our musical strategy.
 
 Concentrating and hallucinating on this short collection of sounds we often found that, in fact, the _total_ composition was already “hidden” in those repeating few seconds. Now it was a matter of extracting the complete composition from this dense structure and creating a composition of, let’s say, 3 or 10 minutes. We found that there were 2 main possibilities: either it would become a Dance (rythmic piece) or an Atmosphere (allowing for longer, evolving structures). 
