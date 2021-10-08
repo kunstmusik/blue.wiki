@@ -1,4 +1,5 @@
-Scripting
+_Author: Steven Yi_
+
 The blue music composition environment entails the use of timelines on which SoundObjects are placed. these SoundObjects are basically lists of notes, grouped as a single perceived object. These can be as simple as a single note, or a group of notes one might handle as a "motive", the "bassline for the A phrase", "the results of an predetermined matrix of sounds and silences through 28 flippings of coins", or "the stochastic group motion of migrating birds mapped to 17 instruments that produce variable timbres", etc. but underneath it all, regardless of what SoundObject you use, ultimately the SoundObject will produce notes in which blue will add to the running score and output to a .CSD file.
 
 Seen this way, blue represents a sort of visual note-generator scheduling system. when blue was earlier on in it's development, I realized that in creating blue, I created a simple generic temporal framwork which would allow people to create score generators and only worry about generating those scores, while easily adding them to the framework of blue which would allow the manipulation and scheduling of those score generators without the original authors having to worry about developing that aspect of it. as my imagination began to wander, I saw that things like cmask, mother, cybil, and other scoring languages that have been built over time for csound could be used in the way they've always been used, but that they could easily be integrated into blue.
@@ -19,7 +20,9 @@ As blue has developed the past couple of years, from its initial goals of embedd
 
 From my own experience, I'd highly recommend to anyone that they learn a little bit about scripting and how to use it to achieve their musical goals, as I've found the experience highly liberating and musically rewarding .
 
-Why Use Scripting?
+
+
+#  Why Use Scripting?
 For some, the use of scripting or programming may never be a factor in how they go about creating their music, as the tools they have already are enough. But for some, it may be easier to go about expressing their needs musically by use of script. and for others, there just might not be anything available to do what one wants to do.
 
 Within blue, there are many ways to go about expressing and designing your musical work. Included with blue are the built in SoundObjects which can take in standard csound scores. Together with the use of the noteProcessors in blue, already there are the tools to write standard csound scores, move them in time, and manipulate those scores by adding or multiplying pfields by user given values(to achieve things like scaling amplitudes or transposing notes) or retrograde notes.
@@ -36,7 +39,8 @@ In the past, I've also built simple functions to do a very specific task, like "
 
 Those are some of my reasons for the use of script for musical work, and I'm sure others have their own reasons. In the end, it's up to you to evaluate your situation and see if it will aid in your work or not.
 
-Scripting and blue
+
+# Scripting and blue
 Every once in a while someone releases a new program for score generation, a utility they've decided to make for their own benefit that they've graciously shared with the community. Often, these musical tools are exclusive in their use, meaning they're good for their use, but are difficult to integrate with other work.
 
 For example: say you're working on a piece and want to use an external score generator to generate a score to add to your piece. now, in experimenting, you might have to:
@@ -65,7 +69,9 @@ As an example, in my recent work with the Python SoundObject, I've set up the fi
 
 The next two sections below will explain how to use the two different SoundObjects, and for the Python programmer, help you determine when you might want to use one object verse the other.
 
-External SoundObject
+
+# External SoundObject
+
 The External SoundObject is a generic object that allows you to write script within blue to be executed outside of blue and have the generated score be brought back in. The way this is implemented, blue will read in anything that the external program writes to stdout. for most scripting languages, this equates to a "print()" command of some sort in your script.
 
 The External SoundObject's editor takes in two inputs, a script and a commandline to run on that script. technically, when blue is in the score generating pass and comes to an external SoundObject, the external SoundObject writes your script to a temp file, then runs the commandline given, either swapping “$infile” with the name of the temporary file generated, or appending the name of the temporary file to the end of the commandline if no “$infile” is found.
@@ -88,11 +94,11 @@ When blue goes to generate a .CSD file and comes across your external SoundObjec
 
 2. blue executes the commandline given with that temp file.
 
-a) For the first commandline, it'll then run:
+> a. For the first commandline, it'll then run:
 
 `perl /tmp/temp4253.txt`
 
-b) For the second commandline, it'll then run:
+> b. For the second commandline, it'll then run:
 
 `/usr/bin/perl /tmp/temp4253.txt`
 
@@ -103,36 +109,36 @@ b) For the second commandline, it'll then run:
 
 And that's it!
 
-Note.
+**Note.**
 
 In general, all time values for start are from time-zero within the SoundObject. This is like taking a three notes: you know one starts at the beginning, one starts 1 second later, and one starts 2 seconds later. No matter where you put those three notes, the relationship of that block of notes is the same, one at the beginning, one 2 seconds later, etc. so it is with SoundObjects in blue. When you make a script to generate notes, have it start at time zero and let blue do the scaling and translation of time for the SoundObject. blue was made this way so that no matter what you generate within the block, the generated notes will start at the start of the SoundObject and will last the duration of the SoundObject.
 
 Now, any script that has a commandline that can execute on a file will work with blue. so, as another example, let's say you want to use Python and you're using the pmask library. You have both of these installed on your system and you know they work fine because you've tested them outside of blue. Now, let's say you wrote the following Python script (which really, was written by Hans Mikelson as a an example for using pmask, taken from the CSound Magazine):
 
-`from pmask import *`
+    from pmask import *
 
 
-     `density = Mask(UniformRandom(), PowerSegment([(0.0,`
- `0.03),  (20.0, 0.5)], 3.0), PowerSegment([(0.0, 0.08), (20.0, 1.0)], 3.0))`
-     `duration = Mask(UniformRandom(), PowerSegment([(0.0, `
- `0.4), (20.0, 3.0)], 1.0), PowerSegment([(0.0, 0.8), (20.0, 5.0)], 1.0))`
-     `frequency_mask = Mask(UniformRandom(), PowerSegment([(0.0,`
-  `3000.0), (20.0, 90.0)], 1.0), PowerSegment([(0.0, 5000.0), (20.0, 150.0)],`
-  `1.0))`
-     `frequency = Quantizer(frequency_mask, LinearSegment([(0.0,`
-  `400.0), (20.0, 50.0)]), 0.95)`
+         density = Mask(UniformRandom(), PowerSegment([(0.0,
+     0.03),  (20.0, 0.5)], 3.0), PowerSegment([(0.0, 0.08), (20.0, 1.0)], 3.0))
+         duration = Mask(UniformRandom(), PowerSegment([(0.0, 
+     0.4), (20.0, 3.0)], 1.0), PowerSegment([(0.0, 0.8), (20.0, 5.0)], 1.0))
+         frequency_mask = Mask(UniformRandom(), PowerSegment([(0.0,
+      3000.0), (20.0, 90.0)], 1.0), PowerSegment([(0.0, 5000.0), (20.0, 150.0)],
+      1.0))
+         frequency = Quantizer(frequency_mask, LinearSegment([(0.0,
+      400.0), (20.0, 50.0)]), 0.95)
 
-     `index = Mask(UniformRandom(), PowerSegment([(0.0,`
-`2.0),   (20.0, 3.0)], 1.0), PowerSegment([(0.0, 3.0), (20.0, 5.0)], 1.0))`
-     `panorama = Range(0, 1)`
+         index = Mask(UniformRandom(), PowerSegment([(0.0,
+    2.0),   (20.0, 3.0)], 1.0), PowerSegment([(0.0, 3.0), (20.0, 5.0)], 1.0))
+         panorama = Range(0, 1)
 
-     `amplitude = Lorenz('x')`
+         amplitude = Lorenz('x')
 
-     `ss = ScoreSection(0.0, 20.0, 1, density, duration, `
-`frequency,  index, panorama, amplitude)`
+         ss = ScoreSection(0.0, 20.0, 1, density, duration, 
+    frequency,  index, panorama, amplitude)
 
 
-     `print str(ss)`
+         print str(ss)
 
 and you tested it outside of blue and it worked fine. Well, now you could create an external SoundObject in blue, paste in this script, set the commandline to "python", and now have the notes imported into blue.
 
@@ -140,55 +146,55 @@ Let's try a non-scripting example now and use Mark Williamson's drum pattern sco
 
 copying in the example drum.pat file into the scripting area:
 
-`instrument1 "i1 $now .2 2000 2.2 0"`
-`instrument2 "i1 $now .2 2000 2.4 1"`
-`instrument3 "i1 $now .1 2000 4 1"`
-`instrument4 "i1 $now .2 2000 1.6 0.5"`
+    instrument1 "i1 $now .2 2000 2.2 0"
+    instrument2 "i1 $now .2 2000 2.4 1"
+    instrument3 "i1 $now .1 2000 4 1"
+    instrument4 "i1 $now .2 2000 1.6 0.5"
 
-`instrument5 "i1 $now .1 2000 4 0"`
-`pattern1 1 1 1 `
-`pattern2 1 1`
+    instrument5 "i1 $now .1 2000 4 0"
+    pattern1 1 1 1 
+    pattern2 1 1
 
-`pattern3 1 1 1 1`
-`pattern4 1 1 1 1 1 1 1 1`
-`pattern5 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1`
-`plist1 1 2`
-`ilist1 3 5`
+    pattern3 1 1 1 1
+    pattern4 1 1 1 1 1 1 1 1
+    pattern5 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+    plist1 1 2
+    ilist1 3 5
 
-`bar length 1 second`
-`time error .01`
-`# poly rhythm example`
-`loop 5`
+    bar length 1 second
+    time error .01
+    # poly rhythm example
+    loop 5
 
- `play 1 with 1`
- `play 2 with 2`
+     play 1 with 1
+     play 2 with 2
 
-`endloop`
-`# straight 4/4`
+    endloop
+    # straight 4/4
 
-`loop 5  `
- `play 2 with 1`
- `play 3 with 3`
-
-
-`endloop`
-
-`loop 5 `
- `play plist 1 with 4`
-
- `play 4 with ilist 1`
-
- `play 3 with 1`
-`endloop`
+    loop 5  
+     play 2 with 1
+     play 3 with 3
 
 
-`loop 5 `
- `play plist 1 with 4`
- `play 5 with ilist 1`
+    endloop
 
- `play 4 with 1`
+    loop 5 
+     play plist 1 with 4
 
-`endloop`
+     play 4 with ilist 1
+
+     play 3 with 1
+    endloop
+
+
+    loop 5 
+     play plist 1 with 4
+     play 5 with ilist 1
+
+     play 4 with 1
+
+    endloop
 
 Having unzipped the drumscript.zip into my home direcotory, I used the following commandline:
 
@@ -198,19 +204,19 @@ I ran the test button and got... nothing! I got alot of exceptions printed to th
 
 Score generation programs can either print out to stdout or write out to a file. If writing out to a file, care must be taken to use the $outfile parameter of the External SoundObject so that after the external program finishes, blue will know to grab the file's contents back into blue.
 
-Python SoundObject
+# Python SoundObject
 The Python SoundObject is a Python-only scripting SoundObject which uses the Jython Python interpreter (more information about this all-Java Python interpreter is available at http://www.jython.org). Jython is included with blue, and being so, it means that if you are using the Python SoundObject in blue, you do not need Python installed on your computer. The Python SoundObject is made in such a way that it in no way uses any Python installations you may or may not have on your computer, but instead only uses what is a part of Jython. If you want to add extra packages and libraries to use with the Python SoundObject, you may copy them into the lib/PythonLib directory or in the userhome/.blue/pythonLib folder. As an example of adding your own library, you can see that already included with blue in the lib/PythonLib directory is the pmask library by Maurizio Umberto Puxeddu (currently, I do not know where this library exists anymore on the internet; if you know where it can be downloaded from, please let me know and I will update this part of the documentation to better give credit to Maurizio).
 
 So, to clarify, having a Python interpreter installed on your computer does not in any way affect the Python SoundObject within blue; they are two completely different entities. also, if you have a library installed for use with your Python interpreter installed on your computer, it will *NOT* be accessible to the Python SoundObject. to use it, you will have to copy it into the lib/PythonLib directory of blue.
 
 Note: what you could do, also, is put the individual libraries you install in the lib/PythonLib directory as part of your PythonPATH environment variable, such that all of the libraries will be both accessible to your Python interpreter on your computer as well as the one in blue. It is not recommended to put the entire PythonLib directory as part of your PythonPath, however, as the PythonLib has many of the same files from the standard Python installation and may cause issues with locating standard library files. However, I find that just copying the library twice into both the PythonLib and my standard Python install's directory to be sufficient and easier to manage.
 
-Using Python with the External SoundObject versus the Python SoundObject
+## Using Python with the External SoundObject versus the Python SoundObject
 This has been the most often asked question since the addition of the external SoundObject blue, and when I initially put in the external SoundObject, I thought that the Python SoundObject would become somewhat unnecessary.
 
 But a week or so after the addition the of externalObject, I started using Python alot more in conjunction with blue and found that the Python SoundObject has a few key benefits which make me use it now everyday.
 
-The Case for Using the External SoundObject
+### The Case for Using the External SoundObject
 First of all, performance of the PythonObject is not as fast as using the standard Python interpreter with the external SoundObject. For simple scripts, the difference in speed isn't that noticeable, but when using something like pmask which has alot of calculations when generating score output, the speed difference does become an issue. If speed is an issue, then you might choose to use the external SoundObject, if the benefits listed below aren't an issue.
 
 Also, if you have an existing Python interpreter installed on your computer and have libraries installed and are just simply used to your setup, then it might be just plain easier to use your existing Python setup rather than dealing with where things are in blue and managing having libraries installed for both the resident Python interpreter and blue's PythonLib.
@@ -219,7 +225,7 @@ And to add to all of that, you may be using features which are part of the most 
 
 So, if the Python SoundObject is slower, if you have to manage another set of libraries, and you might not have all of the features of standard Python available, why use the Python SoundObject at all?
 
-The Case for Using the Python SoundObject
+### The Case for Using the Python SoundObject
 Now, just to let you know, I use exclusively the Python SoundObject when I'm doing Python scripts in blue. I haven't come across any of the standard libraries I've needed that were't included with Jython, and if it's a sign of anything, Maurizio Umberto Puxeddu's pmask library works fine with the PythonObject.
 
 One of the things I used to do is keep an installation of blue on a zip disk, including my work. The nice thing about this was that I was able to take this disk and work off it while at work on a windows machine, as well as take it home everyday to my linux machine and start up blue without having to do anything different. Because I used the PythonObject at that time, I didn't have to worry at all about anything installed within either system, as all of it was contained within blue. It's also a reassuring thought that if I took my work to a friend's computer, be it a macintosh, windows, or linux pc, I wouldn't have to worry about if Python was installed on their computer.
@@ -234,18 +240,18 @@ For setting up my piece, I developed some classes to use in Python, instantiated
 
 to better clarify, my first PythonObject has scripts like:
 
-`class Yo(): `
-    `def do(self, a,b):`
-        `print "doing something with " + str(a) + " : " + str(b)`
+    class Yo(): 
+        def do(self, a,b):
+            print "doing something with " + str(a) + " : " + str(b)
 
-    `def yoyo(self, a,b):`
-        `print "do something with a and b which are instances of Yo()"`
+        def yoyo(self, a,b):
+            print "do something with a and b which are instances of Yo()"
 
 while my second PythonObject has script like
 
-`generator1 = Yo()`
-`generator2 = Yo()`
-`generator3 = Yo()`
+    generator1 = Yo()
+    generator2 = Yo()
+    generator3 = Yo()
 
 while all other PythonObjects in my piece have a minimal amount of script, something like:
 
@@ -259,7 +265,7 @@ Note: as a warning, also because of the execution order, if you reopen your piec
 
 Because of this alone, I find I use the Python SoundObject more than I do using the external SoundObject. if I was to use the external SoundObject and wanted work an even remotely similar manner, I'd have to come up with some strange hack to maybe write script in one external object have the execution of that object write that script into a file which would have to be reimported into other scripts. not a horrible hack, but enough for me to want to avoid, especially when it's not necessary. (though, if you're programming in a scripting language besides Python, you would hack to work in a manner like this...)
 
-Usage
+## Usage
 For the PythonObject, instead of using a print command to stdout to bring things back into blue, you simply assign the variable
 
 `score`
@@ -288,33 +294,33 @@ variable in the interpreter and assign the variable
 
 the value of the duration of the SoundObject on the timeline. For this example, it does not affect the outcome of the score generated
 
-3. Next, blue runs the script. in this case, the only thing that happens is that the
+2. Next, blue runs the script. in this case, the only thing that happens is that the
 
 `score`
 
 variable is being assigned the text string of a single note, along with a newline.
 
-4. At the end of the script's execution, the
+3. At the end of the script's execution, the
 
 `score`
 
 variable is read. the score variable may or may not have anything assigned to it, but the script within the PythonObject is still run. this allows for the possibility of code that needs to be run but doesn't necessary need to generate score text at that time. (as mentioned above in The Case for Using the Python Object)
 
-5. blue parses the score text, making Note objects for blue to use, applies scaling and translation of time to make the genreated notes start at the time of the PythonObject and last the subjective duration, then applies any noteProcessors.
+4. blue parses the score text, making Note objects for blue to use, applies scaling and translation of time to make the genreated notes start at the time of the PythonObject and last the subjective duration, then applies any noteProcessors.
 
 And that's it!
 
 For the following example, I will make a very simple score generator that produces as many notes as I give as an argument. the entire code for the script is:
 
-`def generateNotes(numOfNotes):`
-    `scoreText = ""`
+    def generateNotes(numOfNotes):
+        scoreText = ""
 
-    `for i in range(numOfNotes):`
-        `scoreText += "i1 " + str(i) + " 2 3 4 5\n"`
+        for i in range(numOfNotes):
+            scoreText += "i1 " + str(i) + " 2 3 4 5\n"
 
-    `return scoreText`
+        return scoreText
 
-`score = generateNotes(10)`
+    score = generateNotes(10)
 
 The function I made,
 
@@ -326,16 +332,16 @@ The function I made,
 
 , I would have gotten the result:
 
-`i1 0 2 3 4 5 `
-`i1 1 2 3 4 5`
-`i1 2 2 3 4 5`
-`i1 3 2 3 4 5`
-`i1 4 2 3 4 5`
-`i1 5 2 3 4 5`
-`i1 6 2 3 4 5`
-`i1 7 2 3 4 5`
-`i1 8 2 3 4 5`
-`i1 9 2 3 4 5`
+    i1 0 2 3 4 5 
+    i1 1 2 3 4 5
+    i1 2 2 3 4 5
+    i1 3 2 3 4 5
+    i1 4 2 3 4 5
+    i1 5 2 3 4 5
+    i1 6 2 3 4 5
+    i1 7 2 3 4 5
+    i1 8 2 3 4 5
+    i1 9 2 3 4 5
 
 This text string above is returned by the
 
@@ -353,7 +359,7 @@ variable and parses it and the proceeds with compiling out the .CSD file.
 
 Note: this is a very basic example of a note generator. As you work with Python more for score generation, you'll probably either create a slew of text-handling classes that use lots of regular expressions or a more object-based system that interacts amongst itself before generating score text output. I hope to address these types of design decisions in the near future in another tutorial which will hopefully help those new to scripting and programming learn how to go about analyzing music goals in terms of programming and then designing and implementing their solutions.
 
-Usage Ideas
+## Usage Ideas
 Using the external SoundObject and the Python SoundObject, besides their general usefulness of allowing scripting in blue, may be considered alternative methods of extending blue through script rather than compiling Java programs. The extensibility of the system is very open-ended, as whatever is available to Python and other languages now becomes accesible to blue, as well as using score-generating programs that are able to print to stdout.
 
 So if you wanted to write a perl script that hits weather websites on the internet, gathers data from them, and then maps that data to different parameters of a note generating algorithm, you could build that outside of blue, but then have the added benefit of being able to use that within blue.
@@ -364,7 +370,7 @@ Maybe even something simple like doing a text include of a text file could be do
 
 Also, you can approach building scripts for tools as also being prototypes for building fully qualified blue SoundObjects and noteProcessors in Java, which has the added benefit of being able to have a GUI added to it. so if you have a utility script you use often, suggesting it to a Java programmer could lead to it's inclusion into blue, where it could be remade in a way to have it be usable by non-programmers as well.
 
-Future Enhancements
+# Future Enhancements
 As blue has developed over time, and as the ways to use it are being augmented with each new build, I'm always looking for new ways to make the process of working with blue easier. My recent work with the Python SoundObject and the External SoundObject have shown me that there's a lot of neat things that can be done with blue, things I really didn't account for when I first built blue, and would now love to handle. For the future, in addition to developing more and more tools for blue itself, it would be nice to be able to have more conventional coding tools to aid scripters in the script work for blue. I'm aware of the limitations for debugging and console output right now in blue, but, then again, all of the scripting additions to blue are rather young, and blue's development continues every day.
 
 For immediate goals, I've written down the following as things I should look into now:
@@ -389,11 +395,9 @@ Finding a text editor component thats made for programming
 
 This would be fantastic, to find a Java text component that I can swap in that would handle things like syntax-hilighting of different languages, maybe has some kind of help system for syntax and references, etc. I haven't found one I could easily use or modify yet, but hopefully something will come along.
 
-Final Thoughts
+# Final Thoughts
 As time goes on, I'm sure there will be alot of additions to blue to help aid scripting and the use of other score generating programs within blue. I hope this tutorial has helped to show how to use the external SoundObject and Python SoundObject in blue, as well as helped show what's very possible by using these SoundObjects.
 
 If you have any comments, suggestions for improving this tutorial, or questions, please feel free to email me at stevenyi@gmail.com.
 
 Thanks and good luck!
-
-Steven
