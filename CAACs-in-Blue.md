@@ -23,7 +23,7 @@ But there are other Note Processors in Blue; they are post-processors that can m
 
 _In order to get an accurate translation from the events generated from AthenaCL, CMask or nGen as standalone programs to those programs used inside Blue as External SoundObjects/JMask, you should set "scaling" in the SoundObject Properties to "None". This should provide a 1:1 copy in events._
 
-**AthenaCL**
+## AthenaCL
 
 In a recent piece of mine I was using AthenaCL in an External SoundObject. AthenaCl is a program that prints out to screen (stdout), so the command to get the score back in Blue is: 
 
@@ -63,7 +63,7 @@ Con:
 * lot of options. It's not a program that I could master in a day. Took me a week.
 
 
-**JMask/CMask**
+## JMask/CMask
 
 From the Blue manual: “JMask is GUI score generating soundObject based on André Bartetzki's CMask. JMask currently supports all features of CMask except field precision.”
 
@@ -138,7 +138,7 @@ Con:
   * perhaps too simplistic / limited
 
 
-**nGen**
+## nGen
 
 According to the creator of the program, Mikel Kuehn: "nGen is similar to Alexander Brinkman's Score11 (available from the Eastman Computer Music Center) and Andre Bartetzki's CMask." Score11 is not freely available and will not be discussed here (I just don't have it).
 
@@ -173,7 +173,7 @@ Con:
 
 For sure, I do like its speed, and speed is an important thing if you are working intuitively when composing.
 
-**Note Processors in Blue**
+## Note Processors in Blue
 
 Objects in Blue can been seen as basic material. It is great to be able to make variations on an Object using the Note Processors. Again, a quote from the Blue manual: "NoteProcessors are applied after the notes of a SoundObject, Layer, LayerGroup, or Score are generated and before time behavior is applied. Processing starts with the first NoteProcessor in the chain and the results of that are passed down the chain." The TEST button in the SoundObject Editor will reveal its result _after_ it has been modified by a Note Processor.
 
@@ -195,7 +195,6 @@ Con:
 ***
 
 _date: december 2014_, _updated october 2021_
-_blue version: 2.7.1_
 
 Downloads:
 
@@ -205,4 +204,4 @@ Cmask (OSX) - http://www.anthonykozar.net/ports/cmask/ ported to OSX by: Anthony
 
 nGen - http://mikelkuehn.com/index.php/ng Author: Mikel Kuehn
 
-AthenaCL - http://www.flexatone.org/athena.html Author: Christopher Ariza
+AthenaCL - https://github.com/ales-tsurko/athenaCL Author: Christopher Ariza, ported to Python3 by Ales Tsurko
