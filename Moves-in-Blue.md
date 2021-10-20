@@ -40,56 +40,7 @@ Activating the Score mode can also be done with a shortcut: 1. The movements of 
 
 ## **Moving the Automation Line Points in Single Mode**
 
-Activating the Single Line mode can also be done with a shortcut: 2. The movements of AL Points can only be done on the same Layer.
-
-_AL = Automation Line, AL Point = the point on the Automation Line_
-
- <table style="width:100%">
-  <tr>
-    <th>what first...</th>
-    <th>...and then...</th>
-  </tr>
-  <tr>
-    <td>LeftClick on AL</td>
-    <td>On active AL, create AL point at mouse pointer</td>
-  </tr>
-  <tr>
-    <td>RightClick on AL point</td>
-    <td>Delete specific AL point</td>
-  </tr>
-  <tr>
-    <td>RightClick in Layer</td>
-    <td>Show submenu of active AL: Select Parameter, Edit Points, Import BPF, Export BPF</td>
-  </tr>
-  <tr>
-    <td>Alt+LeftClick on AL</td>
-    <td>Create new AL point but without disturbing the Y axis. AL does not move</td>
-  </tr>
-  <tr>
-    <td>Ctrl+LeftClick on AL Point</td>
-    <td>Move AL point up and down on same X-axis position OR Move AL point to left of right on same Y-axis position</td>
-  </tr>
-  <tr>
-    <td>To create marquee (= selection window), SHIFT+drag with mouse</td>
-    <td>Marquee selects one or more adjacent AL points. All AL points in it can be moved to left or right</td>
-  </tr>
-  <tr>
-    <td>To change position of AL points inside marquee</td>
-    <td>Marquee selects one or more adjacent AL points. Inside marquee, by pressing Ctrl the selected AL points can be moved to up/down (y values)</td>
-  </tr>
-  <tr>
-    <td>To copy AL points inside marquee</td>
-    <td>Ctrl+C to copy, then click with mouse pointer somewhere to deselect, then Ctrl+ (on the same Layer!) use mouse pointer where you want to paste the marquee AL points and click on that spot to paste</td>
-  </tr>
-  <tr>
-    <td>To delete AL points inside marquee</td>
-    <td>press Delete key on keyboard</td>
-  </tr>
-  <tr>
-    <td>Resize AL</td>
-    <td>leftClick and drag to select the AL Points. Hover mouse pointer over left or right side of Marquee, the cursor changes, then drag to re-scale</td>
-  </tr>
-</table> 
+_This part has been moved to the manual_
 
 
 
@@ -110,38 +61,7 @@ Here an image of a nicely pasted skyline, made by pasting several times at sever
 
 Activating the Multi Line mode can also be done with a shortcut: 3. The movements of AL points and Objects can only be done on the same Layer.
 
-_AL = Automation Line, AL Point = the point on the Automation Line_
-
- <table style="width:100%">
-  <tr>
-    <th>what first...</th>
-    <th>and then...</th>
-  </tr>
-  <tr>
-    <td>LeftClick+drag with mouse</td>
-    <td>The marquee selects all the ALs and AL points inside Marquee</td>
-  </tr>
-  <tr>
-    <td>LeftClick+drag with mouse</td>
-    <td>The marquee selects everything that is inside: all ALs and AL Points</td>
-  </tr>
-  <tr>
-    <td>LeftClick+SHIFT+drag with mouse</td>
-    <td>The marquee selects everything that is inside: AL points + Objects</td>
-  </tr>
-  <tr>
-    <td>Move Marquee</td>
-    <td>LeftClick and move to the left or right</td>
-  </tr>
-  <tr>
-    <td>Copy all inside Marquee (Ctr+c)</td>
-    <td>To paste, deselect, then Ctrl+click to paste at mouse pointer</td>
-  </tr>
-  <tr>
-    <td>Delete everything inside Marquee</td>
-    <td>press Delete key on keyboard</td>
-  </tr>
-</table> 
+_This part has been moved to the manual_
 
 ![MM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/MultiLineMode.png)
 
