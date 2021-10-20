@@ -63,7 +63,7 @@ Activating the Multi Line mode can also be done with a shortcut: 3. The movement
 
 _This part has been moved to the manual_
 
-![MM](http://members.home.nl/mag.knevel/Moves%20in%20Blue/MultiLineMode.png)
+![MM](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Moves%20in%20Blue/MultiLineMode.png)
 
 _everything in the marquee is selected: all ALs and their points as well as the SoundObject_
 
