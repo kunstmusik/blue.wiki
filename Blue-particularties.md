@@ -1,0 +1,2 @@
+- Blue PCH: works in PianoRoll but not in JMask. Tuning Note Processor and different scales.
+- <INSTR_ID>: useful to determine the instr number when using more than one of the same instr.
