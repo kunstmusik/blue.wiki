@@ -2,7 +2,9 @@ _Author: Menno Knevel_
 
 This article is a collection of things that i encounter when working in Blue, and - although maybe being perfectly logical in itself - strike me as being 'odd' or 'non-intuitive'.
 
-1. ISSUE: working to generate Scores with JMask, and wanting to scale the generated values with the Tuning Scale in the Note Processor. Main reasons were that i could easily change the Scale this way AND make use of the the Score Generator. The created Tuning Scale is one where an octave is divided in 24 slices. This still allows to see the notes relative to one another, like the PianoRoll and any other DAW showing a Midi layout of 12-notes-in-an-octave. Only this time 2 times the resolution...
+1. ISSUE: working to generate Scores with JMask, and wanting to scale the generated values with the Tuning Scale in the Note Processor. Main reasons were that i could easily change the scale this way AND make use of the the Score Generator to create dozens of events. My newly created Tuning Scale is one where an octave is divided into 24 slices. This still allows to think of the notes relative to one another like when using the PianoRoll and any other DAW showing a Midi layout of 12-notes-in-an-octave. Only this time 2 times the resolution...or i could easily replace this scale to a 48-notes-in-an-octave when i wanted to. Or 96 when i am looking for thick layers of sound, and possibly beating sounds.
+
+The Tuning Scale expects Blue PCH values, "a format similar to Csound PCH but differs in that it does not allow fractional values. Values are generated as "octave.scaleDegree" i.e. "8.22" would be octave 8 and scale degree 22 in a scale that has 23 or more notes" according to the manual. In my case there are 24 notes.
 
 ![Properties24Scale](https://user-images.githubusercontent.com/6670911/223716852-9731ed78-9cb8-4b53-b718-4e204149f857.png)
 
@@ -32,9 +34,9 @@ I hit the TEST button and get (of course) the result:
 
 ![ScorenGen2](https://user-images.githubusercontent.com/6670911/223726527-d6cf722a-f47d-4924-b552-b9e02481cfbe.png)
 
-This is the result i was looking for. Why does nGen do what i want and what is the difference between JMasK en nGen in this regard? Why does JMask think that 8.01 and 8.1 are one and the same?
+This is the result i was looking for. Why does nGen do what i want and what is the difference between JMask en nGen in this regard? Why does JMask think that 8.01 and 8.1 are one and the same?
 
-EXPLANAITION: 
+EXPLANAITION: the problem with JMask and Blue PCH is that it is treating values as numbers rather than as a string. It would need to be treated as a string to preserve the formatting of 8.10 vs. 8.1. However, Cmask treats it as just numbers. 
 
 
 2. <INSTR_ID>: useful to determine the instr number when using more than one of the same instr.
