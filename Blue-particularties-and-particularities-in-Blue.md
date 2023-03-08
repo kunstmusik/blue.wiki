@@ -2,7 +2,7 @@ _Author: Menno Knevel_
 
 This article is a collection of things that i encounter when working in Blue, and - although maybe being perfectly logical in itself - strike me as being 'odd' or 'non-intuitive'.
 
-1. ISSUE: working to generate Scores with JMask, and wanting to scale the generated values with the Tuning Scale in the Note Processor. The created Tuning Scale  is one where an octave is divided in 24 slices. This still allows to see the notes relative to one another, like the PianoRoll and any other DAW showing a Midi layout of 12-notes-in-an-octave. Only this time 2 times the resolution...
+1. ISSUE: working to generate Scores with JMask, and wanting to scale the generated values with the Tuning Scale in the Note Processor. Main reasons were that i could easily change the Scale this way AND make use of the the Score Generator. The created Tuning Scale is one where an octave is divided in 24 slices. This still allows to see the notes relative to one another, like the PianoRoll and any other DAW showing a Midi layout of 12-notes-in-an-octave. Only this time 2 times the resolution...
 
 ![Properties24Scale](https://user-images.githubusercontent.com/6670911/223716852-9731ed78-9cb8-4b53-b718-4e204149f857.png)
 
