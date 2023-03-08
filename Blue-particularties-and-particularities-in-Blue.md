@@ -34,7 +34,7 @@ Lets check what happens, this time not with the JMaskObject, but with nGen. In n
 
 ![nGenMoves](https://user-images.githubusercontent.com/6670911/223726156-fec45ca6-f5cb-4a64-9a84-e155db2e2da6.png)
 
-I hit the TEST button and get (of course) the result:
+I hit the TEST button and get (of course) a result:
 
 ![ScorenGen2](https://user-images.githubusercontent.com/6670911/223726527-d6cf722a-f47d-4924-b552-b9e02481cfbe.png)
 
