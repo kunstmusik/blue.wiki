@@ -43,7 +43,7 @@ This is the result i was looking for. Why does nGen do what i want and what is t
 EXPLANAITION: the problem with JMask and Blue PCH is that it is treating values as numbers rather than as a string. It would need to be treated as a string to preserve the formatting of 8.10 vs. 8.1. However, Cmask treats it as just numbers. 
 
 BUT:
-This is not the end of the story. Some interesting is happening...remember 261.625565? This is set as Base Frequency in the Tuning Scale Note Processor. For the Tuning Scale, the world exists as 24 slices. From 8.00 to 8.24 all goes well, but what happens if you go from 7.00 to 8.00?
+This is not the end of the story. Something else interesting is happening...remember 261.625565? This is set as Base Frequency in the Tuning Scale Note Processor. For the Tuning Scale, the world exists as 24 slices. From 8.00 to 8.24 all goes well, but what happens if you go from 7.00 to 8.00?
 
 ![Cross](https://user-images.githubusercontent.com/6670911/223768618-ed24dcc6-065f-42b3-b505-99d8ba9fc822.png)
 
