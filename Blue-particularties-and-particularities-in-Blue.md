@@ -22,8 +22,20 @@ The values are going from 8.00 to 8.24...all is well. So i expected to see, afte
 
 ![AllValues](https://user-images.githubusercontent.com/6670911/223722957-5d86014c-2710-4dc1-b19d-0e9080835d9e.png)
 
-No such thing! What is that strange value of 277 at the end of the row doing there? It looks misplaced! 8.1 and 8.2 are coverted incorrectly it seems.
+No such thing! What is that strange value of 277 at the end of the row doing there? It looks misplaced! 8.1 and 8.2 are coverted incorrectly it seems. Why does this happen? I did draw a straight line did i not??
 
-- Blue PCH: works in PianoRoll but not in JMask. Tuning Note Processor and different scales.
-- <INSTR_ID>: useful to determine the instr number when using more than one of the same instr.
+Lets check what happens, this time not with the JMaskObject, but with nGen. In nGen i move the values over the entire Object from 8.00 to 8.24 with precision 2. Precision 2 means a resolution of 0.01. And in the next pfield i do the same but with the Tuning Scale 24-in-an-octave.
+
+![nGenMoves](https://user-images.githubusercontent.com/6670911/223726156-fec45ca6-f5cb-4a64-9a84-e155db2e2da6.png)
+
+I hit the TEST button and get (of course) the result:
+
+![ScorenGen2](https://user-images.githubusercontent.com/6670911/223726527-d6cf722a-f47d-4924-b552-b9e02481cfbe.png)
+
+This is the result i was looking for. Why does nGen do what i want and what is the difference between JMasK en nGen in this regard? Why does JMask think that 8.01 and 8.1 are one and the same?
+
+EXPLANAITION: 
+
+
+2. <INSTR_ID>: useful to determine the instr number when using more than one of the same instr.
 
