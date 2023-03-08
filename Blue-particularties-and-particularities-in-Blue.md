@@ -15,6 +15,10 @@ The JMask Parameter was one that went in a straight line from 8.00 to 8.24. Thes
 
 ![JMaskTT](https://user-images.githubusercontent.com/6670911/223717289-ce2b5e28-0df0-45a9-bd17-2f09ebd76d74.png)
 
+_A closeup from the settings_   
+![closeup](https://user-images.githubusercontent.com/6670911/223772618-ba88a258-dfd7-485a-af0e-08a2220610f4.png)
+
+
 And, when i check the generated data without this conversion to Frequencies, i get to see:
 
 ![values](https://user-images.githubusercontent.com/6670911/223721183-b2c70bd1-509e-4796-871f-956c84d12340.png)
