@@ -48,7 +48,7 @@ Panic in the 24slices world!
 ![nGenCross](https://user-images.githubusercontent.com/6670911/223768739-088b7b7f-4d56-46b2-b89e-b3048f6aaab4.png)
 
 Here you see that all goes well from 7.00 to 7.24. Where it has reached the end of its world. It is the same value as 8.00! And 7.25 is 8.01!!
-Something to keep this in mind.
+Something to keep in mind.
 
 
 
