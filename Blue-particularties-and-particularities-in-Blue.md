@@ -24,7 +24,7 @@ And, when i check the generated data without this conversion to Frequencies, i g
 ![values](https://user-images.githubusercontent.com/6670911/223721183-b2c70bd1-509e-4796-871f-956c84d12340.png)
 
 
-The values are going from 8.00 to 8.24...all is well. So i expected to see, after Frequenciy Conversion, the values to go from 261 to 523.
+The values are going from 8.00 to 8.23...all is well. So i expected to see, after Frequenciy Conversion, the values to go from 261 to 508 Hertz.
 
 ![AllValues](https://user-images.githubusercontent.com/6670911/223722957-5d86014c-2710-4dc1-b19d-0e9080835d9e.png)
 
