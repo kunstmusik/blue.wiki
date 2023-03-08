@@ -11,7 +11,7 @@ The Tuning Scale expects Blue PCH values, "a format similar to Csound PCH but di
 The basic axis = 261.625565. This is an important value as you will see later in this story!
 
 
-The JMask Parameter was one that went in a straight line from 8.00 to 8.24. These values will be converted by the Tuning Scale to Frequencies. The Tuning scale is in fact a Scale To Frequency Converter.
+The JMask Parameter was one that went in a straight line from 8.00 to 8.24. These values are converted by the Tuning Scale to Frequencies. The Tuning scale is in fact a Scale To Frequency Converter.
 
 ![JMaskTT](https://user-images.githubusercontent.com/6670911/223717289-ce2b5e28-0df0-45a9-bd17-2f09ebd76d74.png)
 
