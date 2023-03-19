@@ -56,5 +56,7 @@ Something to keep in mind.
 
 
 
-2. <INSTR_ID>: useful to determine the instr number when using more than one of the same instr.
+2. ISSUE AT HAND: <INSTR_ID>: useful to determine the instr number when using more than one of the same instr.
+
+3. ISSUE AT HAND: K and I rate Dropdown Menu and Checkboxes
 
