@@ -1,8 +1,11 @@
 _Author: Menno Knevel_
 
-This article is a collection of things that i encounter when working in Blue, and - although maybe being perfectly logical in itself - strikes me as being 'odd' or 'non-intuitive'.
+This article is a collection of things that i encounter when working in Blue, and - although maybe being perfectly logical in itself - strikes me as being 'odd' or 'non-intuitive'. I have to mention that programming does not come naturally to me, but somehow i find the energy to struggle on. I want to say that some of the subjects below may have been a bit of a puzzle for me, for others the solutions may have been so obvious that they are not even worth mentioning.
 
-1. ISSUE AT HAND: working to generate Scores with JMask, and wanting to scale the generated values with the Tuning Scale in the Note Processor. Motivation was that i could easily change the scale this way AND make use of the the Score Generator to create dozens of events. My newly created Tuning Scale is one where an octave is divided into 24 slices. This still allows to think of the notes relative to one another like when using the PianoRoll. Or any other DAW showing a Midi layout of 12-notes-in-an-octave. Only this time 2 times the resolution... i can then easily replace this 24 scale to a 48-notes-in-an-octave whenever i wanted to, just to try things out. Or 96 when i am looking for thick layers of sound, and possibly beating sounds.
+
+## working to generate Scores with JMask
+
+and wanting to scale the generated values with the Tuning Scale in the Note Processor. Motivation was that i could easily change the scale this way AND make use of the the Score Generator to create dozens of events. My newly created Tuning Scale is one where an octave is divided into 24 slices. This still allows to think of the notes relative to one another like when using the PianoRoll. Or any other DAW showing a Midi layout of 12-notes-in-an-octave. Only this time 2 times the resolution... i can then easily replace this 24 scale to a 48-notes-in-an-octave whenever i wanted to, just to try things out. Or 96 when i am looking for thick layers of sound, and possibly beating sounds.
 
 The Tuning Scale expects Blue PCH values, "a format similar to Csound PCH but differs in that it does not allow fractional values. Values are generated as "octave.scaleDegree" i.e. "8.22" would be octave 8 and scale degree 22 in a scale that has 23 or more notes" according to the manual. In my case there are 24 notes.
 
@@ -56,7 +59,52 @@ Something to keep in mind.
 
 
 
-2. ISSUE AT HAND: <INSTR_ID>: useful to determine the instr number when using more than one of the same instr.
 
-3. ISSUE AT HAND: K and I rate Dropdown Menu and Checkboxes
+## <INSTR_ID> 
+
+Useful to determine the instr number when using more than one of the same instr. _to be completed_
+
+
+## K and I rate Dropdown Menu and Checkboxes
+
+This is all about mixing k and i rate if..then statements. 
+
+![Screenshot from 2023-03-26 20-15-21](https://user-images.githubusercontent.com/6670911/227795775-f67cdf86-24fa-451e-a19a-f1bb44ecb44a.png)
+
+
+Here, the <switch> is a DropDownMenu BSB- but it could have been a CheckBox as well
+
+![Screenshot from 2023-03-26 20-02-59](https://user-images.githubusercontent.com/6670911/227795124-c6b0316f-ac2b-4a22-8601-afab258750ec.png)
+
+What i want to achieve is when the DropDown Menu is set to 'item 1' or 'item 2', it should play the sound that belongs to that choice. This works fine. But i also wanted to have printed in the Output of Blue: 'item 1' or 'item 2'. But this does not work this way. I get to see both the items printed in the Output
+
+![Screenshot from 2023-03-26 20-07-24](https://user-images.githubusercontent.com/6670911/227795359-09ef63de-4284-47dc-8bbe-b549ee20a8ff.png)
+
+This i did not understand at first...i told the program to make a choice and then print only that output to screen, did i not? And i do hear the correct choice is made because of the sine wave being played...why then does the program even dare to look at the other choice? I thought the choice was taken beforehand already by me?
+
+The issue here is that a k rate statement _if (<switch> == 0) then_ is mixed with i rate statements like _prints "item 1\n"_ and _prints "item 2\n"_. Csound checks the program for all i rate code and does what is asked of this i rate code. Like printing. And so it prints both item 1 and 2.
+
+To avoid and streamline issues like these, the code could be improved. 2 simple envelopes have been added to prove that the switch is done correctly
+
+![Screenshot from 2023-03-26 20-28-16](https://user-images.githubusercontent.com/6670911/227796388-0819a062-f329-454f-becc-1813c5795b3f.png)
+
+This way, the Automation Line can still be used to switch between the 2 options:
+
+![Screenshot from 2023-03-26 17-59-49](https://user-images.githubusercontent.com/6670911/227796440-b88134d1-d150-425e-9361-c896ecc35014.png)
+
+and, when Frozen:
+
+![Screenshot from 2023-03-26 17-59-08](https://user-images.githubusercontent.com/6670911/227796598-484c8155-62b7-40c7-a84f-57292ec4bffa.png)
+
+And, for completeness sake, the Output:
+
+![Screenshot from 2023-03-26 20-31-52](https://user-images.githubusercontent.com/6670911/227796623-32b69309-ae92-4933-9053-19d2f9594530.png)
+
+Another mystery solved...
+
+
+
+
+
+
 
