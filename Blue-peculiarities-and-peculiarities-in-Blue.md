@@ -89,7 +89,7 @@ I did not understand this at first...i am telling the program to follow my choic
 
 The issue here is that a k-rate statement (the switch is checked every k- time to see if there is a different selection made) is mixed with i rate statements like _prints "item 1\n"_ and _prints "item 2\n"_. Csound first checks the program for all i rate code and carries out all i-rate statements. Like, in this case, printing the i-rate item. And so it prints both item 1 and 2.
 
-To avoid and streamline issues like these, the code should be improved. The k-rate switch now has become i-rate as well! And extra 2 simple envelopes are added to prove that the switch is now done correctly for k-rate and i-rate...
+To avoid and streamline issues like these, the code should be improved. Check the new code; the k-rate switch now has become i-rate as well! And extra 2 simple envelopes are added to prove that the switch is now done correctly for k-rate and i-rate...
 
 ![Screenshot from 2023-03-26 20-28-16](https://user-images.githubusercontent.com/6670911/227796388-0819a062-f329-454f-becc-1813c5795b3f.png)
 
