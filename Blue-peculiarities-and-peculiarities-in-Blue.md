@@ -58,45 +58,46 @@ Here you see that all goes well from 7.00 to 7.24. Where it has reached the end 
 Something to keep in mind.
 
 
-
+***
 
 ## <INSTR_ID> 
 
 Useful to determine the instr number when using more than one of the same instr. _to be completed_
 
 
-## K and I rate Dropdown Menu and Checkboxes
+***
 
-This is all about mixing k and i rate if..then statements. 
+## K- and I-rate Dropdown Menu and Checkbox BSBs
+
+This is all about the mixing of k- and i-rate _if..then_ statements. 
 
 ![Screenshot from 2023-03-26 20-15-21](https://user-images.githubusercontent.com/6670911/227795775-f67cdf86-24fa-451e-a19a-f1bb44ecb44a.png)
 
-
-Here, the <switch> is a DropDownMenu BSB- but it could have been a CheckBox as well
+Here, the <switch> is a DropDownMenu BSB- but the CheckBox behaves in the same way. Both BSBs are set to Automatable.
 
 ![Screenshot from 2023-03-26 20-02-59](https://user-images.githubusercontent.com/6670911/227795124-c6b0316f-ac2b-4a22-8601-afab258750ec.png)
 
-What i want to achieve is when the DropDown Menu is set to 'item 1' or 'item 2', it should play the sound that belongs to that choice. This works fine. But i also wanted to have printed in the Output of Blue: 'item 1' or 'item 2'. But this does not work this way. I get to see both the items printed in the Output
+What i want to achieve is, when the DropDown Menu is set to either 'item 1' or 'item 2', it should play the sound that belongs to that choice and also to have printed in the Output of Blue: 'item 1' or 'item 2'. After making a choice, the appropriate oscil is played. But both items are printed! I get to see both the items printed in the Output. Why?
 
 ![Screenshot from 2023-03-26 20-07-24](https://user-images.githubusercontent.com/6670911/227795359-09ef63de-4284-47dc-8bbe-b549ee20a8ff.png)
 
-This i did not understand at first...i told the program to make a choice and then print only that output to screen, did i not? And i do hear the correct choice is made because of the sine wave being played...why then does the program even dare to look at the other choice? I thought the choice was taken beforehand already by me?
+I did not understand this at first...i am telling the program to follow my choice and then print only that item print output to screen, did i not? And i do hear the correct choice is made because of the sine wave being played...why then does the program even dare to look at the other choice?
 
-The issue here is that a k rate statement _if (<switch> == 0) then_ is mixed with i rate statements like _prints "item 1\n"_ and _prints "item 2\n"_. Csound checks the program for all i rate code and does what is asked of this i rate code. Like printing. And so it prints both item 1 and 2.
+The issue here is that a k-rate statement (the switch is checked every k- time to see if there is a different selection made) is mixed with i rate statements like _prints "item 1\n"_ and _prints "item 2\n"_. Csound first checks the program for all i rate code and carries out all i-rate statements. Like, in this case, printing the i-rate item. And so it prints both item 1 and 2.
 
-To avoid and streamline issues like these, the code could be improved. 2 simple envelopes have been added to prove that the switch is done correctly
+To avoid and streamline issues like these, the code should be improved. An extra 2 simple envelopes are added to prove that the switch is now done correctly...
 
 ![Screenshot from 2023-03-26 20-28-16](https://user-images.githubusercontent.com/6670911/227796388-0819a062-f329-454f-becc-1813c5795b3f.png)
 
-This way, the Automation Line can still be used to switch between the 2 options:
+This way, the Automation Line can still be used to switch between the 2 options, and set to Automatable assuring the existence of an Automation Line:
 
 ![Screenshot from 2023-03-26 17-59-49](https://user-images.githubusercontent.com/6670911/227796440-b88134d1-d150-425e-9361-c896ecc35014.png)
 
-and, when Frozen:
+and, when as Frozen Objects:
 
 ![Screenshot from 2023-03-26 17-59-08](https://user-images.githubusercontent.com/6670911/227796598-484c8155-62b7-40c7-a84f-57292ec4bffa.png)
 
-And, for completeness sake, the Output:
+For completeness sake, the Output:
 
 ![Screenshot from 2023-03-26 20-31-52](https://user-images.githubusercontent.com/6670911/227796623-32b69309-ae92-4933-9053-19d2f9594530.png)
 
