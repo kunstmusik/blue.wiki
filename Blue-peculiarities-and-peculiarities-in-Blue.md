@@ -95,7 +95,7 @@ This way, the Automation Line can still be used to switch between the 2 options,
 
 ![Screenshot from 2023-03-26 17-59-49](https://user-images.githubusercontent.com/6670911/227796440-b88134d1-d150-425e-9361-c896ecc35014.png)
 
-and, when as Frozen Objects:
+and, as Frozen Objects:
 
 ![Screenshot from 2023-03-26 17-59-08](https://user-images.githubusercontent.com/6670911/227796598-484c8155-62b7-40c7-a84f-57292ec4bffa.png)
 
