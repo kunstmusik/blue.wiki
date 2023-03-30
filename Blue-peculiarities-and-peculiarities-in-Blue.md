@@ -77,7 +77,9 @@ Here, the <switch> is a DropDownMenu BSB- but the CheckBox behaves in the same w
 
 ![Screenshot from 2023-03-26 20-02-59](https://user-images.githubusercontent.com/6670911/227795124-c6b0316f-ac2b-4a22-8601-afab258750ec.png)
 
-What i want to achieve is, when the DropDown Menu is set to either 'item 1' or 'item 2', it should play the sound that belongs to that choice and also to have printed in the Output of Blue: 'item 1' or 'item 2'. After making a choice, the appropriate oscil is played. But both items are printed! I get to see both the items printed in the Output. Why?
+What i want to achieve is, when the DropDown Menu is set to either 'item 1' or 'item 2', it should play the sound that belongs to that choice and also to have printed in the Output of Blue: 'item 1' or 'item 2'. 
+
+After making the choice, the appropriate oscil is played correctly. But both items are printed in the Output!
 
 ![Screenshot from 2023-03-26 20-07-24](https://user-images.githubusercontent.com/6670911/227795359-09ef63de-4284-47dc-8bbe-b549ee20a8ff.png)
 
