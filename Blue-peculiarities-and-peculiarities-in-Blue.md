@@ -71,7 +71,7 @@ Useful to determine the instr number when using more than one of the same instr.
 
 ## K- and I-rate Dropdown Menu and Checkbox BSBs
 
-This is all about the mixing of k- and i-rate _if..then_ statements. 
+This is all about the mixing of k- and i-rate variables in _if..then_ statements. 
 
 ![Screenshot from 2023-03-26 20-15-21](https://user-images.githubusercontent.com/6670911/227795775-f67cdf86-24fa-451e-a19a-f1bb44ecb44a.png)
 
