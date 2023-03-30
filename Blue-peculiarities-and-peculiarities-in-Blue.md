@@ -5,18 +5,21 @@ This article is a collection of things that i encounter when working in Blue, an
 
 ***
 
-## working to generate Scores with JMask
+## working to generate Scores with JMask...
 
-and wanting to scale the generated values with the Tuning Scale in the Note Processor. Motivation was that i could easily change the scale this way AND make use of the the Score Generator to create dozens of events. My newly created Tuning Scale is one where an octave is divided into 24 slices. This still allows to think of the notes relative to one another like when using the PianoRoll. Or any other DAW showing a Midi layout of 12-notes-in-an-octave. Only this time 2 times the resolution... i can then easily replace this 24 scale to a 48-notes-in-an-octave whenever i wanted to, just to try things out. Or 96 when i am looking for thick layers of sound, and possibly beating sounds.
+...and wanting to scale the generated values afterwards with the Tuning Scale Processor in the Note Processor. Motivation was i could easily change scales this way AND make use of the the Jmask Score Generator to create dozens of events. 
 
-The Tuning Scale expects Blue PCH values, "a format similar to Csound PCH but differs in that it does not allow fractional values. Values are generated as "octave.scaleDegree" i.e. "8.22" would be octave 8 and scale degree 22 in a scale that has 23 or more notes" according to the manual. In my case there are 24 notes.
+My newly created Tuning Scale is one where an octave is divided into 24 slices. This still allows to think of the notes (relative to one another) like when using the PianoRoll. Or any other DAW showing a Midi layout of 12-notes-in-an-octave for that matter. Only this time the resolution is 2 times that of a 'normal' DAW... i can then easily replace this 24 scale to a 48-notes-in-an-octave whenever i want, just to try things out. Or to 96 when i am looking for thick layers of sound, and possibly beating sounds.
+
+The Tuning Scale expects Blue PCH values, "a format similar to Csound PCH but differs in that it does not allow fractional values. Values are generated as "octave.scaleDegree" i.e. "8.22" would be octave 8 and scale degree 22 in a scale that has 23 or more notes" according to the manual. So first the "octave number" and then the slice number within that space, going from pitch X to pitch 2x X. 
+
+In my case there are 24 notes. P4 is used for the pitch of the events.
 
 ![Properties24Scale](https://user-images.githubusercontent.com/6670911/223716852-9731ed78-9cb8-4b53-b718-4e204149f857.png)
 
-The basic axis = 261.625565. This is an important value as you will see later in this story!
+The basic axis = 261.625565. This is an important value as you will see later.
 
-
-The JMask Parameter was one that went in a straight line from 8.00 to 8.24. These values are converted by the Tuning Scale to Frequencies. The Tuning scale is in fact a Scale To Frequency Converter.
+The JMask Parameter was one that went in a straight line from 8.00 to 8.24. These values are then converted by the Tuning Scale Processor on P4 into frequencies. The Tuning scale is a "octave.scaleDegree" To Frequency Converter.
 
 ![JMaskTT](https://user-images.githubusercontent.com/6670911/223717289-ce2b5e28-0df0-45a9-bd17-2f09ebd76d74.png)
 
@@ -24,18 +27,18 @@ _A closeup from the settings_
 ![closeup](https://user-images.githubusercontent.com/6670911/223772618-ba88a258-dfd7-485a-af0e-08a2220610f4.png)
 
 
-And, when i check the generated data without this conversion to Frequencies, i get to see:
+And, when i check the generated data without this conversion to frequencies, i get to see:
 
 ![values](https://user-images.githubusercontent.com/6670911/223721183-b2c70bd1-509e-4796-871f-956c84d12340.png)
 
 
-The values are going from 8.00 to 8.23...all is well. So i expected to see, after Frequenciy Conversion, the values to go from 261 to 508 Hertz.
+The values are going from 8.00 to 8.23...all is well. So now i expected to see, after Frequenciy Conversion, the values to go from 261 to 508 Hertz.
 
 ![AllValues](https://user-images.githubusercontent.com/6670911/223722957-5d86014c-2710-4dc1-b19d-0e9080835d9e.png)
 
-No such thing! What is that strange value of 277 at the end of the row doing there? It looks misplaced! 8.1 and 8.2 are coverted incorrectly it seems. Why does this happen? I did draw a straight line did i not??
+No such thing! What is that strange value of 277 at the end of the row doing there? It looks misplaced! 8.1 and 8.2 are coverted incorrectly it seems. What is happening? I did draw a straight line, did i not??
 
-Lets check what happens, this time not with the JMaskObject, but with nGen. In nGen i move the values over the entire Object from 8.00 to 8.24 with precision 2. Precision 2 means a resolution of 0.01. And in the next pfield i do the same but with the Tuning Scale 24-in-an-octave.
+Lets check what happens, this time i try to do the same not with the JMaskObject, but with the nGen Score Generator. This Score Generator can be downloaded from BlueShare. In nGen i move the values over the entire Object from 8.00 to 8.24 with precision 2. Precision 2 means a resolution of 0.01. And in the next pfield i do the same but with the Tuning Scale 24-in-an-octave so you can see what is happening.
 
 ![nGenMoves](https://user-images.githubusercontent.com/6670911/223726156-fec45ca6-f5cb-4a64-9a84-e155db2e2da6.png)
 
@@ -45,14 +48,14 @@ I hit the TEST button and get (of course) a result:
 
 This is the result i was looking for. Why does nGen do what i want and what is the difference between JMask en nGen in this regard? Why does JMask think that 8.01 and 8.1 are one and the same?
 
-EXPLANAITION: the problem with JMask and Blue PCH is that it is treating values as numbers rather than as a string. It would need to be treated as a string to preserve the formatting of 8.10 vs. 8.1. However, Cmask treats it as just numbers. 
+The difference between JMask/Blue PCH and nGen/Blue PCH is that Jmask is treating values as numbers rather than as a string. It would need to be treated as a string to preserve the formatting of 8.10 vs. 8.1. However, Cmask/Jmask treats it as just numbers. 
 
 BUT:
-This is not the end of the story. Something else interesting is happening...remember 261.625565? This is set as Base Frequency in the Tuning Scale Note Processor. For the Tuning Scale, the world exists as 24 slices. From 8.00 to 8.24 all goes well, but what happens if you go from 7.00 to 8.00?
+This is not the end of the story. Something else interesting is happening...remember 261.625565? This is set as Base Frequency in the Tuning Scale Note Processor. For the Tuning Scale, the entire world is a division of 24 slices. From 8.00 to 8.24 all goes well, but what happens if you go from 7.00 to 8.00?
 
 ![Cross](https://user-images.githubusercontent.com/6670911/223768618-ed24dcc6-065f-42b3-b505-99d8ba9fc822.png)
 
-Panic in the 24slices world!
+Panic in the 24 slices world!
 
 ![nGenCross](https://user-images.githubusercontent.com/6670911/223768739-088b7b7f-4d56-46b2-b89e-b3048f6aaab4.png)
 
