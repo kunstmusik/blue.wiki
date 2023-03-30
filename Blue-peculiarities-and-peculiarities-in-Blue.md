@@ -1,6 +1,6 @@
 _Author: Menno Knevel_
 
-This article is a collection of things that i encounter when working in Blue, and - although maybe being perfectly logical in itself - strikes me as being 'odd' or 'non-intuitive'. I have to mention that programming does not come naturally to me, but somehow i find the energy to struggle on. I want to say that some of the subjects below may have been a bit of a puzzle for me, for others the solutions may have been so obvious that they are not even worth mentioning.
+This article is a collection of things that i encounter when working in Blue, and - although maybe being perfectly logical in itself - strikes me as being 'odd' or 'non-intuitive'. I have to mention that programming does not come naturally to me, but somehow i find the energy to struggle on. Some of the subjects below may have been a bit of a puzzle for me, for others the solutions may have been so obvious that they are not even worth mentioning.
 
 
 ***
