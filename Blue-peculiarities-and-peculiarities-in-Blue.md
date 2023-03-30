@@ -75,7 +75,7 @@ This is all about the mixing of k- and i-rate variables in _if..then_ statements
 
 ![Screenshot from 2023-03-26 20-15-21](https://user-images.githubusercontent.com/6670911/227795775-f67cdf86-24fa-451e-a19a-f1bb44ecb44a.png)
 
-Here, the <switch> is a DropDownMenu BSB- but the CheckBox behaves in the same way. Both BSBs are set to Automatable.
+Used here, as a switch, is the DropDownMenu BSB, but the CheckBox behaves in the same way. The BSB is set to Automatable.
 
 ![Screenshot from 2023-03-26 20-02-59](https://user-images.githubusercontent.com/6670911/227795124-c6b0316f-ac2b-4a22-8601-afab258750ec.png)
 
