@@ -3,6 +3,8 @@ _Author: Menno Knevel_
 This article is a collection of things that i encounter when working in Blue, and - although maybe being perfectly logical in itself - strikes me as being 'odd' or 'non-intuitive'. I have to mention that programming does not come naturally to me, but somehow i find the energy to struggle on. I want to say that some of the subjects below may have been a bit of a puzzle for me, for others the solutions may have been so obvious that they are not even worth mentioning.
 
 
+***
+
 ## working to generate Scores with JMask
 
 and wanting to scale the generated values with the Tuning Scale in the Note Processor. Motivation was that i could easily change the scale this way AND make use of the the Score Generator to create dozens of events. My newly created Tuning Scale is one where an octave is divided into 24 slices. This still allows to think of the notes relative to one another like when using the PianoRoll. Or any other DAW showing a Midi layout of 12-notes-in-an-octave. Only this time 2 times the resolution... i can then easily replace this 24 scale to a 48-notes-in-an-octave whenever i wanted to, just to try things out. Or 96 when i am looking for thick layers of sound, and possibly beating sounds.
