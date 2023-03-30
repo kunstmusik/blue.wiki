@@ -65,13 +65,6 @@ Something to keep in mind.
 
 ***
 
-## <INSTR_ID> 
-
-Useful to determine the instr number when using more than one of the same instr. _to be completed_
-
-
-***
-
 ## K- and I-rate Dropdown Menu and Checkbox BSBs
 
 This is all about the mixing of k- and i-rate variables in _if..then_ statements. 
@@ -111,6 +104,11 @@ For completeness sake, the Output:
 Another mystery solved...
 
 
+***
+
+## <INSTR_ID> 
+
+Useful to determine the instr number when using more than one of the same instr. _to be completed_
 
 
 
