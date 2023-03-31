@@ -36,7 +36,7 @@ The values are going from 8.00 to 8.23...all is well. So now i expected to see, 
 
 ![AllValues](https://user-images.githubusercontent.com/6670911/223722957-5d86014c-2710-4dc1-b19d-0e9080835d9e.png)
 
-No such thing! What is that strange value of 277 at the end of the row doing there? It looks misplaced! 8.1 and 8.2 are coverted incorrectly it seems. What is happening? I did draw a straight line, did i not??
+No such thing! What is that strange value of 277 at the end of the row doing there? It looks misplaced! 8.1 and 8.2 are coverted incorrectly it seems. 8.1 produces the same value as produced by 8.01, and 8.2 the same as 8.02...What is happening? I did draw a straight line, did i not??
 
 Lets check what happens, this time i try to do the same not with the JMaskObject, but with the nGen Score Generator. This Score Generator can be downloaded from BlueShare. In nGen i move the values over the entire Object from 8.00 to 8.24 with precision 2. Precision 2 means a resolution of 0.01. And in the next pfield i do the same but with the Tuning Scale 24-in-an-octave so you can see what is happening.
 
