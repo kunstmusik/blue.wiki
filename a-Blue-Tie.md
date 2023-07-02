@@ -32,7 +32,7 @@ and
 
 A few sound examples that show different portamento times, portamento envelope types (concave <- linear -> convex) of the pitch, amplitude and filter cutoff frequency
 (sound examples)
-
+![FrozenTies](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FrozenTies.png)
 
 - tell about Blue Modules and where to get them
 - show Tie Module
