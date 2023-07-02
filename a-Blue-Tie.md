@@ -21,7 +21,7 @@ Also, in Yi's example the tieStatus UDO is used for decisions on the envelope ge
 Building on the idea of getting the pitch and splitting this into the old pitch and the pitch-to-move-to, the same can be done for the amplitude of the notes and the filter cutoff frequencies. Of course, the filter must also get this signal (iskip) of **no re-initialization**. 
 If this is not done, very short but audible clicks will be the result.
 [click](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/Filterclick.ogg)
-![click](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/Filterclick.png)
+![click](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/web_images/BlueTie/Filterclick.png)
 
 This same **pitch to newpitch and oldpitch splitting system** is chosen for decisions on tied filter frequency cutoff differences and amplitude for flexibilty reasons:
 
