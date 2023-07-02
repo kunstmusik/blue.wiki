@@ -3,7 +3,7 @@
 
 - amplitude and pitch are taken care of in the example from Steven Yi
 - now adding filter with initialization skipping
-- show very but audible clicks due to filter init skipping yes/no (images and sound)
+- show very subtle but audible clicks due to filter init skipping yes/no (images and sound)
 - in Yi's example: the tieStatus UDO is used for decisions on ADSR only --> imitation of ADSR of non-tied notes
 - in Yi's example: **pitch to newpitch and oldpitch splitting system** is used for decisions on tied pitch differences
 
