@@ -25,13 +25,16 @@ If this is not done, very short but audible clicks will be the result.
 
 This same **pitch to newpitch and oldpitch splitting system** is chosen for decisions on tied filter frequency cutoff differences and amplitude for flexibilty reasons:
 
-`kfrqline	transeg	ioldfrq, i(<portamentofilter>)*idur, -(i(<filterenvelopetype>)), inewfrq, idur - i(<portamentofilter>)*idur,  i(<filterenvelopetype>), inewfrq`
+`kfrqline transeg   ioldfrq, i(<portamentofilter>)*idur, -(i(<filterenvelopetype>)), inewfrq, idur - i(<portamentofilter>)*idur,  i(<filterenvelopetype>), inewfrq`
+
 and
 
-`kamp    	transeg	ioldamp, i(<portamentoamp>)*idur, -(i(<ampenvelopetype>)), inewamp, idur - i(<portamentoamp>)*idur, i(<ampenvelopetype>), inewamp`
+`kamp     transeg   ioldamp, i(<portamentoamp>)*idur, -(i(<ampenvelopetype>)), inewamp, idur - i(<portamentoamp>)*idur, i(<ampenvelopetype>), inewamp`
 
 A few sound examples that show different portamento times, portamento envelope types (concave <- linear -> convex) of the pitch, amplitude and filter cutoff frequency
+
 (sound examples)
+
 ![FrozenTies](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FrozenTies.png)
 
 - tell about Blue Modules and where to get them
