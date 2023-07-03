@@ -47,7 +47,7 @@ A few sound examples that show different portamento times, portamento envelope t
 
 - tell about Blue Modules and where to get them
 - show Tie Module
-
+![TieModule](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TieModule.png)
 - not all oscillators have reinitialization system implemented yet
 - which ones do, which ones don't
 
