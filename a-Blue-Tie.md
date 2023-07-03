@@ -14,14 +14,20 @@ In the Tied Note Monosynth example from Steven Yi, a few properties of the note 
 
 Here, p3 can be negative (held note for ties) or positive (standalone note) while at the same time idur (duration) will always be positive; so it can be used for gliding from one value to another as idur is always a positive value. Here the pitch value that morphs into another pitch
 
-`kpchline	linseg	ioldpch, .05, inewpch, idur - .05,  inewpch`
+`kpchline   linseg   ioldpch, .05, inewpch, idur - .05,  inewpch`
 
-Also, in Yi's example the tieStatus UDO is used for decisions on the envelope generator ADSR only. Idea is that whether a note is tied or not, both the standalone note or tied-notes-group will get the same kind of ADSR; the tied note section will become one entity as does the standalone note. 
+In Yi's example the tieStatus UDO is used for decisions on the envelope generator ADSR. Idea is that whether a note is tied or not, both the standalone note or tied-notes-group will get the same kind of ADSR, treating the tied notes as one entity. Just like does the standalone note. 
 
-Building on the idea of getting the pitch and splitting this into the old pitch and the pitch-to-move-to, the same can be done for the amplitude of the notes and the filter cutoff frequencies. Of course, the filter must also get this signal (iskip) of **no re-initialization**. 
-If this is not done, very short but audible clicks will be the result.
-[click](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/Filterclick.ogg)
-![click](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/Filterclick.png)
+In my example, the construction of pitch-splitting into _old pitch_ and _pitch-to-move-to_ is chosen also for amplitude of the notes and cutoff frequencies of the filter. The filter must also get the signal (iskip) meaning **no re-initialization**. 
+If this is not done, very short but audible clicks will be the result as the filter is reset after each note In the image below you can see the reset of the filter when it is re-initialized.
+
+![click](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FilterClick.png)
+
+Here the non-re-initializing of the filter, in case of a held note:
+
+![Noclick](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FilterNoclick.png)
+
+For reasons of space, although the rendered mono wav is a stereo one, only one channel is shown in the images. 
 
 This same **pitch to newpitch and oldpitch splitting system** is chosen for decisions on tied filter frequency cutoff differences and amplitude for flexibilty reasons:
 
