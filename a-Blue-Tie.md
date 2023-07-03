@@ -4,12 +4,14 @@ Looking for more subtle control over the sounds i create, trying to get _viable_
 
 Using tied notes, or legato, is yet another tool to sculpt sound textures. In The Csound Book there is a chapter on the subject, **Designing Legato Instruments in Csound** by Richard Dobson. Steven Yi wrote an article elaborating on the subject: [Exploring Tied Notes in Csound](https://csoundjournal.com/2005fall/tiedNotes.html). Check out the example here as it is on his _Instrument 2_ i am building.
 
-Instrument 2 is the Monosynth. When the duration (p3) is negative, the note is held and tied to the next note. It does that by taking the initialization data from that 1st note to the next note it is tied to. By creating **fractional Instruments**, for example Instrument 2.1, 2.2, 2.3 etcetera, more than one note can sound at the same time as, in a way, these fractional Instruments are independent note events. They do not get in each others hair. This makes the Monosynth a polyphic one.
+Instrument 2 is the Monosynth. When the duration (p3) is negative, the note is held and tied to the next note. It does that by taking the initialization data from that 1st note to the next note it is tied to. By creating **fractional Instruments**, for example Instrument 2.0, 2.1, 2.2 etcetera, more than one note can sound at the same time as, in a way, these fractional Instruments are independent note events. They do not get in each others hair. This makes the Monosynth a polyphic one.
 
 In the Tied Note Monosynth example from Steven Yi, a few properties of the note are addressed: pitch, amplitude and duration
 
 `idur	= abs(p3)`
+
 `ipch	= cpspch(p4)`
+
 `iamp	= ampdb(p5)`
 
 Here, p3 can be negative (held note for ties) or positive (standalone note) while at the same time idur (duration) will always be positive; so it can be used for gliding from one value to another as idur is always a positive value. Here the pitch value that morphs into another pitch
