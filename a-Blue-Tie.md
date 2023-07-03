@@ -23,7 +23,7 @@ In Yi's example the tieStatus UDO is used for decisions on the envelope generato
 In my example, the construction of pitch-splitting into _old pitch_ and _pitch-to-move-to_ is chosen also for amplitude of the notes and cutoff frequencies of the filter. The filter must also get the signal (iskip) meaning **no re-initialization**. 
 If this is not done, very short but audible clicks will be the result as the filter is reset after each note In the image below you can see the reset of the filter when it is re-initialized.
 
-![click](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FilterClick.png)
+![click](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FilterClick2.png)
 
 Here the non-re-initializing of the filter, in case of a held note:
 
