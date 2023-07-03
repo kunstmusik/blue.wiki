@@ -29,17 +29,19 @@ Here the non-re-initializing of the filter, in case of a held note:
 
 ![Noclick](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FilterNoclick.png)
 
-For reasons of space, although the rendered mono wav is a stereo one, only one channel is shown in the images. 
+(For reasons of space, all rendered wave files are 2 channel, but only one channel is shown in the images as the sound is mono.) 
 
-This same **pitch to newpitch and oldpitch splitting system** is chosen for decisions on tied filter frequency cutoff differences and amplitude for flexibilty reasons:
+And this is what is all about: the human ear is a measuring tool! It is incredible sensitive to clicks and pops. Sudden pitch or amplitude jumps **will** be detected. The ear can distinguish 2 tones 1 octave apart, so twice as high in frequency, while the eye can not see that this green paper is 2 x greener than that one. So all sudden jumps from one value to another are to be avoided, and this can be achieved by _transitions_. Transitions from one value to an other, in pitch, amplitude and filter frequency. 
+
+For this goal, the same **pitch to newpitch and oldpitch splitting system** is chosen for pitch, amplitude and filter frequency.
+
+`kpchline   transeg   ioldpch, i(<portamentopitch>)*idur, -(i(<pitchenvelopetype>)), inewpch, idur - i(<portamentopitch>)*idur, i(<pitchenvelopetype>), inewpch`
 
 `kfrqline transeg   ioldfrq, i(<portamentofilter>)*idur, -(i(<filterenvelopetype>)), inewfrq, idur - i(<portamentofilter>)*idur,  i(<filterenvelopetype>), inewfrq`
 
-and
-
 `kamp     transeg   ioldamp, i(<portamentoamp>)*idur, -(i(<ampenvelopetype>)), inewamp, idur - i(<portamentoamp>)*idur, i(<ampenvelopetype>), inewamp`
 
-A few sound examples that show different portamento times, portamento envelope types (concave <- linear -> convex) of the pitch, amplitude and filter cutoff frequency
+A few sound examples that show different portomento times, portomento envelope types (concave <- linear -> convex) of the pitch, amplitude and filter cutoff frequency
 
 (sound examples)
 
