@@ -1,6 +1,6 @@
 _Author: Menno Knevel_
 
-Looking for more subtle control over the sounds i create, trying to get _viable_ sounds, i came across a few options in The Csound Book. Like: when louder then brighter, when softer then darker. Or the opposite. One other option is: when louder amplify certain frequencies more, when softer de-emphasize those frequencies.... Yet another option: when louder the sound should get fast attack, when softer a more smooth attack. Because electronically created sounds sometimes need some randomness to be interesting, to give them depth, and other times this sound is more effective _sec_ - when repeated as a hammer for example. (The kick drum in Blue Monday from New Order)
+Looking for more subtle control over the sounds i create, trying to get _viable_ sounds, i came across a few options in The Csound Book. Like: when louder then brighter, when softer then darker. Or the opposite! One other option is: when louder amplify certain frequencies more, when softer de-emphasize those frequencies.... Yet another option: when louder the sound should get fast attack, when softer a more smooth attack. Because electronically created sounds sometimes need some randomness to be interesting, to give them depth, and other times this sound is more effective _sec_ - when repeated as a hammer for example. (The kick drum in Blue Monday from New Order)
 
 Using tied notes, or legato, is yet another tool to sculpt sound textures. In The Csound Book there is a chapter on the subject, **Designing Legato Instruments in Csound** by Richard Dobson. Steven Yi wrote an article elaborating on the subject: [Exploring Tied Notes in Csound](https://csoundjournal.com/2005fall/tiedNotes.html). Check out the example here as it is on his _Instrument 2_ i am building.
 
@@ -14,11 +14,11 @@ In the Tied Note Monosynth example from Steven Yi, a few properties of the note 
 
 `iamp	= ampdb(p5)`
 
-Here, p3 can be negative (held note for ties) or positive (standalone note) while at the same time idur (duration) will always be positive; so it can be used for gliding from one value to another as idur is always a positive value. Here the pitch value that morphs into another pitch
+In the Monosynth, p3 can be negative (held note for ties) or positive (standalone note) while at the same time idur (duration) will always be positive; so it can be used for gliding from one value to another as idur is always a positive value. In the example the pitch value that morphs into another pitch using the linseg opcode
 
 `kpchline   linseg   ioldpch, .05, inewpch, idur - .05,  inewpch`
 
-In Yi's example the tieStatus UDO is used for decisions on the envelope generator ADSR. Idea is that whether a note is tied or not, both the standalone note or tied-notes-group will get the same kind of ADSR, treating the tied notes as one entity. Just like does the standalone note. 
+In Yi's example the tieStatus UDO is used for decisions on the envelope generator ADSR. Idea is that whether a note is tied or not, both the standalone note or tied-notes-group will get the same kind of ADSR, treating the tied notes as one entity. Just like does the standalone note. What do you want the ADSR, amplitude-, pitch- or filter-movement to do with the information of: a standalone note, first tied note, middle tied note and the last note that is being tied to.
 
 In my example, the construction of pitch-splitting into _old pitch_ and _pitch-to-move-to_ is chosen also for amplitude of the notes and cutoff frequencies of the filter. The filter must also get the signal (iskip) meaning **no re-initialization**. 
 If this is not done, very short but audible clicks will be the result as the filter is reset after each note In the image below you can see the reset of the filter when it is re-initialized.
@@ -31,7 +31,7 @@ Here the non-re-initializing of the filter, in case of a held note:
 
 (For reasons of space, all rendered wave files are 2 channel, but only one channel is shown in the images as the sound is mono.) 
 
-And this is what is all about: the human ear is a measuring tool! It is incredible sensitive to clicks and pops. Sudden pitch or amplitude jumps **will** be detected. The ear can distinguish 2 tones 1 octave apart, so twice as high in frequency, while the eye can not see that this green paper is 2 x greener than that one. So all sudden jumps from one value to another are to be avoided, and this can be achieved by _transitions_. Transitions from one value to an other, in pitch, amplitude and filter frequency. 
+And this is what is all about: the human ear is a measuring tool! It is incredible sensitive to clicks and pops. Sudden pitch or amplitude jumps **will** be detected. So all sudden jumps from one value to another are to be avoided, and this can be achieved by _transitions_. Transitions from one value to an other, in pitch, amplitude and filter frequency. 
 
 For this goal, the same **pitch to newpitch and oldpitch splitting system** is chosen for pitch, amplitude and filter frequency.
 
@@ -41,16 +41,18 @@ For this goal, the same **pitch to newpitch and oldpitch splitting system** is c
 
 `kamp     transeg   ioldamp, i(<portamentoamp>)*idur, -(i(<ampenvelopetype>)), inewamp, idur - i(<portamentoamp>)*idur, i(<ampenvelopetype>), inewamp`
 
-A few sound examples that show different portomento times, portomento envelope types (concave <- linear -> convex) of the pitch, amplitude and filter cutoff frequency
+A few sound examples that show different portamento times and portamento envelope types (slow <--> fast) of the pitch, amplitude and filter cutoff frequency independently. 
 
 (sound examples)
 
 ![FrozenTies](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FrozenTies.png)
 
-- tell about Blue Modules and where to get them
-- show Tie Module
+I found that it was useful to have a few bigger 'building blocks' available when building Blue Instruments. A few readymade modules that represent a complete idea, like ADSR, filters, tremolo and vibrato units. I've build a few. They are not really 'plug-and-play' and you always have to do some re-coding to make them part of the instrument. They are called Blue Modules, and they can be found here.
+
+Also available is the Tie Module. 
 ![TieModule](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TieModule.png)
-- not all oscillators have reinitialization system implemented yet
+
+Not all oscillators have the re-initialization system implemented yet, but all filters do.
 - which ones do, which ones don't
 
 - downloadable blue file showing filter and Tie Module
