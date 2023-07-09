@@ -47,9 +47,11 @@ A few sound examples that show different portamento times and portamento envelop
 
 ![FrozenTies](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FrozenTies.png)
 
-I found that it was useful to have a few bigger 'building blocks' available when building Blue Instruments. A few readymade modules that represent a complete idea, like ADSR, filters, tremolo and vibrato units. I've build a few. They are not really 'plug-and-play' and you always have to do some re-coding to make them part of the instrument. They are called Blue Modules, and they can be found here.
+I found that it was useful to have a few bigger 'building blocks' available when building Blue Instruments. A few readymade modules that represent a complete idea, like an ADSR, a filter, a tremolo and a vibrato unit. I've build a few. They are not really 'plug-and-play' and you always have to do some re-coding to make them part of the instrument. They are called Blue Modules, and they can be found here:
+https://github.com/tjingboem/Blue-modules
 
-Also available is the Tie Module. 
+Also available is the TiedNotes Module.
+ 
 ![TieModule](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TieModule.png)
 
 Not all oscillators have the re-initialization system implemented yet, but all filters do.
