@@ -29,7 +29,7 @@ Here the non-re-initializing of the filter, in case of a held note:
 
 ![Noclick](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FilterNoclick.png)
 
-(For reasons of space, all rendered wave files are 2 channel, but only one channel is shown in the images as the sound is mono.) 
+(For reasons of space, all rendered wave files are 2 channel mono, but only one channel is shown.) 
 
 And this is what is all about: the human ear is a measuring tool! It is incredible sensitive to clicks and pops. Sudden pitch or amplitude jumps **will** be detected. So all sudden jumps from one value to another are to be avoided, and this can be achieved by _transitions_. Transitions from one value to an other, in pitch, amplitude and filter frequency. 
 
