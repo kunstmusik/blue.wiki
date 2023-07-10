@@ -29,7 +29,7 @@ Here the non-re-initializing of the filter, in case of a held note:
 
 ![Noclick](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FilterNoclick.png)
 
-(For reasons of space, all rendered wave files are 2 channel mono, but only one channel is shown.) 
+(For reasons of space, all rendered wave file images are 2 channel mono, but only one channel is shown.) 
 
 And this is what is all about: the human ear is a measuring tool! It is incredible sensitive to clicks and pops. Sudden pitch or amplitude jumps **will** be detected. So all sudden jumps from one value to another are to be avoided, and this can be achieved by _transitions_. Transitions from one value to an other, in pitch, amplitude and filter frequency. 
 
@@ -41,18 +41,31 @@ For this goal, the same **pitch to newpitch and oldpitch splitting system** is c
 
 `kamp     transeg   ioldamp, i(<portamentoamp>)*idur, -(i(<ampenvelopetype>)), inewamp, idur - i(<portamentoamp>)*idur, i(<ampenvelopetype>), inewamp`
 
-A few sound examples that show different portamento times and portamento envelope types (slow <--> fast) of the pitch, amplitude and filter cutoff frequency independently. 
+Here are 3 sounding examples and what they look like as FrozenObjects. Each time the same block of 5 notes, showing different portamento times and portamento envelope types (slow <--> fast) of the pitch, amplitude and filter cutoff frequency independently. 
+The last note is a standalone ('normal') note the last one has a longer release time:
 
-(sound examples)
+[Example 1](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TiedNotes1.ogg)
 
-![FrozenTies](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FrozenTies.png)
+![FrozenTies1](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TiedNotes1.png)
+
+[Example 2 slightly different settings](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TiedNotes2.ogg)
+
+![FrozenTies1](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TiedNotes2.png)
+
+[Example 3 where notes have a longer release time](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TiedNotes3.ogg)
+
+![FrozenTies1](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TiedNotes3.png)
+
+
+***
+
 
 I found that it was useful to have a few bigger 'building blocks' available when building Blue Instruments. A few readymade modules that represent a complete idea, like an ADSR, a filter, a tremolo and a vibrato unit. I've build a few. They are not really 'plug-and-play' and you always have to do some re-coding to make them part of the instrument. They are called Blue Modules, and they can be found here:
 https://github.com/tjingboem/Blue-modules
 
 Also available is the TiedNotes Module.
  
-![TieModule](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TieModule.png)
+![TieModule](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TiedNotesModule.png)
 
 Not all oscillators have the re-initialization system implemented yet, but all filters do.
 - which ones do, which ones don't
