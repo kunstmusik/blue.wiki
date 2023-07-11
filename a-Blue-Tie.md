@@ -21,11 +21,11 @@ In the Monosynth, p3 can be negative (held note for ties) or positive (standalon
 The tieStatus UDO is used for decisions on the envelope generator ADSR. Idea is that whether a note is tied or not, both the standalone note or tied-notes-group will get the same kind of ADSR in treating the tied notes as one entity. Just like the standalone note is one entity. It is up to the user to decide what to do with ADSR, amplitude-, pitch- or filter-movements in case of a standalone note, the first tied note, middle tied note and the last note that is being tied to.
 
 In my example, the construction of pitch-splitting into _old pitch_ and _pitch-to-move-to_ is chosen for amplitude of the notes and cutoff frequencies of the filter as well. The filter must also get the signal (iskip) meaning **no re-initialization** in case of ties. 
-If this is not done, very short but audible clicks will be the result as the filter is reset after each note. 
+If this is not done, very short but audible clicks will be the result as the filter is reset after each note: 
 
 ![click](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FilterClick3.png)
 
-The image below shows the filter resetting when it is re-initialized in the middle of a tied notes section, producing a click:
+And it should look like this!
 
 ![Noclick](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/FilterNoclick.png)
 
