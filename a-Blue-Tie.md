@@ -63,11 +63,11 @@ The last note is a standalone ('normal') note the last one has a longer release 
 I found that it was useful to have a few bigger 'building blocks' available when building Blue Instruments. A few readymade modules that represent a complete idea, like an ADSR, a filter, a tremolo and a vibrato unit. I've build a few. They are not really 'plug-and-play' and you always have to do some re-coding to make them part of the instrument. They are called Blue Modules, and they can be found here:
 https://github.com/tjingboem/Blue-modules
 
-Also available is the TiedNotes Module.
+One of these Modules is the TiedNotes Module.
  
 ![TieModule](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TiedNotesModule.png)
 
-Not all oscillators have the re-initialization system implemented yet, but all filters do.
-- which ones do, which ones don't
+A [Blue file](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TiedNotesModule.blue) is also available. This contains another Module, the ADSR Module, that, of course, can be replaced with an ADSR of your liking; _I_ like this particular ADSR because the attack can be set to 0 and not 0.001.
 
-- downloadable blue file showing filter and Tie Module
+There is a caveat when working with Csounds' Tied Note system: not all oscillators have the re-initialization system implemented yet. The pvs streaming opcodes, soundfont (sfplay and the like), ATS opcodes and a few more. But all filters **are** capable of skipping the re-initialization. I am hoping that this situation can be resolved...
+
