@@ -8,15 +8,17 @@ Instrument 2 is the Monosynth. When the duration (p3) is negative, in Csound thi
 
 In the Tied Note Monosynth example from Steven Yi (my reference), a few properties of the note are addressed: pitch, amplitude and duration
 
-`idur	= abs(p3)`
-
-`ipch	= cpspch(p4)`
-
-`iamp	= ampdb(p5)`
+```
+idur	= abs(p3)
+ipch	= cpspch(p4)
+iamp	= ampdb(p5)
+```
 
 In the Monosynth, p3 can be negative (held note for ties) or positive (standalone note); idur (duration) will always be positive. Thus idur can be used for gliding from one value to another as idur is always a positive value. In the Monosynth example, the pitch value that morphs into another pitch is using the linseg opcode:
 
-`kpchline   linseg   ioldpch, .05, inewpch, idur - .05,  inewpch`
+```
+kpchline   linseg   ioldpch, .05, inewpch, idur - .05,  inewpch
+```
 
 The tieStatus UDO is used for decisions on the envelope generator ADSR. Idea is that whether a note is tied or not, both the standalone note or tied-notes-group will get the same kind of ADSR in treating the tied notes as one entity. Just like the standalone note is one entity. It is up to the user to decide what to do with ADSR, amplitude-, pitch- or filter-movements in case of a standalone note, the first tied note, middle tied note and the last note that is being tied to.
 
@@ -35,11 +37,13 @@ And this is what is all about: the human ear is a measuring tool! It is incredib
 
 For this goal, the same **transition system** is chosen for pitch, amplitude and filter frequency.
 
-`kpchline   transeg   ioldpch, i(<portamentopitch>)*idur, -(i(<pitchenvelopetype>)), inewpch, idur - i(<portamentopitch>)*idur, i(<pitchenvelopetype>), inewpch`
+```
+kpchline   transeg   ioldpch, i(<portamentopitch>)*idur, -(i(<pitchenvelopetype>)), inewpch, idur - i(<portamentopitch>)*idur, i(<pitchenvelopetype>), inewpch
 
-`kfrqline transeg   ioldfrq, i(<portamentofilter>)*idur, -(i(<filterenvelopetype>)), inewfrq, idur - i(<portamentofilter>)*idur,  i(<filterenvelopetype>), inewfrq`
+kfrqline transeg   ioldfrq, i(<portamentofilter>)*idur, -(i(<filterenvelopetype>)), inewfrq, idur - i(<portamentofilter>)*idur,  i(<filterenvelopetype>), inewfrq
 
-`kamp     transeg   ioldamp, i(<portamentoamp>)*idur, -(i(<ampenvelopetype>)), inewamp, idur - i(<portamentoamp>)*idur, i(<ampenvelopetype>), inewamp`
+kamp     transeg   ioldamp, i(<portamentoamp>)*idur, -(i(<ampenvelopetype>)), inewamp, idur - i(<portamentoamp>)*idur, i(<ampenvelopetype>), inewamp
+```
 
 Here are 3 sounding examples and what they look like as FrozenObjects. Each time the same block of 5 notes, showing different portamento times and portamento envelope types (slow <--> fast) for pitch, amplitude and filter cutoff frequency. 
 The last note is a standalone ('normal') note:
