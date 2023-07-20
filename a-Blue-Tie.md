@@ -40,9 +40,9 @@ For this goal, the same **transition system** is chosen for pitch, amplitude and
 ```
 kpchline   transeg   ioldpch, i(<portamentopitch>)*idur, -(i(<pitchenvelopetype>)), inewpch, idur - i(<portamentopitch>)*idur, i(<pitchenvelopetype>), inewpch
 
-kfrqline transeg   ioldfrq, i(<portamentofilter>)*idur, -(i(<filterenvelopetype>)), inewfrq, idur - i(<portamentofilter>)*idur,  i(<filterenvelopetype>), inewfrq
+kcutline  transeg   ioldfrq, i(<portamentofilter>)*idur, -(i(<filterenvelopetype>)), inewfrq, idur - i(<portamentofilter>)*idur,  i(<filterenvelopetype>), inewfrq
 
-kamp     transeg   ioldamp, i(<portamentoamp>)*idur, -(i(<ampenvelopetype>)), inewamp, idur - i(<portamentoamp>)*idur, i(<ampenvelopetype>), inewamp
+kampline  transeg   ioldamp, i(<portamentoamp>)*idur, -(i(<ampenvelopetype>)), inewamp, idur - i(<portamentoamp>)*idur, i(<ampenvelopetype>), inewamp
 ```
 
 Here are 3 sounding examples and what they look like as FrozenObjects. Each time the same block of 5 notes, showing different portamento times and portamento envelope types (slow <--> fast) for pitch, amplitude and filter cutoff frequency. 
@@ -67,7 +67,7 @@ The last note is a standalone ('normal') note:
 I found it to be useful to have a few bigger 'building blocks' available when building Blue Instruments. A few readymade modules that represent a complete idea, like an ADSR, a filter, a tremolo and a vibrato unit. Reminding of the analogue synthesizers and their modules like VCF, VCA, LFO and the like. I've build a few Blue Modules. They are not exactly 'plug-and-play' and you always have to do some re-coding to make them part of your instrument. But is is a good start. They are called Blue Modules, and they can be found here:
 https://github.com/tjingboem/Blue-modules
 
-One of these Modules is the TiedNotes Module.
+One of these Modules is the TiedNotes Module.There are several TiedNotes Modules; one with a linear ADSR, another with an exponential ADSR and one with an exponential ADSR where the release continues after the the duration of the note- the Midi behavior. These Modules all include the ADSR that they need to function, and the can be foud here: https://github.com/tjingboem/Blue-modules/tree/main/dynamics
  
 ![TieModule](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/BlueTie/TiedNotesModule.png)
 
