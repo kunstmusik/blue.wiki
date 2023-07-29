@@ -111,6 +111,10 @@ Another mystery solved...
 Useful to determine the instr number when using more than one of the same instr. _to be completed_
 
 
+***
 
+## Midi out
+
+Portmidi, alsaseq, jackmidi
 
 
