@@ -119,12 +119,13 @@ Portmidi, alsaseq, jackmidi
 
 So, here are the instructions for using blue to render Csound pieces to Jack using the Jacko opcodes:
 
-Uninstall previous versions of Csound including Linux packages. You should try to get them all out.
-Build Csound from current sources: in a build subdirectory, cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo; make clean; make; sudo make install.
-Build the Jacko opcodes from current plugin sources: in a build subdirectory, cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo; make clean; sudo make install.
-Run blue.
-Import jacko_test.csd and save it as blue project jacko_test.blue.
+1. Uninstall previous versions of Csound including Linux packages. You should try to get them all out.
+2. Build Csound from current sources: in a build subdirectory, cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo; make clean; make; sudo make install.
+3. Build the Jacko opcodes from current plugin sources: in a build subdirectory, cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo; make clean; sudo make install.
+4. Run blue.
+5. Import jacko_test.csd and save it as blue project jacko_test.blue.
 _All rendering will be done as though to a soundfile!!! Even though blue will in fact play real-time audio!!! In the Tools menu, Options dialog, Disk Render tab, set Render Method to Commandline Runner. Set the sampling rate to 48000 (or the same as Jack) and ksmps to 128 (or the same as Jack).
-In the Project Properties tab of jacko_test.blue, set the sampling rate to 48000 (or the same as Jack) and ksmps to 128 (or the same as Jack), and the output filename to jacko_test.wav.
+6. In the Project Properties tab of jacko_test.blue, set the sampling rate to 48000 (or the same as Jack) and ksmps to 128 (or the same as Jack), and the output filename to jacko_test.wav.
+
 Now you can use the File menu, Render to Disk command to perform the piece.
 Everything should work. The only thing missing here is the ability of blue to send values to Csound control channels using the Csound API.
