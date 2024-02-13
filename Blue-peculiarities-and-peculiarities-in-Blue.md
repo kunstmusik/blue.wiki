@@ -129,3 +129,9 @@ _All rendering will be done as though to a soundfile!!! Even though blue will in
 
 Now you can use the File menu, Render to Disk command to perform the piece.
 Everything should work. The only thing missing here is the ability of blue to send values to Csound control channels using the Csound API.
+
+***
+
+## Side-chaining (sort of) 
+
+How to use the amplitude and/or pitch from another instrument to send and use by another instrument in Blue _to be completed_
