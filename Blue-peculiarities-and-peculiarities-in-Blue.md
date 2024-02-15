@@ -134,4 +134,22 @@ Everything should work. The only thing missing here is the ability of blue to se
 
 ## Side-chaining (sort of) 
 
-How to use the amplitude and/or pitch from another instrument to send and use by another instrument in Blue _to be completed_
+How to use the amplitude and/or pitch from another instrument to send and use by another instrument in Blue? Side-chaining in Blue is not yetan option, but with creativity there is a way to get things done. The inspiration for this came from one of the SoundObjects, the LineObject.  
+
+![score](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Peculiarities/LineObject.png)
+
+The lines and line points are written to an ftable:
+
+![score](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Peculiarities/LineScore.png)
+
+Instruments are created and a Global variable is assigned:
+
+![score](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Peculiarities/LineText.png)
+
+Why a Global variable? The manual explains this: _The name of the signal will be prepended with "gk" when outputing a signal_ ....and... _For the LineObject to work properly, be sure to give all Instruments concerned a higher Instrument ID._
+
+A _higher Instrument ID_ can take in this gkxxx and use the ftable information. Here, in this higher Instrument ID, the values range must be adapted and scaled to fit your needs. A more modern way of sending data from a lower Instr ID to a higher Instr is to make use of the Channel system:
+
+![score](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Peculiarities/Send.png)
+
+![score](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Peculiarities/Receive.png)
