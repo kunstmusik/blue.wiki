@@ -153,3 +153,9 @@ A _higher Instrument ID_ can take in this gkxxx and use the ftable information. 
 ![score](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Peculiarities/Send.png)
 
 ![score](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Peculiarities/Receive.png)
+
+## Samples and PianoRoll
+
+Notes, placed in the PianoRoll, are played back at their original speed when the note is on 8.00 in the Note tab. For samples, in the Properties tab the Base Frequency can be set at 1.0; this way, 9.00 will represent the sampleplayback of 2 x (one octave higher) and 7.00 will be 2 x lower.
+
+![score](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Peculiarities/SampleFrequency.png)
