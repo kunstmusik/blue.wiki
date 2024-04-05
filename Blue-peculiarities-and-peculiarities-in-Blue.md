@@ -156,14 +156,16 @@ A _higher Instrument ID_ can take in this gkxxx and use the ftable information. 
 
 ## Samples and PianoRoll
 
-Notes, placed in the PianoRoll, are played back at their original speed when the note is on 8.00 in the Note tab. For samples, in the Properties tab the Base Frequency can be set at 1.0; this way, 9.00 will represent the sampleplayback of 2 x (one octave higher) and 7.00 will be 2 x lower.
+Samples in the Instrument and used with the PianoRoll, are played back at their original speed when the note is on 8.00 in the Note tab. For samples, in the Properties tab the Base Frequency can be **set at 1.0**; this way, 9.00 will represent the sample playback of 2 x (one octave higher) and 7.00 will be 2 x lower.
 
 ![score](https://github.com/tjingboem/Blue-Wiki/blob/main/SampleFrequency.png)
 
 ## Extra Time!
 
-when Freezing Objects
+when Freezing Objects, it may be that notes are truncated. It may be that a reverb is cut off or the release of a Midi-like event is cut short; in cases where the Object to be Frozen needs extra time, making the Frozen Object longer than when it is not Frozen, just add an amount of time before you Freeze:
 
 ![mixer](https://github.com/tjingboem/Blue-Wiki/blob/main/mixer.png)
+
+the result:
 
 ![Xtended](https://github.com/tjingboem/Blue-Wiki/blob/main/extended.png)
