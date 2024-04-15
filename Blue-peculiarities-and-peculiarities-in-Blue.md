@@ -169,3 +169,15 @@ when Freezing Objects, it may be that notes are truncated. It may be that a reve
 the result:
 
 ![Xtended](https://github.com/tjingboem/Blue-Wiki/blob/main/extended.png)
+
+***
+
+## The D of ADSR
+
+![TheDofADSR](https://github.com/kunstmusik/blue/assets/6670911/9ad77b16-f1c1-4474-9557-b461fb545102)
+
+The Decay of the ADSR is a bit special imo, and it bites me from time to time. That is why i am writing this down as a reminder: for you, for me, for the whole world to see!
+
+
+
+
