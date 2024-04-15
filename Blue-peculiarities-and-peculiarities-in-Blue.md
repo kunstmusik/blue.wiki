@@ -172,6 +172,18 @@ the result:
 
 ***
 
+## Extra Note!
+
+Regarding the PianoRoll: when in scale and drawing note events, all notes that are added after another note will move the end of the Object to the end of the newly added note. As a result, the PianoRoll in scale mode is always populated up until the end.
+
+If you add an extra **dummy note** at the end of the PianoRoll, meaning a **dot** with zero amplitude, the Object will get his new end, but also some space. 
+
+![extra Note](https://github.com/kunstmusik/blue/assets/6670911/fd0dda03-3c7f-4f97-8534-6dfad3644200)
+
+This is handy when copying or manually repeating the Object; some breathing space between the gestures of the PianoRoll Objects.
+
+***
+
 ## The D of ADSR
 
 ![TheDofADSR](https://github.com/kunstmusik/blue/assets/6670911/9ad77b16-f1c1-4474-9557-b461fb545102)
