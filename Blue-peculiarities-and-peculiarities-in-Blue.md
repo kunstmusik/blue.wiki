@@ -5,6 +5,8 @@ This article is a collection of things that i encounter when working in Blue, an
 
 ***
 
+***
+
 ## 1. Working to generate Scores with JMask...
 
 ...and wanting to scale the generated values afterwards with the Tuning Scale Processor in the Note Processor. Motivation was i could easily change scales this way AND make use of the the Jmask Score Generator to create dozens of events. 
@@ -65,6 +67,8 @@ Something to keep in mind.
 
 ***
 
+***
+
 ## 2. K- and I-rate Dropdown Menu and Checkbox BSBs
 
 This is all about the mixing of k- and i-rate variables in _if..then_ statements. 
@@ -106,10 +110,14 @@ Another mystery solved...
 
 ***
 
+***
+
 ## 3. <INSTR_ID> 
 
 Useful to determine the instr number when using more than one of the same instr. _to be completed_
 
+
+***
 
 ***
 
@@ -129,6 +137,8 @@ _All rendering will be done as though to a soundfile!!! Even though blue will in
 
 Now you can use the File menu, Render to Disk command to perform the piece.
 Everything should work. The only thing missing here is the ability of blue to send values to Csound control channels using the Csound API.
+
+***
 
 ***
 
@@ -154,11 +164,17 @@ A _higher Instrument ID_ can take in this gkxxx and use the ftable information. 
 
 ![score](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Peculiarities/Receive.png)
 
+***
+
+***
+
 ## 6. Samples and PianoRoll
 
 Samples in the Instrument and used with the PianoRoll, are played back at their original speed when the note is on 8.00 in the Note tab. For samples, in the Properties tab the Base Frequency can be **set at 1.0**; this way, 9.00 will represent the sample playback of 2 x (one octave higher) and 7.00 will be 2 x lower.
 
 ![score](https://github.com/tjingboem/Blue-Wiki/blob/main/SampleFrequency.png)
+
+***
 
 ***
 
@@ -174,6 +190,8 @@ the result:
 
 ***
 
+***
+
 ## 7. Extra Note!
 
 Regarding the PianoRoll: when in scale and drawing note events, all notes that are added after another note will move the end of the Object to the end of the newly added note. As a result, the PianoRoll in scale mode is always populated up until the end.
@@ -186,6 +204,8 @@ This is handy when copying or manually repeating the Object; some breathing spac
 
 ***
 
+***
+
 ## 8. The D of ADSR
 
 ![TheDofADSR](https://github.com/kunstmusik/blue/assets/6670911/9ad77b16-f1c1-4474-9557-b461fb545102)
@@ -194,20 +214,27 @@ The Decay of the ADSR is a bit special imo, and it bites me from time to time. T
 
 ***
 
+***
+
 ## 9. Fractional Instr in PianoRoll
 
-For Jmask, there is is still no way to generate fractional instrument numbers for using tied notes, but for the PianRoll i have found how to do it. Here in the Properties you set the Instrument number as an integer. 
+For Jmask in the present state, there is still no way to generate fractional instrument numbers for use with tied notes, but for the PianRoll Object i have found how to do it. Here, in the Properties Tab, you set the integer Instrument but no fractions. 
 
 ![PianoRollFractional](https://github.com/kunstmusik/blue/assets/6670911/fbecaa50-44ab-4a5d-b83c-d90c8bd5996d)
 
-Then, over to the Notes Tab, one can add on a note per note basis, the fractional number
+Then, over to the Notes Tab, one can add **on a note per note basis**, the fractional number
 
 ![Screenshot from 2024-07-04 14-47-42](https://github.com/kunstmusik/blue/assets/6670911/4d661025-f441-4b52-a52d-17148a3c9845)
 
-as this is just a text replacement. For this particular note i added .1 to the i <INSTR_ID>. This results, for this notes and other notes that may have added other fractional additions, in:
+As this line is a text replacement, for this particular note i added .1 to the i <INSTR_ID>. Result is 300.1. For this note and other notes that may have added other fractional additions, in:
 
 ![FractionalNotes](https://github.com/kunstmusik/blue/assets/6670911/a2145d61-9434-4b63-9553-069cfb256789)
 
+In practice, this works wonderfully well. You know you want to tie what note to what other note(s) by changing <DUR> to -<DUR>. Interesting tied notes sequences can be made.
+
+***
+
+***
 
 
 
