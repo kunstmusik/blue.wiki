@@ -190,6 +190,26 @@ This is handy when copying or manually repeating the Object; some breathing spac
 
 The Decay of the ADSR is a bit special imo, and it bites me from time to time. That is why i am writing this down as a reminder: for you, for me, for the whole world to see!
 
+***
+
+## Fractional Instr in PianoRoll
+
+For Jmask, there is is still no way to generate fractional instrument numbers for using tied notes, but for the PianRoll i have found how to do it. Here in the Properties you set the Instrument number as an integer. 
+
+![PianoRollFractional](https://github.com/kunstmusik/blue/assets/6670911/fbecaa50-44ab-4a5d-b83c-d90c8bd5996d)
+
+Then, over to the Notes Tab, one can add on a note per note basis, the fractional number
+
+![Screenshot from 2024-07-04 14-47-42](https://github.com/kunstmusik/blue/assets/6670911/4d661025-f441-4b52-a52d-17148a3c9845)
+
+as this is just a text replacement. For this particular note i added .1 to the i <INSTR_ID>. This results, for this notes and other notes that may have added other fractional additions, in:
+
+![FractionalNotes](https://github.com/kunstmusik/blue/assets/6670911/a2145d61-9434-4b63-9553-069cfb256789)
+
+
+
+
+
 
 
 
