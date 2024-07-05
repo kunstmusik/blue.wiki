@@ -4,10 +4,11 @@ This article is a collection of things that i encounter when working in Blue, an
 
 
 ***
+## 1. 
 
 ***
 
-## 1. Working to generate Scores with JMask...
+## Working to generate Scores with JMask...
 
 ...and wanting to scale the generated values afterwards with the Tuning Scale Processor in the Note Processor. Motivation was i could easily change scales this way AND make use of the the Jmask Score Generator to create dozens of events. 
 
@@ -66,10 +67,11 @@ Something to keep in mind.
 
 
 ***
+## 2. 
 
 ***
 
-## 2. K- and I-rate Dropdown Menu and Checkbox BSBs
+## K- and I-rate Dropdown Menu and Checkbox BSBs
 
 This is all about the mixing of k- and i-rate variables in _if..then_ statements. 
 
@@ -109,19 +111,21 @@ Another mystery solved...
 
 
 ***
+## 3. 
 
 ***
 
-## 3. <INSTR_ID> 
+## <INSTR_ID> 
 
 Useful to determine the instr number when using more than one of the same instr. _to be completed_
 
 
 ***
+## 4. 
 
 ***
 
-## 4. Midi out
+## Midi out
 
 Portmidi, alsaseq, jackmidi
 
@@ -139,10 +143,11 @@ Now you can use the File menu, Render to Disk command to perform the piece.
 Everything should work. The only thing missing here is the ability of blue to send values to Csound control channels using the Csound API.
 
 ***
+## 5. 
 
 ***
 
-## 5. Side-chaining (sort of) 
+## Side-chaining (sort of) 
 
 How to use the amplitude and/or pitch from another instrument to send and use by another instrument in Blue? Side-chaining in Blue is not yetan option, but with creativity there is a way to get things done. The inspiration for this came from one of the SoundObjects, the LineObject.  
 
@@ -165,20 +170,22 @@ A _higher Instrument ID_ can take in this gkxxx and use the ftable information. 
 ![score](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Peculiarities/Receive.png)
 
 ***
+## 6. 
 
 ***
 
-## 6. Samples and PianoRoll
+## Samples and PianoRoll
 
 Samples in the Instrument and used with the PianoRoll, are played back at their original speed when the note is on 8.00 in the Note tab. For samples, in the Properties tab the Base Frequency can be **set at 1.0**; this way, 9.00 will represent the sample playback of 2 x (one octave higher) and 7.00 will be 2 x lower.
 
 ![score](https://github.com/tjingboem/Blue-Wiki/blob/main/SampleFrequency.png)
 
 ***
+## 7. 
 
 ***
 
-## 7. Extra Time!
+## Extra Time!
 
 when Freezing Objects, it may be that notes are truncated. It may be that a reverb is cut off or the release of a Midi-like event is cut short; in cases where the Object to be Frozen needs extra time, making the Frozen Object longer than when it is not Frozen, just add an amount of time before you Freeze:
 
@@ -189,10 +196,11 @@ the result:
 ![Xtended](https://github.com/tjingboem/Blue-Wiki/blob/main/extended.png)
 
 ***
+## 8. 
 
 ***
 
-## 7. Extra Note!
+## Extra Note!
 
 Regarding the PianoRoll: when in scale and drawing note events, all notes that are added after another note will move the end of the Object to the end of the newly added note. As a result, the PianoRoll in scale mode is always populated up until the end.
 
@@ -203,20 +211,22 @@ If you add an extra **dummy note** at the end of the PianoRoll, meaning a **dot*
 This is handy when copying or manually repeating the Object; some breathing space between the gestures of the PianoRoll Objects.
 
 ***
+## 9. 
 
 ***
 
-## 8. The D of ADSR
+## The D of ADSR
 
 ![TheDofADSR](https://github.com/kunstmusik/blue/assets/6670911/9ad77b16-f1c1-4474-9557-b461fb545102)
 
 The Decay of the ADSR is a bit special imo, and it bites me from time to time. That is why i am writing this down as a reminder: for you, for me, for the whole world to see!
 
 ***
+## 10. 
 
 ***
 
-## 9. Fractional Instr in PianoRoll
+## Fractional Instr in PianoRoll
 
 For Jmask in the present state, there is still no way to generate fractional instrument numbers for use with tied notes, but for the PianRoll Object i have found how to do it. Here, in the Properties Tab, you set the integer Instrument but no fractions. 
 
