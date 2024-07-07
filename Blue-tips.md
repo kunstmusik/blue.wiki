@@ -8,7 +8,7 @@ This article is a collection of things that i encounter when working in Blue, an
 
 ***
 
-## Working to generate Scores with JMask...
+## Working to generate Scores with JMask vs. nGen
 
 ...and wanting to scale the generated values afterwards with the Tuning Scale Processor in the Note Processor. Motivation was i could easily change scales this way AND make use of the the Jmask Score Generator to create dozens of events. 
 
