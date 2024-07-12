@@ -4,7 +4,7 @@ This article is a collection of things that i encounter when working in Blue, an
 
 
 ***
-## 1. 
+## 1. JMask Object
 
 ***
 
@@ -67,7 +67,7 @@ Something to keep in mind.
 
 
 ***
-## 2. 
+## 2. General
 
 ***
 
@@ -111,7 +111,7 @@ Another mystery solved...
 
 
 ***
-## 3. 
+## 3. General
 
 ***
 
@@ -121,7 +121,7 @@ Useful to determine the instr number when using more than one of the same instr.
 
 
 ***
-## 4. 
+## 4. Midi
 
 ***
 
@@ -143,7 +143,7 @@ Now you can use the File menu, Render to Disk command to perform the piece.
 Everything should work. The only thing missing here is the ability of blue to send values to Csound control channels using the Csound API.
 
 ***
-## 5. 
+## 5. Mixing
 
 ***
 
@@ -170,7 +170,7 @@ A _higher Instrument ID_ can take in this gkxxx and use the ftable information. 
 ![score](http://www.geluidsmanvanhetnoorden.nl/BlueWiki/Peculiarities/Receive.png)
 
 ***
-## 6. 
+## 6. PianoRoll
 
 ***
 
@@ -181,7 +181,7 @@ Samples in the Instrument and used with the PianoRoll, are played back at their 
 ![score](https://github.com/tjingboem/Blue-Wiki/blob/main/SampleFrequency.png)
 
 ***
-## 7. 
+## 7. General
 
 ***
 
@@ -196,7 +196,7 @@ the result:
 ![Xtended](https://github.com/tjingboem/Blue-Wiki/blob/main/extended.png)
 
 ***
-## 8. 
+## 8. PianoRoll
 
 ***
 
@@ -211,7 +211,7 @@ If you add an extra **dummy note** at the end of the PianoRoll, meaning a **dot*
 This is handy when copying or manually repeating the Object; some breathing space between the gestures of the PianoRoll Objects.
 
 ***
-## 9. 
+## 9. General
 
 ***
 
@@ -222,7 +222,7 @@ This is handy when copying or manually repeating the Object; some breathing spac
 The Decay of the ADSR is a bit special imo, and it bites me from time to time. That is why i am writing this down as a reminder: for you, for me, for the whole world to see!
 
 ***
-## 10. 
+## 10. PianoRoll
 
 ***
 
@@ -243,8 +243,24 @@ As this line is a text replacement, for this particular note i added .1 to the i
 In practice, this works wonderfully well. You know you want to tie what note to what other note(s) by changing <DUR> to -<DUR>. Interesting tied notes sequences can be made.
 
 ***
+## 11. PianoRoll
 
 ***
+
+## Process your Notes
+
+The PianoRoll is great for entering note events in whatever scale you want, but how about randomization of the values of your notes? The PianoRoll does not have an option to do this. And I am not a lazy person, but if we could automate this?
+
+Then we apply the Note Processor.
+
+![Screenshot from 2024-07-12 14-02-56](https://github.com/user-attachments/assets/5187a2a0-ee82-43fa-b893-911c954cc734)
+
+In this case, randomization of p8 is set to control the azimuth of static 3d binaural sounds. p9 will be set to randomize the Elevation.
+
+![Screenshot from 2024-07-12 14-04-51](https://github.com/user-attachments/assets/dafe4b33-4274-4fd8-a317-715ee5bbbfb9)
+
+This all can be easily achieved by setting p8 to 1 and add a RandomMultiply Note Processor to p8. Set the appropriate Min and Max settings and Bob's your uncle.
+
 
 
 
